@@ -678,79 +678,74 @@ const MARKET_DATA = {
   }
 };
 const HOLDINGS_0050 = {
-  "date": "2026/12/01",
+  "date": "2026/12/02",
   "sourceName": "0050 官方成分股",
   "sourceUrl": "https://www.moneydj.com/ETF/X/Basic/Basic0007B.xdjhtm?etfid=0050.TW",
   "stocks": [
     {
       "code": "2330",
       "name": "台積電",
-      "weight": "59.21%"
+      "weight": "60.16%"
     },
     {
       "code": "2454",
       "name": "聯發科",
-      "weight": "6.52%"
+      "weight": "6.17%"
     },
     {
       "code": "2317",
       "name": "鴻海",
-      "weight": "2.94%"
+      "weight": "2.92%"
     },
     {
       "code": "2308",
       "name": "台達電",
-      "weight": "2.39%"
+      "weight": "2.31%"
     },
     {
       "code": "3711",
       "name": "日月光投控",
-      "weight": "2.01%"
+      "weight": "1.99%"
     },
     {
       "code": "1303",
       "name": "南亞",
-      "weight": "1.40%"
+      "weight": "1.33%"
     },
     {
       "code": "2383",
       "name": "台光電",
-      "weight": "1.28%"
+      "weight": "1.29%"
     },
     {
       "code": "2891",
       "name": "中信金",
-      "weight": "1.27%"
+      "weight": "1.25%"
     },
     {
       "code": "2881",
       "name": "富邦金",
-      "weight": "1.25%"
+      "weight": "1.23%"
     },
     {
       "code": "2303",
       "name": "聯電",
-      "weight": "1.18%"
+      "weight": "1.15%"
     },
     {
       "code": "3037",
       "name": "欣興",
-      "weight": "1.09%"
+      "weight": "1.07%"
     },
     {
       "code": "2882",
       "name": "國泰金",
-      "weight": "1.05%"
+      "weight": "1.04%"
     },
     {
       "code": "3017",
       "name": "奇鋐",
-      "weight": "0.99%"
-    },
-    {
-      "code": "2345",
-      "name": "智邦",
-      "weight": "0.87%"
+      "weight": "0.97%"
     },
     {
       "code": "2887",
@@ -758,14 +753,19 @@ const HOLDINGS_0050 = {
       "weight": "0.85%"
     },
     {
+      "code": "2345",
+      "name": "智邦",
+      "weight": "0.84%"
+    },
+    {
       "code": "2885",
       "name": "元大金",
-      "weight": "0.79%"
+      "weight": "0.80%"
     },
     {
       "code": "2382",
       "name": "廣達",
-      "weight": "0.78%"
+      "weight": "0.77%"
     },
     {
       "code": "2884",
@@ -780,12 +780,12 @@ const HOLDINGS_0050 = {
     {
       "code": "2327",
       "name": "國巨*",
-      "weight": "0.65%"
+      "weight": "0.63%"
     },
     {
       "code": "2886",
       "name": "兆豐金",
-      "weight": "0.63%"
+      "weight": "0.62%"
     },
     {
       "code": "2357",
@@ -793,59 +793,44 @@ const HOLDINGS_0050 = {
       "weight": "0.58%"
     },
     {
-      "code": "6669",
-      "name": "緯穎",
-      "weight": "0.55%"
-    },
-    {
-      "code": "3231",
-      "name": "緯創",
-      "weight": "0.54%"
-    },
-    {
       "code": "2890",
       "name": "永豐金",
-      "weight": "0.53%"
+      "weight": "0.55%"
     },
     {
       "code": "3443",
       "name": "創意",
-      "weight": "0.52%"
+      "weight": "0.54%"
+    },
+    {
+      "code": "3231",
+      "name": "緯創",
+      "weight": "0.53%"
     },
     {
       "code": "2883",
       "name": "凱基金",
+      "weight": "0.52%"
+    },
+    {
+      "code": "6669",
+      "name": "緯穎",
       "weight": "0.51%"
     },
     {
       "code": "2408",
       "name": "南亞科",
-      "weight": "0.51%"
+      "weight": "0.49%"
     },
     {
       "code": "2360",
       "name": "致茂",
-      "weight": "0.51%"
+      "weight": "0.49%"
     },
     {
       "code": "3653",
       "name": "健策",
-      "weight": "0.49%"
-    },
-    {
-      "code": "3008",
-      "name": "大立光",
-      "weight": "0.47%"
-    },
-    {
-      "code": "2059",
-      "name": "川湖",
-      "weight": "0.46%"
-    },
-    {
-      "code": "2301",
-      "name": "光寶科",
-      "weight": "0.45%"
+      "weight": "0.48%"
     },
     {
       "code": "2892",
@@ -853,39 +838,54 @@ const HOLDINGS_0050 = {
       "weight": "0.45%"
     },
     {
+      "code": "3008",
+      "name": "大立光",
+      "weight": "0.44%"
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "weight": "0.44%"
+    },
+    {
+      "code": "2059",
+      "name": "川湖",
+      "weight": "0.42%"
+    },
+    {
       "code": "2880",
       "name": "華南金",
-      "weight": "0.42%"
+      "weight": "0.41%"
     },
     {
       "code": "6446",
       "name": "藥華藥",
-      "weight": "0.42%"
+      "weight": "0.41%"
     },
     {
       "code": "1216",
       "name": "統一",
-      "weight": "0.41%"
+      "weight": "0.40%"
     },
     {
       "code": "2344",
       "name": "華邦電",
-      "weight": "0.40%"
+      "weight": "0.38%"
     },
     {
       "code": "2368",
       "name": "金像電",
-      "weight": "0.37%"
-    },
-    {
-      "code": "3665",
-      "name": "貿聯-KY",
-      "weight": "0.35%"
+      "weight": "0.34%"
     },
     {
       "code": "4958",
       "name": "臻鼎-KY",
       "weight": "0.34%"
+    },
+    {
+      "code": "3665",
+      "name": "貿聯-KY",
+      "weight": "0.32%"
     },
     {
       "code": "5880",
@@ -900,7 +900,7 @@ const HOLDINGS_0050 = {
     {
       "code": "2603",
       "name": "長榮",
-      "weight": "0.29%"
+      "weight": "0.30%"
     },
     {
       "code": "2449",
@@ -910,21 +910,21 @@ const HOLDINGS_0050 = {
     {
       "code": "7769",
       "name": "鴻勁",
-      "weight": "0.22%"
+      "weight": "0.20%"
     },
     {
       "code": "8046",
       "name": "南電",
-      "weight": "0.21%"
-    },
-    {
-      "code": "3045",
-      "name": "台灣大",
-      "weight": "0.19%"
+      "weight": "0.20%"
     },
     {
       "code": "4904",
       "name": "遠傳",
+      "weight": "0.19%"
+    },
+    {
+      "code": "3045",
+      "name": "台灣大",
       "weight": "0.19%"
     },
     {
@@ -1009,7 +1009,7 @@ const TOP100_VOLUME = {
     {
       "code": "0050",
       "name": "元大台灣50",
-      "volume": 132226,
+      "volume": 133826,
       "market": "上市"
     },
     {
@@ -1157,6 +1157,12 @@ const TOP100_VOLUME = {
       "market": "上市"
     },
     {
+      "code": "2324",
+      "name": "仁寶",
+      "volume": 49408,
+      "market": "上市"
+    },
+    {
       "code": "3715",
       "name": "定穎投控",
       "volume": 48094,
@@ -1217,15 +1223,15 @@ const TOP100_VOLUME = {
       "market": "上市"
     },
     {
-      "code": "2324",
-      "name": "仁寶",
-      "volume": 38201,
-      "market": "上市"
-    },
-    {
       "code": "00929",
       "name": "復華台灣科技優息",
       "volume": 36228,
+      "market": "上市"
+    },
+    {
+      "code": "00415A",
+      "name": "主動群益核心50",
+      "volume": 35914,
       "market": "上市"
     },
     {
@@ -1235,21 +1241,27 @@ const TOP100_VOLUME = {
       "market": "上市"
     },
     {
-      "code": "2603",
-      "name": "長榮",
-      "volume": 35760,
-      "market": "上市"
-    },
-    {
       "code": "1815",
       "name": "富喬",
       "volume": 97472,
       "market": "上櫃"
     },
     {
+      "code": "00942B",
+      "name": "台新美A公司債20+",
+      "volume": 70331,
+      "market": "上櫃"
+    },
+    {
       "code": "3105",
       "name": "穩懋",
       "volume": 51759,
+      "market": "上櫃"
+    },
+    {
+      "code": "00761B",
+      "name": "國泰A級公司債",
+      "volume": 46665,
       "market": "上櫃"
     },
     {
@@ -1325,9 +1337,21 @@ const TOP100_VOLUME = {
       "market": "上櫃"
     },
     {
+      "code": "00756B",
+      "name": "群益投等新興公債",
+      "volume": 13668,
+      "market": "上櫃"
+    },
+    {
       "code": "4533",
       "name": "協易機",
       "volume": 13529,
+      "market": "上櫃"
+    },
+    {
+      "code": "00679B",
+      "name": "元大美債20年",
+      "volume": 13237,
       "market": "上櫃"
     },
     {
@@ -1385,12 +1409,6 @@ const TOP100_VOLUME = {
       "market": "上櫃"
     },
     {
-      "code": "00679B",
-      "name": "元大美債20年",
-      "volume": 9237,
-      "market": "上櫃"
-    },
-    {
       "code": "8042",
       "name": "金山電",
       "volume": 9186,
@@ -1436,6 +1454,12 @@ const TOP100_VOLUME = {
       "code": "00981B",
       "name": "第一金優選非投債",
       "volume": 7712,
+      "market": "上櫃"
+    },
+    {
+      "code": "3086",
+      "name": "華義*",
+      "volume": 7682,
       "market": "上櫃"
     },
     {
@@ -1515,30 +1539,6 @@ const TOP100_VOLUME = {
       "name": "中美晶",
       "volume": 5858,
       "market": "上櫃"
-    },
-    {
-      "code": "3260",
-      "name": "威剛",
-      "volume": 5835,
-      "market": "上櫃"
-    },
-    {
-      "code": "3265",
-      "name": "台星科",
-      "volume": 5817,
-      "market": "上櫃"
-    },
-    {
-      "code": "3691",
-      "name": "碩禾",
-      "volume": 5741,
-      "market": "上櫃"
-    },
-    {
-      "code": "3081",
-      "name": "聯亞",
-      "volume": 5667,
-      "market": "上櫃"
     }
   ]
 };
@@ -1551,7 +1551,7 @@ const VALUE_TOP = {
     {
       "code": "2330",
       "name": "台積電",
-      "amount": 68958520,
+      "amount": 69851855,
       "market": "上市"
     },
     {
@@ -1569,7 +1569,7 @@ const VALUE_TOP = {
     {
       "code": "3443",
       "name": "創意",
-      "amount": 31212856,
+      "amount": 31292806,
       "market": "上市"
     },
     {
@@ -1621,15 +1621,15 @@ const VALUE_TOP = {
       "market": "上市"
     },
     {
-      "code": "1802",
-      "name": "台玻",
-      "amount": 18274577,
+      "code": "2308",
+      "name": "台達電",
+      "amount": 18956774,
       "market": "上市"
     },
     {
-      "code": "2308",
-      "name": "台達電",
-      "amount": 17947754,
+      "code": "1802",
+      "name": "台玻",
+      "amount": 18274577,
       "market": "上市"
     },
     {
@@ -1647,7 +1647,7 @@ const VALUE_TOP = {
     {
       "code": "0050",
       "name": "元大台灣50",
-      "amount": 12994591,
+      "amount": 13135711,
       "market": "上市"
     },
     {
@@ -2035,6 +2035,12 @@ const VALUE_TOP = {
       "market": "上櫃"
     },
     {
+      "code": "00761B",
+      "name": "國泰A級公司債",
+      "amount": 1544642,
+      "market": "上櫃"
+    },
+    {
       "code": "8099",
       "name": "大世科",
       "amount": 1466962,
@@ -2062,6 +2068,12 @@ const VALUE_TOP = {
       "code": "3693",
       "name": "營邦",
       "amount": 1185558,
+      "market": "上櫃"
+    },
+    {
+      "code": "00942B",
+      "name": "台新美A公司債20+",
+      "amount": 968477,
       "market": "上櫃"
     },
     {
@@ -2135,18 +2147,6 @@ const VALUE_TOP = {
       "name": "光頡",
       "amount": 741008,
       "market": "上櫃"
-    },
-    {
-      "code": "6870",
-      "name": "騰雲",
-      "amount": 732529,
-      "market": "上櫃"
-    },
-    {
-      "code": "6217",
-      "name": "中探針",
-      "amount": 712489,
-      "market": "上櫃"
     }
   ]
 };
@@ -2165,19 +2165,19 @@ const SITCA_BUY_3D = {
     {
       "code": "2892",
       "name": "第一金",
-      "buyVol": 142378,
+      "buyVol": 142452,
       "market": "上市"
     },
     {
       "code": "2886",
       "name": "兆豐金",
-      "buyVol": 129051,
+      "buyVol": 129164,
       "market": "上市"
     },
     {
       "code": "2303",
       "name": "聯電",
-      "buyVol": 57396,
+      "buyVol": 57466,
       "market": "上市"
     },
     {
@@ -2189,19 +2189,19 @@ const SITCA_BUY_3D = {
     {
       "code": "2412",
       "name": "中華電",
-      "buyVol": 22238,
+      "buyVol": 22270,
       "market": "上市"
     },
     {
       "code": "2618",
       "name": "長榮航",
-      "buyVol": 20885,
+      "buyVol": 20978,
       "market": "上市"
     },
     {
       "code": "2313",
       "name": "華通",
-      "buyVol": 18863,
+      "buyVol": 18872,
       "market": "上市"
     },
     {
@@ -2219,7 +2219,7 @@ const SITCA_BUY_3D = {
     {
       "code": "1216",
       "name": "統一",
-      "buyVol": 14800,
+      "buyVol": 14886,
       "market": "上市"
     },
     {
@@ -2231,13 +2231,13 @@ const SITCA_BUY_3D = {
     {
       "code": "2883",
       "name": "凱基金",
-      "buyVol": 9517,
+      "buyVol": 9687,
       "market": "上市"
     },
     {
       "code": "4958",
       "name": "臻鼎-KY",
-      "buyVol": 8266,
+      "buyVol": 8278,
       "market": "上市"
     },
     {
@@ -2279,7 +2279,7 @@ const SITCA_BUY_3D = {
     {
       "code": "3045",
       "name": "台灣大",
-      "buyVol": 5954,
+      "buyVol": 5965,
       "market": "上市"
     },
     {
@@ -2297,7 +2297,7 @@ const SITCA_BUY_3D = {
     {
       "code": "1303",
       "name": "南亞",
-      "buyVol": 4798,
+      "buyVol": 4776,
       "market": "上市"
     },
     {
@@ -2309,19 +2309,19 @@ const SITCA_BUY_3D = {
     {
       "code": "2455",
       "name": "全新",
-      "buyVol": 4261,
+      "buyVol": 4270,
+      "market": "上市"
+    },
+    {
+      "code": "4938",
+      "name": "和碩",
+      "buyVol": 3966,
       "market": "上市"
     },
     {
       "code": "2105",
       "name": "正新",
       "buyVol": 3961,
-      "market": "上市"
-    },
-    {
-      "code": "4938",
-      "name": "和碩",
-      "buyVol": 3949,
       "market": "上市"
     },
     {
@@ -2357,13 +2357,13 @@ const SITCA_BUY_3D = {
     {
       "code": "4904",
       "name": "遠傳",
-      "buyVol": 2420,
+      "buyVol": 2435,
       "market": "上市"
     },
     {
       "code": "2383",
       "name": "台光電",
-      "buyVol": 2372,
+      "buyVol": 2370,
       "market": "上市"
     },
     {
@@ -2387,7 +2387,7 @@ const SITCA_BUY_3D = {
     {
       "code": "2345",
       "name": "智邦",
-      "buyVol": 1884,
+      "buyVol": 1880,
       "market": "上市"
     },
     {
@@ -2417,7 +2417,7 @@ const SITCA_BUY_3D = {
     {
       "code": "2454",
       "name": "聯發科",
-      "buyVol": 1589,
+      "buyVol": 1588,
       "market": "上市"
     },
     {
@@ -2573,7 +2573,7 @@ const SITCA_BUY_3D = {
     {
       "code": "5274",
       "name": "信驊",
-      "buyVol": 125,
+      "buyVol": 126,
       "market": "上櫃"
     },
     {
@@ -2717,25 +2717,25 @@ const SITCA_BUY_3D = {
     {
       "code": "2892",
       "name": "第一金",
-      "buyVol": 204727,
+      "buyVol": 204801,
       "market": "上市"
     },
     {
       "code": "2886",
       "name": "兆豐金",
-      "buyVol": 180860,
+      "buyVol": 180973,
       "market": "上市"
     },
     {
       "code": "2303",
       "name": "聯電",
-      "buyVol": 86566,
+      "buyVol": 86636,
       "market": "上市"
     },
     {
       "code": "2412",
       "name": "中華電",
-      "buyVol": 65677,
+      "buyVol": 65709,
       "market": "上市"
     },
     {
@@ -2753,13 +2753,13 @@ const SITCA_BUY_3D = {
     {
       "code": "1216",
       "name": "統一",
-      "buyVol": 30817,
+      "buyVol": 30903,
       "market": "上市"
     },
     {
       "code": "2618",
       "name": "長榮航",
-      "buyVol": 26696,
+      "buyVol": 26789,
       "market": "上市"
     },
     {
@@ -2777,19 +2777,19 @@ const SITCA_BUY_3D = {
     {
       "code": "2883",
       "name": "凱基金",
-      "buyVol": 19252,
+      "buyVol": 19422,
       "market": "上市"
     },
     {
       "code": "2313",
       "name": "華通",
-      "buyVol": 13871,
+      "buyVol": 13880,
       "market": "上市"
     },
     {
       "code": "4958",
       "name": "臻鼎-KY",
-      "buyVol": 11612,
+      "buyVol": 11624,
       "market": "上市"
     },
     {
@@ -2801,7 +2801,7 @@ const SITCA_BUY_3D = {
     {
       "code": "3045",
       "name": "台灣大",
-      "buyVol": 10916,
+      "buyVol": 10927,
       "market": "上市"
     },
     {
@@ -2813,7 +2813,7 @@ const SITCA_BUY_3D = {
     {
       "code": "1303",
       "name": "南亞",
-      "buyVol": 10506,
+      "buyVol": 10484,
       "market": "上市"
     },
     {
@@ -2825,7 +2825,7 @@ const SITCA_BUY_3D = {
     {
       "code": "4938",
       "name": "和碩",
-      "buyVol": 9145,
+      "buyVol": 9162,
       "market": "上市"
     },
     {
@@ -2849,7 +2849,7 @@ const SITCA_BUY_3D = {
     {
       "code": "2885",
       "name": "元大金",
-      "buyVol": 6896,
+      "buyVol": 6867,
       "market": "上市"
     },
     {
@@ -2897,7 +2897,7 @@ const SITCA_BUY_3D = {
     {
       "code": "2455",
       "name": "全新",
-      "buyVol": 4460,
+      "buyVol": 4469,
       "market": "上市"
     },
     {
@@ -2915,7 +2915,7 @@ const SITCA_BUY_3D = {
     {
       "code": "2345",
       "name": "智邦",
-      "buyVol": 3656,
+      "buyVol": 3652,
       "market": "上市"
     },
     {
@@ -2945,7 +2945,7 @@ const SITCA_BUY_3D = {
     {
       "code": "2383",
       "name": "台光電",
-      "buyVol": 3262,
+      "buyVol": 3260,
       "market": "上市"
     },
     {
@@ -2955,15 +2955,15 @@ const SITCA_BUY_3D = {
       "market": "上市"
     },
     {
-      "code": "2344",
-      "name": "華邦電",
-      "buyVol": 3076,
-      "market": "上市"
-    },
-    {
       "code": "2316",
       "name": "楠梓電",
       "buyVol": 3075,
+      "market": "上市"
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "buyVol": 3050,
       "market": "上市"
     },
     {
@@ -2987,19 +2987,19 @@ const SITCA_BUY_3D = {
     {
       "code": "2330",
       "name": "台積電",
-      "buyVol": 2551,
+      "buyVol": 2542,
       "market": "上市"
     },
     {
       "code": "4904",
       "name": "遠傳",
-      "buyVol": 2449,
+      "buyVol": 2464,
       "market": "上市"
     },
     {
       "code": "2454",
       "name": "聯發科",
-      "buyVol": 2197,
+      "buyVol": 2196,
       "market": "上市"
     },
     {
@@ -3095,7 +3095,7 @@ const SITCA_BUY_3D = {
     {
       "code": "5274",
       "name": "信驊",
-      "buyVol": 157,
+      "buyVol": 158,
       "market": "上櫃"
     },
     {
@@ -3286,6 +3286,324 @@ const FOREIGN_BUY_1D = {
   "sourceName": "外資買超近 1 日 (上市 Top 50 + 上櫃 Top 50)",
   "sourceUrl": "https://fubon-ebrokerdj.fbs.com.tw/z/zg/zg_D_0_1.djhtm",
   "stocks": [
+    {
+      "code": "00981A",
+      "name": "主動統一台股增長",
+      "buyVol": 39333,
+      "market": "上市"
+    },
+    {
+      "code": "00631L",
+      "name": "元大台灣50正2",
+      "buyVol": 25684,
+      "market": "上市"
+    },
+    {
+      "code": "2882",
+      "name": "國泰金",
+      "buyVol": 25300,
+      "market": "上市"
+    },
+    {
+      "code": "00403A",
+      "name": "主動統一升級50",
+      "buyVol": 23247,
+      "market": "上市"
+    },
+    {
+      "code": "2891",
+      "name": "中信金",
+      "buyVol": 21096,
+      "market": "上市"
+    },
+    {
+      "code": "2355",
+      "name": "敬鵬",
+      "buyVol": 16645,
+      "market": "上市"
+    },
+    {
+      "code": "00896",
+      "name": "中信綠能及電動車",
+      "buyVol": 15092,
+      "market": "上市"
+    },
+    {
+      "code": "2603",
+      "name": "長榮",
+      "buyVol": 13408,
+      "market": "上市"
+    },
+    {
+      "code": "00685L",
+      "name": "群益臺灣加權正2",
+      "buyVol": 13040,
+      "market": "上市"
+    },
+    {
+      "code": "00991A",
+      "name": "主動復華未來50",
+      "buyVol": 11125,
+      "market": "上市"
+    },
+    {
+      "code": "2412",
+      "name": "中華電",
+      "buyVol": 10174,
+      "market": "上市"
+    },
+    {
+      "code": "2880",
+      "name": "華南金",
+      "buyVol": 8232,
+      "market": "上市"
+    },
+    {
+      "code": "00405A",
+      "name": "主動富邦台灣龍耀",
+      "buyVol": 7648,
+      "market": "上市"
+    },
+    {
+      "code": "00992A",
+      "name": "主動群益科技創新",
+      "buyVol": 7193,
+      "market": "上市"
+    },
+    {
+      "code": "00406A",
+      "name": "主動中信台灣收益",
+      "buyVol": 6327,
+      "market": "上市"
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "buyVol": 6172,
+      "market": "上市"
+    },
+    {
+      "code": "009805",
+      "name": "台新美國電力基建",
+      "buyVol": 5968,
+      "market": "上市"
+    },
+    {
+      "code": "2313",
+      "name": "華通",
+      "buyVol": 5845,
+      "market": "上市"
+    },
+    {
+      "code": "6443",
+      "name": "元晶",
+      "buyVol": 5835,
+      "market": "上市"
+    },
+    {
+      "code": "2356",
+      "name": "英業達",
+      "buyVol": 5578,
+      "market": "上市"
+    },
+    {
+      "code": "5871",
+      "name": "中租-KY",
+      "buyVol": 5516,
+      "market": "上市"
+    },
+    {
+      "code": "00407A",
+      "name": "主動凱基台灣",
+      "buyVol": 5277,
+      "market": "上市"
+    },
+    {
+      "code": "00830",
+      "name": "國泰費城半導體",
+      "buyVol": 5009,
+      "market": "上市"
+    },
+    {
+      "code": "2881",
+      "name": "富邦金",
+      "buyVol": 4223,
+      "market": "上市"
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "buyVol": 4091,
+      "market": "上市"
+    },
+    {
+      "code": "00922",
+      "name": "國泰台灣領袖50",
+      "buyVol": 3753,
+      "market": "上市"
+    },
+    {
+      "code": "009828",
+      "name": "中信台日韓PCB",
+      "buyVol": 3649,
+      "market": "上市"
+    },
+    {
+      "code": "009829",
+      "name": "大華韓國KOSPI50",
+      "buyVol": 3528,
+      "market": "上市"
+    },
+    {
+      "code": "5876",
+      "name": "上海商銀",
+      "buyVol": 3319,
+      "market": "上市"
+    },
+    {
+      "code": "2367",
+      "name": "燿華",
+      "buyVol": 3171,
+      "market": "上市"
+    },
+    {
+      "code": "3576",
+      "name": "聯合再生",
+      "buyVol": 3159,
+      "market": "上市"
+    },
+    {
+      "code": "2464",
+      "name": "盟立",
+      "buyVol": 3022,
+      "market": "上市"
+    },
+    {
+      "code": "00941",
+      "name": "中信上游半導體",
+      "buyVol": 2847,
+      "market": "上市"
+    },
+    {
+      "code": "3045",
+      "name": "台灣大",
+      "buyVol": 2797,
+      "market": "上市"
+    },
+    {
+      "code": "3481",
+      "name": "群創",
+      "buyVol": 2785,
+      "market": "上市"
+    },
+    {
+      "code": "1808",
+      "name": "潤隆",
+      "buyVol": 2756,
+      "market": "上市"
+    },
+    {
+      "code": "00415A",
+      "name": "主動群益核心50",
+      "buyVol": 2614,
+      "market": "上市"
+    },
+    {
+      "code": "4916",
+      "name": "事欣科",
+      "buyVol": 2508,
+      "market": "上市"
+    },
+    {
+      "code": "6152",
+      "name": "百一",
+      "buyVol": 2308,
+      "market": "上市"
+    },
+    {
+      "code": "2615",
+      "name": "萬海",
+      "buyVol": 2271,
+      "market": "上市"
+    },
+    {
+      "code": "00662",
+      "name": "富邦NASDAQ",
+      "buyVol": 2246,
+      "market": "上市"
+    },
+    {
+      "code": "00951",
+      "name": "台新日本半導體",
+      "buyVol": 2200,
+      "market": "上市"
+    },
+    {
+      "code": "00712",
+      "name": "復華富時不動產",
+      "buyVol": 2136,
+      "market": "上市"
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "buyVol": 2031,
+      "market": "上市"
+    },
+    {
+      "code": "00988A",
+      "name": "主動統一全球創新",
+      "buyVol": 1986,
+      "market": "上市"
+    },
+    {
+      "code": "00982A",
+      "name": "主動群益台灣強棒",
+      "buyVol": 1983,
+      "market": "上市"
+    },
+    {
+      "code": "2049",
+      "name": "上銀",
+      "buyVol": 1952,
+      "market": "上市"
+    },
+    {
+      "code": "00954",
+      "name": "中信日本半導體",
+      "buyVol": 1677,
+      "market": "上市"
+    },
+    {
+      "code": "0052",
+      "name": "富邦科技",
+      "buyVol": 1670,
+      "market": "上市"
+    },
+    {
+      "code": "3715",
+      "name": "定穎投控",
+      "buyVol": 1590,
+      "market": "上市"
+    },
+    {
+      "code": "00942B",
+      "name": "台新美A公司債20+",
+      "buyVol": 70005,
+      "market": "上櫃"
+    },
+    {
+      "code": "00761B",
+      "name": "國泰A級公司債",
+      "buyVol": 46500,
+      "market": "上櫃"
+    },
+    {
+      "code": "00756B",
+      "name": "群益投等新興公債",
+      "buyVol": 13438,
+      "market": "上櫃"
+    },
     {
       "code": "3105",
       "name": "穩懋",
@@ -3569,327 +3887,327 @@ const FOREIGN_BUY_1D = {
       "market": "上櫃"
     },
     {
-      "code": "8234",
-      "name": "新漢",
-      "buyVol": 90,
-      "market": "上櫃"
-    },
-    {
-      "code": "3178",
-      "name": "公準",
-      "buyVol": 86,
-      "market": "上櫃"
-    },
-    {
-      "code": "3597",
-      "name": "映興",
-      "buyVol": 85,
-      "market": "上櫃"
-    },
-    {
       "code": "00981A",
       "name": "主動統一台股增長",
-      "buyVol": 130215,
+      "buyVol": 169548,
       "market": "上市"
     },
     {
       "code": "00403A",
       "name": "主動統一升級50",
-      "buyVol": 94433,
+      "buyVol": 117680,
       "market": "上市"
     },
     {
       "code": "0050",
       "name": "元大台灣50",
-      "buyVol": 65136,
-      "market": "上市"
-    },
-    {
-      "code": "1802",
-      "name": "台玻",
-      "buyVol": 56112,
-      "market": "上市"
-    },
-    {
-      "code": "00400A",
-      "name": "主動國泰動能高息",
-      "buyVol": 40154,
-      "market": "上市"
-    },
-    {
-      "code": "2603",
-      "name": "長榮",
-      "buyVol": 38222,
+      "buyVol": 64513,
       "market": "上市"
     },
     {
       "code": "2882",
       "name": "國泰金",
-      "buyVol": 36725,
+      "buyVol": 62025,
+      "market": "上市"
+    },
+    {
+      "code": "2603",
+      "name": "長榮",
+      "buyVol": 51630,
+      "market": "上市"
+    },
+    {
+      "code": "1802",
+      "name": "台玻",
+      "buyVol": 49912,
       "market": "上市"
     },
     {
       "code": "00992A",
       "name": "主動群益科技創新",
-      "buyVol": 36084,
-      "market": "上市"
-    },
-    {
-      "code": "00405A",
-      "name": "主動富邦台灣龍耀",
-      "buyVol": 25703,
-      "market": "上市"
-    },
-    {
-      "code": "2408",
-      "name": "南亞科",
-      "buyVol": 21597,
-      "market": "上市"
-    },
-    {
-      "code": "2344",
-      "name": "華邦電",
-      "buyVol": 21038,
+      "buyVol": 43277,
       "market": "上市"
     },
     {
       "code": "2891",
       "name": "中信金",
-      "buyVol": 20158,
+      "buyVol": 41254,
       "market": "上市"
     },
     {
-      "code": "00987A",
-      "name": "主動台新優勢成長",
-      "buyVol": 17637,
+      "code": "00400A",
+      "name": "主動國泰動能高息",
+      "buyVol": 41020,
       "market": "上市"
     },
     {
-      "code": "00407A",
-      "name": "主動凱基台灣",
-      "buyVol": 17192,
+      "code": "00405A",
+      "name": "主動富邦台灣龍耀",
+      "buyVol": 33351,
       "market": "上市"
     },
     {
-      "code": "00415A",
-      "name": "主動群益核心50",
-      "buyVol": 16059,
+      "code": "00631L",
+      "name": "元大台灣50正2",
+      "buyVol": 27534,
       "market": "上市"
     },
     {
-      "code": "00416A",
-      "name": "主動台新臺灣中小",
-      "buyVol": 15513,
-      "market": "上市"
-    },
-    {
-      "code": "6770",
-      "name": "力積電",
-      "buyVol": 15228,
-      "market": "上市"
-    },
-    {
-      "code": "2880",
-      "name": "華南金",
-      "buyVol": 13813,
-      "market": "上市"
-    },
-    {
-      "code": "009828",
-      "name": "中信台日韓PCB",
-      "buyVol": 13576,
-      "market": "上市"
-    },
-    {
-      "code": "4916",
-      "name": "事欣科",
-      "buyVol": 12142,
-      "market": "上市"
-    },
-    {
-      "code": "2881",
-      "name": "富邦金",
-      "buyVol": 11822,
-      "market": "上市"
-    },
-    {
-      "code": "5876",
-      "name": "上海商銀",
-      "buyVol": 11801,
-      "market": "上市"
-    },
-    {
-      "code": "1301",
-      "name": "台塑",
-      "buyVol": 11301,
-      "market": "上市"
-    },
-    {
-      "code": "009829",
-      "name": "大華韓國KOSPI50",
-      "buyVol": 10839,
-      "market": "上市"
-    },
-    {
-      "code": "2618",
-      "name": "長榮航",
-      "buyVol": 10759,
-      "market": "上市"
-    },
-    {
-      "code": "2409",
-      "name": "友達",
-      "buyVol": 10628,
-      "market": "上市"
-    },
-    {
-      "code": "2323",
-      "name": "中環",
-      "buyVol": 10606,
-      "market": "上市"
-    },
-    {
-      "code": "3481",
-      "name": "群創",
-      "buyVol": 9885,
-      "market": "上市"
-    },
-    {
-      "code": "3231",
-      "name": "緯創",
-      "buyVol": 9723,
-      "market": "上市"
-    },
-    {
-      "code": "2887",
-      "name": "台新新光金",
-      "buyVol": 9435,
-      "market": "上市"
-    },
-    {
-      "code": "2317",
-      "name": "鴻海",
-      "buyVol": 9297,
-      "market": "上市"
-    },
-    {
-      "code": "00891",
-      "name": "中信關鍵半導體",
-      "buyVol": 9271,
-      "market": "上市"
-    },
-    {
-      "code": "2356",
-      "name": "英業達",
-      "buyVol": 8854,
-      "market": "上市"
-    },
-    {
-      "code": "00685L",
-      "name": "群益臺灣加權正2",
-      "buyVol": 8381,
-      "market": "上市"
-    },
-    {
-      "code": "00993A",
-      "name": "主動安聯台灣",
-      "buyVol": 7774,
-      "market": "上市"
-    },
-    {
-      "code": "00982A",
-      "name": "主動群益台灣強棒",
-      "buyVol": 7546,
-      "market": "上市"
-    },
-    {
-      "code": "00410A",
-      "name": "主動永豐科技趨勢",
-      "buyVol": 7361,
-      "market": "上市"
-    },
-    {
-      "code": "00985A",
-      "name": "主動野村台灣50",
-      "buyVol": 7352,
-      "market": "上市"
-    },
-    {
-      "code": "00892",
-      "name": "富邦台灣半導體",
-      "buyVol": 7170,
-      "market": "上市"
-    },
-    {
-      "code": "1326",
-      "name": "台化",
-      "buyVol": 6966,
+      "code": "2408",
+      "name": "南亞科",
+      "buyVol": 23627,
       "market": "上市"
     },
     {
       "code": "2355",
       "name": "敬鵬",
-      "buyVol": 6956,
+      "buyVol": 23601,
       "market": "上市"
     },
     {
-      "code": "00927",
-      "name": "群益半導體收益",
-      "buyVol": 6729,
+      "code": "00407A",
+      "name": "主動凱基台灣",
+      "buyVol": 22469,
       "market": "上市"
     },
     {
-      "code": "9933",
-      "name": "中鼎",
-      "buyVol": 6597,
+      "code": "2880",
+      "name": "華南金",
+      "buyVol": 22045,
       "market": "上市"
     },
     {
-      "code": "3715",
-      "name": "定穎投控",
-      "buyVol": 6562,
+      "code": "00685L",
+      "name": "群益臺灣加權正2",
+      "buyVol": 21421,
       "market": "上市"
     },
     {
-      "code": "1605",
-      "name": "華新",
-      "buyVol": 6456,
+      "code": "00415A",
+      "name": "主動群益核心50",
+      "buyVol": 18673,
+      "market": "上市"
+    },
+    {
+      "code": "009828",
+      "name": "中信台日韓PCB",
+      "buyVol": 17224,
+      "market": "上市"
+    },
+    {
+      "code": "00987A",
+      "name": "主動台新優勢成長",
+      "buyVol": 17094,
+      "market": "上市"
+    },
+    {
+      "code": "2881",
+      "name": "富邦金",
+      "buyVol": 16045,
+      "market": "上市"
+    },
+    {
+      "code": "5876",
+      "name": "上海商銀",
+      "buyVol": 15120,
+      "market": "上市"
+    },
+    {
+      "code": "00896",
+      "name": "中信綠能及電動車",
+      "buyVol": 14947,
+      "market": "上市"
+    },
+    {
+      "code": "4916",
+      "name": "事欣科",
+      "buyVol": 14650,
+      "market": "上市"
+    },
+    {
+      "code": "2356",
+      "name": "英業達",
+      "buyVol": 14432,
+      "market": "上市"
+    },
+    {
+      "code": "009829",
+      "name": "大華韓國KOSPI50",
+      "buyVol": 14367,
+      "market": "上市"
+    },
+    {
+      "code": "00416A",
+      "name": "主動台新臺灣中小",
+      "buyVol": 13075,
+      "market": "上市"
+    },
+    {
+      "code": "3481",
+      "name": "群創",
+      "buyVol": 12670,
+      "market": "上市"
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "buyVol": 10113,
+      "market": "上市"
+    },
+    {
+      "code": "3231",
+      "name": "緯創",
+      "buyVol": 10061,
+      "market": "上市"
+    },
+    {
+      "code": "2313",
+      "name": "華通",
+      "buyVol": 9935,
+      "market": "上市"
+    },
+    {
+      "code": "009805",
+      "name": "台新美國電力基建",
+      "buyVol": 9898,
+      "market": "上市"
+    },
+    {
+      "code": "00891",
+      "name": "中信關鍵半導體",
+      "buyVol": 9530,
+      "market": "上市"
+    },
+    {
+      "code": "00982A",
+      "name": "主動群益台灣強棒",
+      "buyVol": 9529,
+      "market": "上市"
+    },
+    {
+      "code": "5871",
+      "name": "中租-KY",
+      "buyVol": 9429,
+      "market": "上市"
+    },
+    {
+      "code": "2323",
+      "name": "中環",
+      "buyVol": 8790,
+      "market": "上市"
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "buyVol": 8687,
       "market": "上市"
     },
     {
       "code": "3045",
       "name": "台灣大",
-      "buyVol": 5885,
+      "buyVol": 8682,
       "market": "上市"
     },
     {
-      "code": "3006",
-      "name": "晶豪科",
-      "buyVol": 5108,
+      "code": "00410A",
+      "name": "主動永豐科技趨勢",
+      "buyVol": 8675,
       "market": "上市"
     },
     {
-      "code": "9105",
-      "name": "泰金寶-DR",
-      "buyVol": 5098,
+      "code": "3715",
+      "name": "定穎投控",
+      "buyVol": 8152,
       "market": "上市"
     },
     {
-      "code": "4960",
-      "name": "誠美材",
-      "buyVol": 4932,
+      "code": "1301",
+      "name": "台塑",
+      "buyVol": 7989,
+      "market": "上市"
+    },
+    {
+      "code": "00927",
+      "name": "群益半導體收益",
+      "buyVol": 7237,
+      "market": "上市"
+    },
+    {
+      "code": "9933",
+      "name": "中鼎",
+      "buyVol": 7043,
+      "market": "上市"
+    },
+    {
+      "code": "1808",
+      "name": "潤隆",
+      "buyVol": 6711,
+      "market": "上市"
+    },
+    {
+      "code": "6443",
+      "name": "元晶",
+      "buyVol": 6636,
+      "market": "上市"
+    },
+    {
+      "code": "00985A",
+      "name": "主動野村台灣50",
+      "buyVol": 6197,
+      "market": "上市"
+    },
+    {
+      "code": "1326",
+      "name": "台化",
+      "buyVol": 6129,
+      "market": "上市"
+    },
+    {
+      "code": "6770",
+      "name": "力積電",
+      "buyVol": 5920,
       "market": "上市"
     },
     {
       "code": "00881",
       "name": "國泰台灣科技龍頭",
-      "buyVol": 4912,
+      "buyVol": 5905,
       "market": "上市"
+    },
+    {
+      "code": "3006",
+      "name": "晶豪科",
+      "buyVol": 5858,
+      "market": "上市"
+    },
+    {
+      "code": "00993A",
+      "name": "主動安聯台灣",
+      "buyVol": 5592,
+      "market": "上市"
+    },
+    {
+      "code": "00942B",
+      "name": "台新美A公司債20+",
+      "buyVol": 69564,
+      "market": "上櫃"
+    },
+    {
+      "code": "00761B",
+      "name": "國泰A級公司債",
+      "buyVol": 46429,
+      "market": "上櫃"
     },
     {
       "code": "00937B",
       "name": "群益ESG投等債20+",
       "buyVol": 13473,
+      "market": "上櫃"
+    },
+    {
+      "code": "00756B",
+      "name": "群益投等新興公債",
+      "buyVol": 13328,
       "market": "上櫃"
     },
     {
@@ -4167,1231 +4485,1213 @@ const FOREIGN_BUY_1D = {
       "name": "正德",
       "buyVol": 651,
       "market": "上櫃"
-    },
-    {
-      "code": "5289",
-      "name": "宜鼎",
-      "buyVol": 649,
-      "market": "上櫃"
-    },
-    {
-      "code": "6173",
-      "name": "信昌電",
-      "buyVol": 630,
-      "market": "上櫃"
-    },
-    {
-      "code": "4991",
-      "name": "環宇-KY",
-      "buyVol": 627,
-      "market": "上櫃"
     }
   ]
 };
 
 const MAJOR_BUY_1D = {
-  "date": "12/01",
+  "date": "12/02",
   "sourceName": "主力買超近 1 日 (上市 Top 50 + 上櫃 Top 50)",
   "sourceUrl": "https://fubon-ebrokerdj.fbs.com.tw/z/zg/zg_F_0_1.djhtm",
   "stocks": [
     {
       "code": "00631L",
       "name": "元大台灣50正2",
-      "buyVol": 64626,
+      "buyVol": 85086,
       "market": "上市"
     },
     {
       "code": "00685L",
       "name": "群益臺灣加權正2",
-      "buyVol": 56664,
-      "market": "上市"
-    },
-    {
-      "code": "00403A",
-      "name": "主動統一升級50",
-      "buyVol": 51908,
+      "buyVol": 46861,
       "market": "上市"
     },
     {
       "code": "00981A",
       "name": "主動統一台股增長",
-      "buyVol": 49457,
+      "buyVol": 37425,
       "market": "上市"
     },
     {
-      "code": "1802",
-      "name": "台玻",
-      "buyVol": 36271,
+      "code": "00403A",
+      "name": "主動統一升級50",
+      "buyVol": 21350,
+      "market": "上市"
+    },
+    {
+      "code": "6443",
+      "name": "元晶",
+      "buyVol": 18658,
+      "market": "上市"
+    },
+    {
+      "code": "00896",
+      "name": "中信綠能及電動車",
+      "buyVol": 14862,
       "market": "上市"
     },
     {
       "code": "0050",
       "name": "元大台灣50",
-      "buyVol": 25677,
-      "market": "上市"
-    },
-    {
-      "code": "2344",
-      "name": "華邦電",
-      "buyVol": 14200,
-      "market": "上市"
-    },
-    {
-      "code": "00400A",
-      "name": "主動國泰動能高息",
-      "buyVol": 13845,
-      "market": "上市"
-    },
-    {
-      "code": "00405A",
-      "name": "主動富邦台灣龍耀",
-      "buyVol": 13296,
-      "market": "上市"
-    },
-    {
-      "code": "2355",
-      "name": "敬鵬",
-      "buyVol": 13219,
-      "market": "上市"
-    },
-    {
-      "code": "2313",
-      "name": "華通",
-      "buyVol": 12100,
-      "market": "上市"
-    },
-    {
-      "code": "2890",
-      "name": "永豐金",
-      "buyVol": 11328,
-      "market": "上市"
-    },
-    {
-      "code": "2408",
-      "name": "南亞科",
-      "buyVol": 10149,
-      "market": "上市"
-    },
-    {
-      "code": "3715",
-      "name": "定穎投控",
-      "buyVol": 8902,
-      "market": "上市"
-    },
-    {
-      "code": "2892",
-      "name": "第一金",
-      "buyVol": 8594,
-      "market": "上市"
-    },
-    {
-      "code": "4916",
-      "name": "事欣科",
-      "buyVol": 7439,
-      "market": "上市"
-    },
-    {
-      "code": "00407A",
-      "name": "主動凱基台灣",
-      "buyVol": 6858,
-      "market": "上市"
-    },
-    {
-      "code": "009829",
-      "name": "大華韓國KOSPI50",
-      "buyVol": 6706,
-      "market": "上市"
-    },
-    {
-      "code": "2886",
-      "name": "兆豐金",
-      "buyVol": 6227,
-      "market": "上市"
-    },
-    {
-      "code": "6770",
-      "name": "力積電",
-      "buyVol": 5113,
-      "market": "上市"
-    },
-    {
-      "code": "00992A",
-      "name": "主動群益科技創新",
-      "buyVol": 4604,
-      "market": "上市"
-    },
-    {
-      "code": "00988A",
-      "name": "主動統一全球創新",
-      "buyVol": 4531,
-      "market": "上市"
-    },
-    {
-      "code": "1301",
-      "name": "台塑",
-      "buyVol": 4417,
-      "market": "上市"
-    },
-    {
-      "code": "1326",
-      "name": "台化",
-      "buyVol": 3590,
-      "market": "上市"
-    },
-    {
-      "code": "2323",
-      "name": "中環",
-      "buyVol": 2994,
-      "market": "上市"
-    },
-    {
-      "code": "0052",
-      "name": "富邦科技",
-      "buyVol": 2881,
-      "market": "上市"
-    },
-    {
-      "code": "00673R",
-      "name": "期元大S＆P原油反1",
-      "buyVol": 2857,
-      "market": "上市"
-    },
-    {
-      "code": "00990A",
-      "name": "主動元大AI新經濟",
-      "buyVol": 2820,
-      "market": "上市"
-    },
-    {
-      "code": "6269",
-      "name": "台郡",
-      "buyVol": 2683,
-      "market": "上市"
-    },
-    {
-      "code": "2492",
-      "name": "華新科",
-      "buyVol": 2630,
-      "market": "上市"
-    },
-    {
-      "code": "00940",
-      "name": "元大台灣價值高息",
-      "buyVol": 2612,
+      "buyVol": 13996,
       "market": "上市"
     },
     {
       "code": "2367",
       "name": "燿華",
-      "buyVol": 2610,
+      "buyVol": 11414,
       "market": "上市"
     },
     {
-      "code": "00412A",
-      "name": "主動安聯亞半導體",
-      "buyVol": 2600,
+      "code": "2890",
+      "name": "永豐金",
+      "buyVol": 11259,
       "market": "上市"
     },
     {
-      "code": "00891",
-      "name": "中信關鍵半導體",
-      "buyVol": 2523,
-      "market": "上市"
-    },
-    {
-      "code": "2609",
-      "name": "陽明",
-      "buyVol": 2366,
-      "market": "上市"
-    },
-    {
-      "code": "2615",
-      "name": "萬海",
-      "buyVol": 2263,
-      "market": "上市"
-    },
-    {
-      "code": "2337",
-      "name": "旺宏",
-      "buyVol": 2070,
-      "market": "上市"
-    },
-    {
-      "code": "2454",
-      "name": "聯發科",
-      "buyVol": 2055,
-      "market": "上市"
-    },
-    {
-      "code": "00416A",
-      "name": "主動台新臺灣中小",
-      "buyVol": 2021,
-      "market": "上市"
-    },
-    {
-      "code": "3037",
-      "name": "欣興",
-      "buyVol": 1974,
-      "market": "上市"
-    },
-    {
-      "code": "3029",
-      "name": "零壹",
-      "buyVol": 1951,
-      "market": "上市"
-    },
-    {
-      "code": "2303",
-      "name": "聯電",
-      "buyVol": 1935,
-      "market": "上市"
-    },
-    {
-      "code": "00415A",
-      "name": "主動群益核心50",
-      "buyVol": 1933,
-      "market": "上市"
-    },
-    {
-      "code": "1409",
-      "name": "新纖",
-      "buyVol": 1918,
-      "market": "上市"
-    },
-    {
-      "code": "00982A",
-      "name": "主動群益台灣強棒",
-      "buyVol": 1881,
-      "market": "上市"
-    },
-    {
-      "code": "2471",
-      "name": "資通",
-      "buyVol": 1875,
-      "market": "上市"
-    },
-    {
-      "code": "00927",
-      "name": "群益半導體收益",
-      "buyVol": 1794,
-      "market": "上市"
-    },
-    {
-      "code": "6112",
-      "name": "邁達特",
-      "buyVol": 1762,
-      "market": "上市"
-    },
-    {
-      "code": "00999A",
-      "name": "主動野村臺灣高息",
-      "buyVol": 1697,
-      "market": "上市"
-    },
-    {
-      "code": "2312",
-      "name": "金寶",
-      "buyVol": 1693,
-      "market": "上市"
-    },
-    {
-      "code": "1815",
-      "name": "富喬",
-      "buyVol": 9827,
-      "market": "上櫃"
-    },
-    {
-      "code": "3105",
-      "name": "穩懋",
-      "buyVol": 4361,
-      "market": "上櫃"
-    },
-    {
-      "code": "6147",
-      "name": "頎邦",
-      "buyVol": 4157,
-      "market": "上櫃"
-    },
-    {
-      "code": "00679B",
-      "name": "元大美債20年",
-      "buyVol": 2023,
-      "market": "上櫃"
-    },
-    {
-      "code": "3264",
-      "name": "欣銓",
-      "buyVol": 1903,
-      "market": "上櫃"
-    },
-    {
-      "code": "5351",
-      "name": "鈺創",
-      "buyVol": 1507,
-      "market": "上櫃"
-    },
-    {
-      "code": "5475",
-      "name": "德宏",
-      "buyVol": 1358,
-      "market": "上櫃"
-    },
-    {
-      "code": "8358",
-      "name": "金居",
-      "buyVol": 1281,
-      "market": "上櫃"
-    },
-    {
-      "code": "6140",
-      "name": "訊達",
-      "buyVol": 1205,
-      "market": "上櫃"
-    },
-    {
-      "code": "3624",
-      "name": "光頡",
-      "buyVol": 1199,
-      "market": "上櫃"
-    },
-    {
-      "code": "6488",
-      "name": "環球晶",
-      "buyVol": 1184,
-      "market": "上櫃"
-    },
-    {
-      "code": "4533",
-      "name": "協易機",
-      "buyVol": 1044,
-      "market": "上櫃"
-    },
-    {
-      "code": "8299",
-      "name": "群聯",
-      "buyVol": 1037,
-      "market": "上櫃"
-    },
-    {
-      "code": "00687B",
-      "name": "國泰20年美債",
-      "buyVol": 1000,
-      "market": "上櫃"
-    },
-    {
-      "code": "1785",
-      "name": "光洋科",
-      "buyVol": 995,
-      "market": "上櫃"
-    },
-    {
-      "code": "6150",
-      "name": "撼訊",
-      "buyVol": 939,
-      "market": "上櫃"
-    },
-    {
-      "code": "3491",
-      "name": "昇達科",
-      "buyVol": 921,
-      "market": "上櫃"
-    },
-    {
-      "code": "8415",
-      "name": "大國鋼",
-      "buyVol": 913,
-      "market": "上櫃"
-    },
-    {
-      "code": "6221",
-      "name": "晉泰",
-      "buyVol": 912,
-      "market": "上櫃"
-    },
-    {
-      "code": "3691",
-      "name": "碩禾",
-      "buyVol": 892,
-      "market": "上櫃"
-    },
-    {
-      "code": "8042",
-      "name": "金山電",
-      "buyVol": 746,
-      "market": "上櫃"
-    },
-    {
-      "code": "6173",
-      "name": "信昌電",
-      "buyVol": 710,
-      "market": "上櫃"
-    },
-    {
-      "code": "3260",
-      "name": "威剛",
-      "buyVol": 699,
-      "market": "上櫃"
-    },
-    {
-      "code": "2221",
-      "name": "大甲",
-      "buyVol": 684,
-      "market": "上櫃"
-    },
-    {
-      "code": "6538",
-      "name": "倉和",
-      "buyVol": 680,
-      "market": "上櫃"
-    },
-    {
-      "code": "6190",
-      "name": "萬泰科",
-      "buyVol": 642,
-      "market": "上櫃"
-    },
-    {
-      "code": "3293",
-      "name": "鈊象",
-      "buyVol": 581,
-      "market": "上櫃"
-    },
-    {
-      "code": "5340",
-      "name": "建榮",
-      "buyVol": 566,
-      "market": "上櫃"
-    },
-    {
-      "code": "6925",
-      "name": "意藍",
-      "buyVol": 535,
-      "market": "上櫃"
-    },
-    {
-      "code": "00795B",
-      "name": "中信美國公債20年",
-      "buyVol": 531,
-      "market": "上櫃"
-    },
-    {
-      "code": "00411A",
-      "name": "主動統一前沿科技",
-      "buyVol": 487,
-      "market": "上櫃"
-    },
-    {
-      "code": "6217",
-      "name": "中探針",
-      "buyVol": 476,
-      "market": "上櫃"
-    },
-    {
-      "code": "6244",
-      "name": "茂迪",
-      "buyVol": 446,
-      "market": "上櫃"
-    },
-    {
-      "code": "5904",
-      "name": "寶雅*",
-      "buyVol": 438,
-      "market": "上櫃"
-    },
-    {
-      "code": "6234",
-      "name": "高僑",
-      "buyVol": 407,
-      "market": "上櫃"
-    },
-    {
-      "code": "5230",
-      "name": "雷笛克光學",
-      "buyVol": 385,
-      "market": "上櫃"
-    },
-    {
-      "code": "5498",
-      "name": "凱崴",
-      "buyVol": 379,
-      "market": "上櫃"
-    },
-    {
-      "code": "6690",
-      "name": "安碁資訊",
-      "buyVol": 376,
-      "market": "上櫃"
-    },
-    {
-      "code": "4909",
-      "name": "新復興",
-      "buyVol": 376,
-      "market": "上櫃"
-    },
-    {
-      "code": "5483",
-      "name": "中美晶",
-      "buyVol": 368,
-      "market": "上櫃"
-    },
-    {
-      "code": "5392",
-      "name": "能率",
-      "buyVol": 330,
-      "market": "上櫃"
-    },
-    {
-      "code": "4991",
-      "name": "環宇-KY",
-      "buyVol": 316,
-      "market": "上櫃"
-    },
-    {
-      "code": "8086",
-      "name": "宏捷科",
-      "buyVol": 316,
-      "market": "上櫃"
-    },
-    {
-      "code": "5425",
-      "name": "台半",
-      "buyVol": 291,
-      "market": "上櫃"
-    },
-    {
-      "code": "3707",
-      "name": "漢磊",
-      "buyVol": 291,
-      "market": "上櫃"
-    },
-    {
-      "code": "7767",
-      "name": "仁大資訊",
-      "buyVol": 289,
-      "market": "上櫃"
-    },
-    {
-      "code": "00888",
-      "name": "永豐台灣ESG",
-      "buyVol": 278,
-      "market": "上櫃"
-    },
-    {
-      "code": "3363",
-      "name": "上詮",
-      "buyVol": 267,
-      "market": "上櫃"
-    },
-    {
-      "code": "6667",
-      "name": "信紘科",
-      "buyVol": 265,
-      "market": "上櫃"
-    },
-    {
-      "code": "7717",
-      "name": "萊德光電-KY",
-      "buyVol": 264,
-      "market": "上櫃"
-    },
-    {
-      "code": "00631L",
-      "name": "元大台灣50正2",
-      "buyVol": 233204,
-      "market": "上市"
-    },
-    {
-      "code": "00685L",
-      "name": "群益臺灣加權正2",
-      "buyVol": 219917,
-      "market": "上市"
-    },
-    {
-      "code": "00981A",
-      "name": "主動統一台股增長",
-      "buyVol": 152056,
-      "market": "上市"
-    },
-    {
-      "code": "00403A",
-      "name": "主動統一升級50",
-      "buyVol": 146516,
-      "market": "上市"
-    },
-    {
-      "code": "0050",
-      "name": "元大台灣50",
-      "buyVol": 98961,
-      "market": "上市"
-    },
-    {
-      "code": "1802",
-      "name": "台玻",
-      "buyVol": 63345,
-      "market": "上市"
-    },
-    {
-      "code": "00400A",
-      "name": "主動國泰動能高息",
-      "buyVol": 35497,
-      "market": "上市"
-    },
-    {
-      "code": "00405A",
-      "name": "主動富邦台灣龍耀",
-      "buyVol": 27674,
+      "code": "009828",
+      "name": "中信台日韓PCB",
+      "buyVol": 10887,
       "market": "上市"
     },
     {
       "code": "2313",
       "name": "華通",
-      "buyVol": 25400,
-      "market": "上市"
-    },
-    {
-      "code": "00407A",
-      "name": "主動凱基台灣",
-      "buyVol": 18741,
-      "market": "上市"
-    },
-    {
-      "code": "3481",
-      "name": "群創",
-      "buyVol": 18550,
-      "market": "上市"
-    },
-    {
-      "code": "2408",
-      "name": "南亞科",
-      "buyVol": 18216,
-      "market": "上市"
-    },
-    {
-      "code": "2344",
-      "name": "華邦電",
-      "buyVol": 16892,
-      "market": "上市"
-    },
-    {
-      "code": "3715",
-      "name": "定穎投控",
-      "buyVol": 16628,
-      "market": "上市"
-    },
-    {
-      "code": "2355",
-      "name": "敬鵬",
-      "buyVol": 16603,
-      "market": "上市"
-    },
-    {
-      "code": "2303",
-      "name": "聯電",
-      "buyVol": 16211,
-      "market": "上市"
-    },
-    {
-      "code": "2317",
-      "name": "鴻海",
-      "buyVol": 14399,
-      "market": "上市"
-    },
-    {
-      "code": "2618",
-      "name": "長榮航",
-      "buyVol": 14389,
-      "market": "上市"
-    },
-    {
-      "code": "00988A",
-      "name": "主動統一全球創新",
-      "buyVol": 14055,
-      "market": "上市"
-    },
-    {
-      "code": "009816",
-      "name": "凱基台灣TOP50",
-      "buyVol": 13566,
-      "market": "上市"
-    },
-    {
-      "code": "2330",
-      "name": "台積電",
-      "buyVol": 13449,
-      "market": "上市"
-    },
-    {
-      "code": "6770",
-      "name": "力積電",
-      "buyVol": 13311,
-      "market": "上市"
-    },
-    {
-      "code": "009829",
-      "name": "大華韓國KOSPI50",
-      "buyVol": 12080,
-      "market": "上市"
-    },
-    {
-      "code": "4916",
-      "name": "事欣科",
-      "buyVol": 11802,
+      "buyVol": 9592,
       "market": "上市"
     },
     {
       "code": "00991A",
       "name": "主動復華未來50",
-      "buyVol": 10505,
+      "buyVol": 5485,
       "market": "上市"
     },
     {
-      "code": "0052",
-      "name": "富邦科技",
-      "buyVol": 9970,
+      "code": "3481",
+      "name": "群創",
+      "buyVol": 5303,
       "market": "上市"
     },
     {
-      "code": "1301",
-      "name": "台塑",
-      "buyVol": 9829,
+      "code": "2330",
+      "name": "台積電",
+      "buyVol": 5001,
       "market": "上市"
     },
     {
-      "code": "1326",
-      "name": "台化",
-      "buyVol": 7667,
+      "code": "00988A",
+      "name": "主動統一全球創新",
+      "buyVol": 4274,
       "market": "上市"
     },
     {
-      "code": "2323",
-      "name": "中環",
-      "buyVol": 7024,
+      "code": "2027",
+      "name": "大成鋼",
+      "buyVol": 4217,
       "market": "上市"
     },
     {
-      "code": "2337",
-      "name": "旺宏",
-      "buyVol": 6826,
+      "code": "2609",
+      "name": "陽明",
+      "buyVol": 3503,
       "market": "上市"
     },
     {
-      "code": "00415A",
-      "name": "主動群益核心50",
-      "buyVol": 6817,
+      "code": "6282",
+      "name": "康舒",
+      "buyVol": 3279,
       "market": "上市"
     },
     {
-      "code": "00940",
-      "name": "元大台灣價值高息",
-      "buyVol": 6616,
+      "code": "6456",
+      "name": "GIS-KY",
+      "buyVol": 3232,
       "market": "上市"
     },
     {
-      "code": "00982A",
-      "name": "主動群益台灣強棒",
-      "buyVol": 6467,
+      "code": "2885",
+      "name": "元大金",
+      "buyVol": 3165,
+      "market": "上市"
+    },
+    {
+      "code": "2892",
+      "name": "第一金",
+      "buyVol": 3028,
+      "market": "上市"
+    },
+    {
+      "code": "3576",
+      "name": "聯合再生",
+      "buyVol": 3016,
+      "market": "上市"
+    },
+    {
+      "code": "6213",
+      "name": "聯茂",
+      "buyVol": 2945,
+      "market": "上市"
+    },
+    {
+      "code": "00405A",
+      "name": "主動富邦台灣龍耀",
+      "buyVol": 2742,
       "market": "上市"
     },
     {
       "code": "00990A",
       "name": "主動元大AI新經濟",
-      "buyVol": 6440,
+      "buyVol": 2692,
       "market": "上市"
     },
     {
-      "code": "00420A",
-      "name": "主動野村亞洲科技",
-      "buyVol": 6418,
+      "code": "0052",
+      "name": "富邦科技",
+      "buyVol": 2626,
       "market": "上市"
     },
     {
-      "code": "00891",
-      "name": "中信關鍵半導體",
-      "buyVol": 6125,
+      "code": "3715",
+      "name": "定穎投控",
+      "buyVol": 2620,
+      "market": "上市"
+    },
+    {
+      "code": "009829",
+      "name": "大華韓國KOSPI50",
+      "buyVol": 2503,
+      "market": "上市"
+    },
+    {
+      "code": "00409A",
+      "name": "主動復華全球50",
+      "buyVol": 2464,
+      "market": "上市"
+    },
+    {
+      "code": "6152",
+      "name": "百一",
+      "buyVol": 2331,
+      "market": "上市"
+    },
+    {
+      "code": "2615",
+      "name": "萬海",
+      "buyVol": 2270,
+      "market": "上市"
+    },
+    {
+      "code": "2464",
+      "name": "盟立",
+      "buyVol": 2099,
+      "market": "上市"
+    },
+    {
+      "code": "00418A",
+      "name": "主動復華台灣新星",
+      "buyVol": 2028,
+      "market": "上市"
+    },
+    {
+      "code": "00830",
+      "name": "國泰費城半導體",
+      "buyVol": 1885,
       "market": "上市"
     },
     {
       "code": "00412A",
       "name": "主動安聯亞半導體",
-      "buyVol": 4907,
+      "buyVol": 1726,
       "market": "上市"
     },
     {
-      "code": "2454",
-      "name": "聯發科",
-      "buyVol": 4774,
+      "code": "2484",
+      "name": "希華",
+      "buyVol": 1491,
       "market": "上市"
     },
     {
-      "code": "00416A",
-      "name": "主動台新臺灣中小",
-      "buyVol": 4622,
+      "code": "00400A",
+      "name": "主動國泰動能高息",
+      "buyVol": 1344,
       "market": "上市"
     },
     {
-      "code": "1101",
-      "name": "台泥",
-      "buyVol": 4621,
+      "code": "5876",
+      "name": "上海商銀",
+      "buyVol": 1321,
       "market": "上市"
     },
     {
-      "code": "6505",
-      "name": "台塑化",
-      "buyVol": 4447,
+      "code": "2353",
+      "name": "宏碁",
+      "buyVol": 1210,
       "market": "上市"
     },
     {
-      "code": "3006",
-      "name": "晶豪科",
-      "buyVol": 4440,
+      "code": "4576",
+      "name": "大銀微系統",
+      "buyVol": 1186,
       "market": "上市"
     },
     {
-      "code": "2492",
-      "name": "華新科",
-      "buyVol": 4339,
+      "code": "1477",
+      "name": "聚陽",
+      "buyVol": 1147,
       "market": "上市"
     },
     {
-      "code": "4958",
-      "name": "臻鼎-KY",
-      "buyVol": 4152,
+      "code": "00997A",
+      "name": "主動群益美國增長",
+      "buyVol": 1047,
       "market": "上市"
     },
     {
-      "code": "6116",
-      "name": "彩晶",
-      "buyVol": 3928,
+      "code": "1808",
+      "name": "潤隆",
+      "buyVol": 1020,
       "market": "上市"
     },
     {
-      "code": "9933",
-      "name": "中鼎",
-      "buyVol": 3829,
+      "code": "00961",
+      "name": "FT臺灣永續高息",
+      "buyVol": 918,
       "market": "上市"
     },
     {
-      "code": "00985A",
-      "name": "主動野村台灣50",
-      "buyVol": 3806,
+      "code": "00951",
+      "name": "台新日本半導體",
+      "buyVol": 906,
       "market": "上市"
     },
     {
-      "code": "00663L",
-      "name": "國泰臺灣加權正2",
-      "buyVol": 3789,
+      "code": "2105",
+      "name": "正新",
+      "buyVol": 832,
       "market": "上市"
     },
     {
-      "code": "2610",
-      "name": "華航",
-      "buyVol": 3755,
+      "code": "6285",
+      "name": "啟碁",
+      "buyVol": 806,
       "market": "上市"
     },
     {
-      "code": "00673R",
-      "name": "期元大S＆P原油反1",
-      "buyVol": 3237,
+      "code": "009821",
+      "name": "野村稀土關鍵資源",
+      "buyVol": 790,
       "market": "上市"
     },
     {
-      "code": "1815",
-      "name": "富喬",
-      "buyVol": 17299,
-      "market": "上櫃"
+      "code": "00940",
+      "name": "元大台灣價值高息",
+      "buyVol": 775,
+      "market": "上市"
     },
     {
-      "code": "00679B",
-      "name": "元大美債20年",
-      "buyVol": 8247,
-      "market": "上櫃"
+      "code": "2834",
+      "name": "臺企銀",
+      "buyVol": 770,
+      "market": "上市"
     },
     {
       "code": "3105",
       "name": "穩懋",
-      "buyVol": 6763,
-      "market": "上櫃"
-    },
-    {
-      "code": "6147",
-      "name": "頎邦",
-      "buyVol": 5394,
-      "market": "上櫃"
-    },
-    {
-      "code": "00937B",
-      "name": "群益ESG投等債20+",
-      "buyVol": 4743,
-      "market": "上櫃"
-    },
-    {
-      "code": "00687B",
-      "name": "國泰20年美債",
-      "buyVol": 4364,
-      "market": "上櫃"
-    },
-    {
-      "code": "5314",
-      "name": "世紀*",
-      "buyVol": 3421,
-      "market": "上櫃"
-    },
-    {
-      "code": "1785",
-      "name": "光洋科",
-      "buyVol": 2937,
-      "market": "上櫃"
-    },
-    {
-      "code": "3691",
-      "name": "碩禾",
-      "buyVol": 2540,
-      "market": "上櫃"
-    },
-    {
-      "code": "6190",
-      "name": "萬泰科",
-      "buyVol": 2349,
-      "market": "上櫃"
-    },
-    {
-      "code": "3264",
-      "name": "欣銓",
-      "buyVol": 2188,
-      "market": "上櫃"
-    },
-    {
-      "code": "8299",
-      "name": "群聯",
-      "buyVol": 1940,
-      "market": "上櫃"
-    },
-    {
-      "code": "6221",
-      "name": "晉泰",
-      "buyVol": 1753,
-      "market": "上櫃"
-    },
-    {
-      "code": "6488",
-      "name": "環球晶",
-      "buyVol": 1749,
-      "market": "上櫃"
-    },
-    {
-      "code": "5475",
-      "name": "德宏",
-      "buyVol": 1742,
-      "market": "上櫃"
-    },
-    {
-      "code": "8358",
-      "name": "金居",
-      "buyVol": 1728,
-      "market": "上櫃"
-    },
-    {
-      "code": "5340",
-      "name": "建榮",
-      "buyVol": 1722,
-      "market": "上櫃"
-    },
-    {
-      "code": "3293",
-      "name": "鈊象",
-      "buyVol": 1706,
-      "market": "上櫃"
-    },
-    {
-      "code": "3491",
-      "name": "昇達科",
-      "buyVol": 1695,
-      "market": "上櫃"
-    },
-    {
-      "code": "8415",
-      "name": "大國鋼",
-      "buyVol": 1592,
-      "market": "上櫃"
-    },
-    {
-      "code": "3374",
-      "name": "精材",
-      "buyVol": 1539,
+      "buyVol": 7633,
       "market": "上櫃"
     },
     {
       "code": "4533",
       "name": "協易機",
-      "buyVol": 1517,
+      "buyVol": 3635,
       "market": "上櫃"
     },
     {
-      "code": "00720B",
-      "name": "元大投資級公司債",
-      "buyVol": 1472,
+      "code": "5457",
+      "name": "宣德",
+      "buyVol": 1989,
       "market": "上櫃"
     },
     {
-      "code": "00795B",
-      "name": "中信美國公債20年",
-      "buyVol": 1451,
+      "code": "8415",
+      "name": "大國鋼",
+      "buyVol": 1713,
       "market": "上櫃"
     },
     {
-      "code": "5351",
-      "name": "鈺創",
-      "buyVol": 1435,
+      "code": "00679B",
+      "name": "元大美債20年",
+      "buyVol": 1402,
       "market": "上櫃"
     },
     {
-      "code": "6173",
-      "name": "信昌電",
-      "buyVol": 1418,
-      "market": "上櫃"
-    },
-    {
-      "code": "5483",
-      "name": "中美晶",
-      "buyVol": 1251,
-      "market": "上櫃"
-    },
-    {
-      "code": "3260",
-      "name": "威剛",
-      "buyVol": 1150,
-      "market": "上櫃"
-    },
-    {
-      "code": "6244",
-      "name": "茂迪",
-      "buyVol": 1083,
-      "market": "上櫃"
-    },
-    {
-      "code": "6150",
-      "name": "撼訊",
-      "buyVol": 1081,
-      "market": "上櫃"
-    },
-    {
-      "code": "6163",
-      "name": "華電網",
-      "buyVol": 1044,
-      "market": "上櫃"
-    },
-    {
-      "code": "5230",
-      "name": "雷笛克光學",
-      "buyVol": 964,
-      "market": "上櫃"
-    },
-    {
-      "code": "6217",
-      "name": "中探針",
-      "buyVol": 935,
-      "market": "上櫃"
-    },
-    {
-      "code": "2221",
-      "name": "大甲",
-      "buyVol": 922,
-      "market": "上櫃"
-    },
-    {
-      "code": "8042",
-      "name": "金山電",
-      "buyVol": 914,
-      "market": "上櫃"
-    },
-    {
-      "code": "3624",
-      "name": "光頡",
-      "buyVol": 866,
+      "code": "6140",
+      "name": "訊達",
+      "buyVol": 1039,
       "market": "上櫃"
     },
     {
       "code": "6925",
       "name": "意藍",
-      "buyVol": 792,
+      "buyVol": 803,
       "market": "上櫃"
     },
     {
-      "code": "5498",
-      "name": "凱崴",
-      "buyVol": 791,
+      "code": "5347",
+      "name": "世界",
+      "buyVol": 714,
       "market": "上櫃"
     },
     {
-      "code": "5425",
-      "name": "台半",
-      "buyVol": 784,
+      "code": "4909",
+      "name": "新復興",
+      "buyVol": 598,
+      "market": "上櫃"
+    },
+    {
+      "code": "5490",
+      "name": "同亨",
+      "buyVol": 581,
+      "market": "上櫃"
+    },
+    {
+      "code": "7717",
+      "name": "萊德光電-KY",
+      "buyVol": 546,
       "market": "上櫃"
     },
     {
       "code": "00411A",
       "name": "主動統一前沿科技",
-      "buyVol": 765,
+      "buyVol": 529,
+      "market": "上櫃"
+    },
+    {
+      "code": "3178",
+      "name": "公準",
+      "buyVol": 317,
+      "market": "上櫃"
+    },
+    {
+      "code": "5351",
+      "name": "鈺創",
+      "buyVol": 317,
+      "market": "上櫃"
+    },
+    {
+      "code": "3264",
+      "name": "欣銓",
+      "buyVol": 310,
+      "market": "上櫃"
+    },
+    {
+      "code": "5904",
+      "name": "寶雅*",
+      "buyVol": 310,
+      "market": "上櫃"
+    },
+    {
+      "code": "00687B",
+      "name": "國泰20年美債",
+      "buyVol": 287,
+      "market": "上櫃"
+    },
+    {
+      "code": "009823",
+      "name": "群益S＆P500",
+      "buyVol": 218,
+      "market": "上櫃"
+    },
+    {
+      "code": "00720B",
+      "name": "元大投資級公司債",
+      "buyVol": 213,
+      "market": "上櫃"
+    },
+    {
+      "code": "00877",
+      "name": "復華中國5G",
+      "buyVol": 200,
       "market": "上櫃"
     },
     {
       "code": "00751B",
       "name": "元大AAA至A公司債",
-      "buyVol": 749,
+      "buyVol": 190,
+      "market": "上櫃"
+    },
+    {
+      "code": "6134",
+      "name": "萬旭",
+      "buyVol": 185,
+      "market": "上櫃"
+    },
+    {
+      "code": "3293",
+      "name": "鈊象",
+      "buyVol": 182,
+      "market": "上櫃"
+    },
+    {
+      "code": "6667",
+      "name": "信紘科",
+      "buyVol": 181,
+      "market": "上櫃"
+    },
+    {
+      "code": "1569",
+      "name": "濱川",
+      "buyVol": 170,
+      "market": "上櫃"
+    },
+    {
+      "code": "6156",
+      "name": "松上",
+      "buyVol": 138,
+      "market": "上櫃"
+    },
+    {
+      "code": "3491",
+      "name": "昇達科",
+      "buyVol": 132,
+      "market": "上櫃"
+    },
+    {
+      "code": "009815",
+      "name": "大華美國MAG7+",
+      "buyVol": 132,
       "market": "上櫃"
     },
     {
       "code": "00955",
       "name": "中信日本商社",
-      "buyVol": 732,
+      "buyVol": 120,
       "market": "上櫃"
     },
     {
-      "code": "6234",
-      "name": "高僑",
-      "buyVol": 688,
+      "code": "3163",
+      "name": "波若威",
+      "buyVol": 101,
       "market": "上櫃"
     },
     {
-      "code": "4991",
-      "name": "環宇-KY",
-      "buyVol": 657,
+      "code": "4744",
+      "name": "皇將",
+      "buyVol": 96,
+      "market": "上櫃"
+    },
+    {
+      "code": "3685",
+      "name": "元創精密",
+      "buyVol": 93,
+      "market": "上櫃"
+    },
+    {
+      "code": "6284",
+      "name": "佳邦",
+      "buyVol": 91,
+      "market": "上櫃"
+    },
+    {
+      "code": "1595",
+      "name": "川寶",
+      "buyVol": 90,
       "market": "上櫃"
     },
     {
       "code": "00948B",
       "name": "中信優息投資級債",
-      "buyVol": 583,
+      "buyVol": 83,
       "market": "上櫃"
     },
     {
-      "code": "6690",
-      "name": "安碁資訊",
-      "buyVol": 576,
+      "code": "6199",
+      "name": "天品",
+      "buyVol": 77,
+      "market": "上櫃"
+    },
+    {
+      "code": "6245",
+      "name": "立端",
+      "buyVol": 71,
+      "market": "上櫃"
+    },
+    {
+      "code": "6188",
+      "name": "廣明",
+      "buyVol": 69,
+      "market": "上櫃"
+    },
+    {
+      "code": "6609",
+      "name": "瀧澤科",
+      "buyVol": 67,
+      "market": "上櫃"
+    },
+    {
+      "code": "6922",
+      "name": "宸曜",
+      "buyVol": 62,
+      "market": "上櫃"
+    },
+    {
+      "code": "7709",
+      "name": "榮田",
+      "buyVol": 60,
+      "market": "上櫃"
+    },
+    {
+      "code": "8027",
+      "name": "鈦昇",
+      "buyVol": 58,
+      "market": "上櫃"
+    },
+    {
+      "code": "6146",
+      "name": "耕興",
+      "buyVol": 57,
+      "market": "上櫃"
+    },
+    {
+      "code": "00931B",
+      "name": "統一美債20年",
+      "buyVol": 56,
+      "market": "上櫃"
+    },
+    {
+      "code": "6425",
+      "name": "易發",
+      "buyVol": 51,
+      "market": "上櫃"
+    },
+    {
+      "code": "4760",
+      "name": "勤凱",
+      "buyVol": 51,
+      "market": "上櫃"
+    },
+    {
+      "code": "6186",
+      "name": "新潤",
+      "buyVol": 51,
+      "market": "上櫃"
+    },
+    {
+      "code": "009814",
+      "name": "富邦標普500",
+      "buyVol": 50,
+      "market": "上櫃"
+    },
+    {
+      "code": "3379",
+      "name": "彬台",
+      "buyVol": 50,
+      "market": "上櫃"
+    },
+    {
+      "code": "5289",
+      "name": "宜鼎",
+      "buyVol": 49,
+      "market": "上櫃"
+    },
+    {
+      "code": "00631L",
+      "name": "元大台灣50正2",
+      "buyVol": 257601,
+      "market": "上市"
+    },
+    {
+      "code": "00685L",
+      "name": "群益臺灣加權正2",
+      "buyVol": 218968,
+      "market": "上市"
+    },
+    {
+      "code": "00981A",
+      "name": "主動統一台股增長",
+      "buyVol": 165041,
+      "market": "上市"
+    },
+    {
+      "code": "00403A",
+      "name": "主動統一升級50",
+      "buyVol": 151137,
+      "market": "上市"
+    },
+    {
+      "code": "0050",
+      "name": "元大台灣50",
+      "buyVol": 101690,
+      "market": "上市"
+    },
+    {
+      "code": "1802",
+      "name": "台玻",
+      "buyVol": 63303,
+      "market": "上市"
+    },
+    {
+      "code": "00400A",
+      "name": "主動國泰動能高息",
+      "buyVol": 34370,
+      "market": "上市"
+    },
+    {
+      "code": "00405A",
+      "name": "主動富邦台灣龍耀",
+      "buyVol": 31077,
+      "market": "上市"
+    },
+    {
+      "code": "2313",
+      "name": "華通",
+      "buyVol": 26094,
+      "market": "上市"
+    },
+    {
+      "code": "2355",
+      "name": "敬鵬",
+      "buyVol": 22321,
+      "market": "上市"
+    },
+    {
+      "code": "3481",
+      "name": "群創",
+      "buyVol": 21034,
+      "market": "上市"
+    },
+    {
+      "code": "3715",
+      "name": "定穎投控",
+      "buyVol": 19252,
+      "market": "上市"
+    },
+    {
+      "code": "6443",
+      "name": "元晶",
+      "buyVol": 18819,
+      "market": "上市"
+    },
+    {
+      "code": "2367",
+      "name": "燿華",
+      "buyVol": 18506,
+      "market": "上市"
+    },
+    {
+      "code": "00407A",
+      "name": "主動凱基台灣",
+      "buyVol": 17668,
+      "market": "上市"
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "buyVol": 17056,
+      "market": "上市"
+    },
+    {
+      "code": "00991A",
+      "name": "主動復華未來50",
+      "buyVol": 15053,
+      "market": "上市"
+    },
+    {
+      "code": "00896",
+      "name": "中信綠能及電動車",
+      "buyVol": 14644,
+      "market": "上市"
+    },
+    {
+      "code": "2890",
+      "name": "永豐金",
+      "buyVol": 14184,
+      "market": "上市"
+    },
+    {
+      "code": "2618",
+      "name": "長榮航",
+      "buyVol": 14092,
+      "market": "上市"
+    },
+    {
+      "code": "009829",
+      "name": "大華韓國KOSPI50",
+      "buyVol": 13611,
+      "market": "上市"
+    },
+    {
+      "code": "00988A",
+      "name": "主動統一全球創新",
+      "buyVol": 13488,
+      "market": "上市"
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "buyVol": 12407,
+      "market": "上市"
+    },
+    {
+      "code": "0052",
+      "name": "富邦科技",
+      "buyVol": 10808,
+      "market": "上市"
+    },
+    {
+      "code": "2409",
+      "name": "友達",
+      "buyVol": 10334,
+      "market": "上市"
+    },
+    {
+      "code": "009828",
+      "name": "中信台日韓PCB",
+      "buyVol": 9859,
+      "market": "上市"
+    },
+    {
+      "code": "4916",
+      "name": "事欣科",
+      "buyVol": 8282,
+      "market": "上市"
+    },
+    {
+      "code": "00990A",
+      "name": "主動元大AI新經濟",
+      "buyVol": 7425,
+      "market": "上市"
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "buyVol": 7153,
+      "market": "上市"
+    },
+    {
+      "code": "2892",
+      "name": "第一金",
+      "buyVol": 6986,
+      "market": "上市"
+    },
+    {
+      "code": "00412A",
+      "name": "主動安聯亞半導體",
+      "buyVol": 6547,
+      "market": "上市"
+    },
+    {
+      "code": "00420A",
+      "name": "主動野村亞洲科技",
+      "buyVol": 6520,
+      "market": "上市"
+    },
+    {
+      "code": "00415A",
+      "name": "主動群益核心50",
+      "buyVol": 6445,
+      "market": "上市"
+    },
+    {
+      "code": "1326",
+      "name": "台化",
+      "buyVol": 6352,
+      "market": "上市"
+    },
+    {
+      "code": "2885",
+      "name": "元大金",
+      "buyVol": 6293,
+      "market": "上市"
+    },
+    {
+      "code": "2609",
+      "name": "陽明",
+      "buyVol": 6181,
+      "market": "上市"
+    },
+    {
+      "code": "00982A",
+      "name": "主動群益台灣強棒",
+      "buyVol": 6116,
+      "market": "上市"
+    },
+    {
+      "code": "00891",
+      "name": "中信關鍵半導體",
+      "buyVol": 6018,
+      "market": "上市"
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "buyVol": 5969,
+      "market": "上市"
+    },
+    {
+      "code": "00992A",
+      "name": "主動群益科技創新",
+      "buyVol": 5740,
+      "market": "上市"
+    },
+    {
+      "code": "2886",
+      "name": "兆豐金",
+      "buyVol": 5459,
+      "market": "上市"
+    },
+    {
+      "code": "1301",
+      "name": "台塑",
+      "buyVol": 5435,
+      "market": "上市"
+    },
+    {
+      "code": "009816",
+      "name": "凱基台灣TOP50",
+      "buyVol": 5435,
+      "market": "上市"
+    },
+    {
+      "code": "6282",
+      "name": "康舒",
+      "buyVol": 5419,
+      "market": "上市"
+    },
+    {
+      "code": "4958",
+      "name": "臻鼎-KY",
+      "buyVol": 5336,
+      "market": "上市"
+    },
+    {
+      "code": "00416A",
+      "name": "主動台新臺灣中小",
+      "buyVol": 5156,
+      "market": "上市"
+    },
+    {
+      "code": "00940",
+      "name": "元大台灣價值高息",
+      "buyVol": 5155,
+      "market": "上市"
+    },
+    {
+      "code": "2464",
+      "name": "盟立",
+      "buyVol": 4781,
+      "market": "上市"
+    },
+    {
+      "code": "6456",
+      "name": "GIS-KY",
+      "buyVol": 4715,
+      "market": "上市"
+    },
+    {
+      "code": "2323",
+      "name": "中環",
+      "buyVol": 4706,
+      "market": "上市"
+    },
+    {
+      "code": "3105",
+      "name": "穩懋",
+      "buyVol": 17830,
+      "market": "上櫃"
+    },
+    {
+      "code": "1815",
+      "name": "富喬",
+      "buyVol": 6946,
+      "market": "上櫃"
+    },
+    {
+      "code": "00679B",
+      "name": "元大美債20年",
+      "buyVol": 5811,
+      "market": "上櫃"
+    },
+    {
+      "code": "4533",
+      "name": "協易機",
+      "buyVol": 5275,
+      "market": "上櫃"
+    },
+    {
+      "code": "8415",
+      "name": "大國鋼",
+      "buyVol": 3072,
+      "market": "上櫃"
+    },
+    {
+      "code": "5314",
+      "name": "世紀*",
+      "buyVol": 3007,
+      "market": "上櫃"
+    },
+    {
+      "code": "3264",
+      "name": "欣銓",
+      "buyVol": 2954,
+      "market": "上櫃"
+    },
+    {
+      "code": "00687B",
+      "name": "國泰20年美債",
+      "buyVol": 2666,
+      "market": "上櫃"
+    },
+    {
+      "code": "1785",
+      "name": "光洋科",
+      "buyVol": 2558,
+      "market": "上櫃"
+    },
+    {
+      "code": "6147",
+      "name": "頎邦",
+      "buyVol": 2323,
+      "market": "上櫃"
+    },
+    {
+      "code": "5351",
+      "name": "鈺創",
+      "buyVol": 2251,
+      "market": "上櫃"
+    },
+    {
+      "code": "8299",
+      "name": "群聯",
+      "buyVol": 2154,
+      "market": "上櫃"
+    },
+    {
+      "code": "6140",
+      "name": "訊達",
+      "buyVol": 2009,
+      "market": "上櫃"
+    },
+    {
+      "code": "3293",
+      "name": "鈊象",
+      "buyVol": 1874,
+      "market": "上櫃"
+    },
+    {
+      "code": "5457",
+      "name": "宣德",
+      "buyVol": 1828,
+      "market": "上櫃"
+    },
+    {
+      "code": "3491",
+      "name": "昇達科",
+      "buyVol": 1754,
+      "market": "上櫃"
+    },
+    {
+      "code": "6925",
+      "name": "意藍",
+      "buyVol": 1644,
+      "market": "上櫃"
+    },
+    {
+      "code": "3691",
+      "name": "碩禾",
+      "buyVol": 1603,
+      "market": "上櫃"
+    },
+    {
+      "code": "8358",
+      "name": "金居",
+      "buyVol": 1439,
+      "market": "上櫃"
+    },
+    {
+      "code": "5475",
+      "name": "德宏",
+      "buyVol": 1273,
+      "market": "上櫃"
+    },
+    {
+      "code": "00411A",
+      "name": "主動統一前沿科技",
+      "buyVol": 1144,
+      "market": "上櫃"
+    },
+    {
+      "code": "6221",
+      "name": "晉泰",
+      "buyVol": 1137,
+      "market": "上櫃"
+    },
+    {
+      "code": "5340",
+      "name": "建榮",
+      "buyVol": 1058,
+      "market": "上櫃"
+    },
+    {
+      "code": "5483",
+      "name": "中美晶",
+      "buyVol": 1031,
+      "market": "上櫃"
+    },
+    {
+      "code": "6150",
+      "name": "撼訊",
+      "buyVol": 1010,
+      "market": "上櫃"
+    },
+    {
+      "code": "7717",
+      "name": "萊德光電-KY",
+      "buyVol": 974,
+      "market": "上櫃"
+    },
+    {
+      "code": "00720B",
+      "name": "元大投資級公司債",
+      "buyVol": 778,
+      "market": "上櫃"
+    },
+    {
+      "code": "5425",
+      "name": "台半",
+      "buyVol": 730,
+      "market": "上櫃"
+    },
+    {
+      "code": "5904",
+      "name": "寶雅*",
+      "buyVol": 717,
+      "market": "上櫃"
+    },
+    {
+      "code": "6234",
+      "name": "高僑",
+      "buyVol": 713,
+      "market": "上櫃"
+    },
+    {
+      "code": "00795B",
+      "name": "中信美國公債20年",
+      "buyVol": 706,
+      "market": "上櫃"
+    },
+    {
+      "code": "6667",
+      "name": "信紘科",
+      "buyVol": 661,
       "market": "上櫃"
     },
     {
       "code": "5202",
       "name": "力新",
-      "buyVol": 556,
+      "buyVol": 638,
+      "market": "上櫃"
+    },
+    {
+      "code": "8086",
+      "name": "宏捷科",
+      "buyVol": 633,
+      "market": "上櫃"
+    },
+    {
+      "code": "00955",
+      "name": "中信日本商社",
+      "buyVol": 600,
+      "market": "上櫃"
+    },
+    {
+      "code": "4909",
+      "name": "新復興",
+      "buyVol": 563,
+      "market": "上櫃"
+    },
+    {
+      "code": "00937B",
+      "name": "群益ESG投等債20+",
+      "buyVol": 499,
+      "market": "上櫃"
+    },
+    {
+      "code": "6146",
+      "name": "耕興",
+      "buyVol": 497,
+      "market": "上櫃"
+    },
+    {
+      "code": "3624",
+      "name": "光頡",
+      "buyVol": 496,
+      "market": "上櫃"
+    },
+    {
+      "code": "5289",
+      "name": "宜鼎",
+      "buyVol": 487,
+      "market": "上櫃"
+    },
+    {
+      "code": "3081",
+      "name": "聯亞",
+      "buyVol": 475,
+      "market": "上櫃"
+    },
+    {
+      "code": "3324",
+      "name": "雙鴻",
+      "buyVol": 424,
+      "market": "上櫃"
+    },
+    {
+      "code": "6425",
+      "name": "易發",
+      "buyVol": 424,
+      "market": "上櫃"
+    },
+    {
+      "code": "8089",
+      "name": "康全電訊",
+      "buyVol": 417,
+      "market": "上櫃"
+    },
+    {
+      "code": "6173",
+      "name": "信昌電",
+      "buyVol": 413,
+      "market": "上櫃"
+    },
+    {
+      "code": "5230",
+      "name": "雷笛克光學",
+      "buyVol": 405,
+      "market": "上櫃"
+    },
+    {
+      "code": "4991",
+      "name": "環宇-KY",
+      "buyVol": 399,
+      "market": "上櫃"
+    },
+    {
+      "code": "6284",
+      "name": "佳邦",
+      "buyVol": 379,
+      "market": "上櫃"
+    },
+    {
+      "code": "8064",
+      "name": "東捷",
+      "buyVol": 369,
       "market": "上櫃"
     },
     {
       "code": "00888",
       "name": "永豐台灣ESG",
-      "buyVol": 549,
-      "market": "上櫃"
-    },
-    {
-      "code": "4979",
-      "name": "華星光",
-      "buyVol": 548,
-      "market": "上櫃"
-    },
-    {
-      "code": "00725B",
-      "name": "國泰投資級公司債",
-      "buyVol": 543,
+      "buyVol": 359,
       "market": "上櫃"
     }
   ]
@@ -6006,44 +6306,39 @@ const TURNOVER_RATE = {
 };
 
 const HOLDINGS_0051 = {
-  "date": "2026/12/01",
+  "date": "2026/12/02",
   "sourceName": "0051 官方成分股 (元大中型100)",
   "sourceUrl": "https://www.moneydj.com/ETF/X/Basic/Basic0007B.xdjhtm?etfid=0051.TW",
   "stocks": [
     {
       "code": "2379",
       "name": "瑞昱",
-      "weight": "3.61%"
+      "weight": "3.66%"
     },
     {
       "code": "3661",
       "name": "世芯-KY",
-      "weight": "3.54%"
+      "weight": "3.34%"
     },
     {
       "code": "3481",
       "name": "群創",
-      "weight": "2.68%"
-    },
-    {
-      "code": "1301",
-      "name": "台塑",
-      "weight": "2.65%"
+      "weight": "2.69%"
     },
     {
       "code": "3034",
       "name": "聯詠",
-      "weight": "2.60%"
+      "weight": "2.66%"
+    },
+    {
+      "code": "1301",
+      "name": "台塑",
+      "weight": "2.61%"
     },
     {
       "code": "2313",
       "name": "華通",
-      "weight": "2.35%"
-    },
-    {
-      "code": "1326",
-      "name": "台化",
-      "weight": "2.28%"
+      "weight": "2.42%"
     },
     {
       "code": "3044",
@@ -6051,19 +6346,19 @@ const HOLDINGS_0051 = {
       "weight": "2.23%"
     },
     {
+      "code": "1326",
+      "name": "台化",
+      "weight": "2.22%"
+    },
+    {
       "code": "2801",
       "name": "彰銀",
-      "weight": "2.04%"
+      "weight": "2.05%"
     },
     {
-      "code": "3189",
-      "name": "景碩",
-      "weight": "2.02%"
-    },
-    {
-      "code": "6770",
-      "name": "力積電",
-      "weight": "2.00%"
+      "code": "5876",
+      "name": "上海商銀",
+      "weight": "2.03%"
     },
     {
       "code": "2002",
@@ -6071,39 +6366,49 @@ const HOLDINGS_0051 = {
       "weight": "1.97%"
     },
     {
-      "code": "5876",
-      "name": "上海商銀",
-      "weight": "1.94%"
+      "code": "3189",
+      "name": "景碩",
+      "weight": "1.96%"
     },
     {
-      "code": "2404",
-      "name": "漢唐",
-      "weight": "1.74%"
+      "code": "6770",
+      "name": "力積電",
+      "weight": "1.95%"
     },
     {
       "code": "4938",
       "name": "和碩",
-      "weight": "1.73%"
+      "weight": "1.72%"
+    },
+    {
+      "code": "2404",
+      "name": "漢唐",
+      "weight": "1.72%"
     },
     {
       "code": "1101",
       "name": "台泥",
-      "weight": "1.69%"
+      "weight": "1.70%"
     },
     {
       "code": "2409",
       "name": "友達",
-      "weight": "1.62%"
+      "weight": "1.61%"
     },
     {
       "code": "2207",
       "name": "和泰車",
-      "weight": "1.53%"
+      "weight": "1.55%"
+    },
+    {
+      "code": "2615",
+      "name": "萬海",
+      "weight": "1.52%"
     },
     {
       "code": "6239",
       "name": "力成",
-      "weight": "1.52%"
+      "weight": "1.51%"
     },
     {
       "code": "2376",
@@ -6116,24 +6421,19 @@ const HOLDINGS_0051 = {
       "weight": "1.46%"
     },
     {
-      "code": "2615",
-      "name": "萬海",
-      "weight": "1.44%"
+      "code": "3533",
+      "name": "嘉澤",
+      "weight": "1.43%"
     },
     {
       "code": "2337",
       "name": "旺宏",
-      "weight": "1.42%"
-    },
-    {
-      "code": "3533",
-      "name": "嘉澤",
-      "weight": "1.37%"
+      "weight": "1.38%"
     },
     {
       "code": "3036",
       "name": "文曄",
-      "weight": "1.32%"
+      "weight": "1.31%"
     },
     {
       "code": "2618",
@@ -6143,81 +6443,81 @@ const HOLDINGS_0051 = {
     {
       "code": "5871",
       "name": "中租-KY",
-      "weight": "1.28%"
+      "weight": "1.29%"
     },
     {
       "code": "2834",
       "name": "臺企銀",
-      "weight": "1.24%"
+      "weight": "1.26%"
     },
     {
       "code": "3702",
       "name": "大聯大",
-      "weight": "1.22%"
-    },
-    {
-      "code": "6415",
-      "name": "矽力*-KY",
-      "weight": "1.20%"
-    },
-    {
-      "code": "2324",
-      "name": "仁寶",
-      "weight": "1.11%"
-    },
-    {
-      "code": "2912",
-      "name": "統一超",
-      "weight": "1.08%"
+      "weight": "1.24%"
     },
     {
       "code": "6213",
       "name": "聯茂",
-      "weight": "1.08%"
+      "weight": "1.18%"
     },
     {
-      "code": "6805",
-      "name": "富世達",
-      "weight": "1.04%"
+      "code": "6415",
+      "name": "矽力*-KY",
+      "weight": "1.17%"
     },
     {
-      "code": "6515",
-      "name": "穎崴",
-      "weight": "1.01%"
+      "code": "2912",
+      "name": "統一超",
+      "weight": "1.10%"
+    },
+    {
+      "code": "2324",
+      "name": "仁寶",
+      "weight": "1.10%"
     },
     {
       "code": "2609",
       "name": "陽明",
-      "weight": "1.00%"
+      "weight": "1.03%"
     },
     {
       "code": "2356",
       "name": "英業達",
+      "weight": "1.00%"
+    },
+    {
+      "code": "6805",
+      "name": "富世達",
+      "weight": "1.00%"
+    },
+    {
+      "code": "8996",
+      "name": "高力",
       "weight": "0.99%"
     },
     {
       "code": "6139",
       "name": "亞翔",
-      "weight": "0.99%"
+      "weight": "0.97%"
+    },
+    {
+      "code": "6515",
+      "name": "穎崴",
+      "weight": "0.94%"
     },
     {
       "code": "2347",
       "name": "聯強",
-      "weight": "0.91%"
+      "weight": "0.93%"
     },
     {
       "code": "2049",
       "name": "上銀",
-      "weight": "0.91%"
+      "weight": "0.90%"
     },
     {
       "code": "1605",
       "name": "華新",
-      "weight": "0.90%"
-    },
-    {
-      "code": "8996",
-      "name": "高力",
       "weight": "0.89%"
     },
     {
@@ -6226,39 +6526,39 @@ const HOLDINGS_0051 = {
       "weight": "0.88%"
     },
     {
-      "code": "1519",
-      "name": "華城",
-      "weight": "0.86%"
-    },
-    {
       "code": "2474",
       "name": "可成",
-      "weight": "0.86%"
-    },
-    {
-      "code": "1560",
-      "name": "中砂",
-      "weight": "0.83%"
+      "weight": "0.88%"
     },
     {
       "code": "2027",
       "name": "大成鋼",
-      "weight": "0.82%"
+      "weight": "0.86%"
     },
     {
       "code": "1402",
       "name": "遠東新",
+      "weight": "0.83%"
+    },
+    {
+      "code": "1519",
+      "name": "華城",
       "weight": "0.82%"
+    },
+    {
+      "code": "1560",
+      "name": "中砂",
+      "weight": "0.81%"
     },
     {
       "code": "2353",
       "name": "宏碁",
-      "weight": "0.80%"
+      "weight": "0.81%"
     },
     {
       "code": "1102",
       "name": "亞泥",
-      "weight": "0.78%"
+      "weight": "0.79%"
     },
     {
       "code": "6285",
@@ -6266,49 +6566,34 @@ const HOLDINGS_0051 = {
       "weight": "0.78%"
     },
     {
+      "code": "1476",
+      "name": "儒鴻",
+      "weight": "0.75%"
+    },
+    {
       "code": "1504",
       "name": "東元",
-      "weight": "0.76%"
+      "weight": "0.74%"
     },
     {
       "code": "5434",
       "name": "崇越",
-      "weight": "0.75%"
-    },
-    {
-      "code": "1476",
-      "name": "儒鴻",
       "weight": "0.74%"
-    },
-    {
-      "code": "2492",
-      "name": "華新科",
-      "weight": "0.72%"
     },
     {
       "code": "6257",
       "name": "矽格",
-      "weight": "0.72%"
+      "weight": "0.73%"
     },
     {
-      "code": "6442",
-      "name": "光聖",
-      "weight": "0.69%"
-    },
-    {
-      "code": "6919",
-      "name": "康霈*",
-      "weight": "0.68%"
+      "code": "2492",
+      "name": "華新科",
+      "weight": "0.71%"
     },
     {
       "code": "2610",
       "name": "華航",
-      "weight": "0.68%"
-    },
-    {
-      "code": "1802",
-      "name": "台玻",
-      "weight": "0.68%"
+      "weight": "0.69%"
     },
     {
       "code": "2812",
@@ -6316,9 +6601,29 @@ const HOLDINGS_0051 = {
       "weight": "0.67%"
     },
     {
+      "code": "1802",
+      "name": "台玻",
+      "weight": "0.67%"
+    },
+    {
+      "code": "6442",
+      "name": "光聖",
+      "weight": "0.67%"
+    },
+    {
+      "code": "6919",
+      "name": "康霈*",
+      "weight": "0.67%"
+    },
+    {
+      "code": "3023",
+      "name": "信邦",
+      "weight": "0.64%"
+    },
+    {
       "code": "2455",
       "name": "全新",
-      "weight": "0.64%"
+      "weight": "0.63%"
     },
     {
       "code": "8464",
@@ -6331,18 +6636,13 @@ const HOLDINGS_0051 = {
       "weight": "0.62%"
     },
     {
-      "code": "3023",
-      "name": "信邦",
-      "weight": "0.62%"
+      "code": "3706",
+      "name": "神達",
+      "weight": "0.59%"
     },
     {
       "code": "6531",
       "name": "愛普*",
-      "weight": "0.60%"
-    },
-    {
-      "code": "3706",
-      "name": "神達",
       "weight": "0.59%"
     },
     {
@@ -6351,24 +6651,24 @@ const HOLDINGS_0051 = {
       "weight": "0.58%"
     },
     {
-      "code": "1513",
-      "name": "中興電",
-      "weight": "0.57%"
-    },
-    {
       "code": "3026",
       "name": "禾伸堂",
       "weight": "0.55%"
     },
     {
+      "code": "1513",
+      "name": "中興電",
+      "weight": "0.55%"
+    },
+    {
       "code": "2542",
       "name": "興富發",
-      "weight": "0.52%"
+      "weight": "0.53%"
     },
     {
       "code": "7750",
       "name": "新代",
-      "weight": "0.52%"
+      "weight": "0.53%"
     },
     {
       "code": "6409",
@@ -6381,34 +6681,34 @@ const HOLDINGS_0051 = {
       "weight": "0.51%"
     },
     {
-      "code": "3006",
-      "name": "晶豪科",
+      "code": "2354",
+      "name": "鴻準",
       "weight": "0.50%"
     },
     {
       "code": "2633",
       "name": "台灣高鐵",
-      "weight": "0.49%"
+      "weight": "0.50%"
     },
     {
-      "code": "1717",
-      "name": "長興",
-      "weight": "0.48%"
+      "code": "3006",
+      "name": "晶豪科",
+      "weight": "0.50%"
     },
     {
       "code": "2451",
       "name": "創見",
-      "weight": "0.48%"
+      "weight": "0.46%"
     },
     {
-      "code": "2354",
-      "name": "鴻準",
-      "weight": "0.48%"
+      "code": "1717",
+      "name": "長興",
+      "weight": "0.46%"
     },
     {
       "code": "1503",
       "name": "士電",
-      "weight": "0.46%"
+      "weight": "0.45%"
     },
     {
       "code": "5269",
@@ -6418,12 +6718,12 @@ const HOLDINGS_0051 = {
     {
       "code": "3167",
       "name": "大量",
-      "weight": "0.43%"
+      "weight": "0.42%"
     },
     {
       "code": "1229",
       "name": "聯華",
-      "weight": "0.41%"
+      "weight": "0.42%"
     },
     {
       "code": "9945",
@@ -6433,7 +6733,7 @@ const HOLDINGS_0051 = {
     {
       "code": "6691",
       "name": "洋基工程",
-      "weight": "0.40%"
+      "weight": "0.39%"
     },
     {
       "code": "3005",
@@ -6448,7 +6748,7 @@ const HOLDINGS_0051 = {
     {
       "code": "6789",
       "name": "采鈺",
-      "weight": "0.37%"
+      "weight": "0.36%"
     },
     {
       "code": "3030",
@@ -6458,12 +6758,12 @@ const HOLDINGS_0051 = {
     {
       "code": "7610",
       "name": "聯友金屬-創",
-      "weight": "0.33%"
+      "weight": "0.32%"
     },
     {
       "code": "8210",
       "name": "勤誠",
-      "weight": "0.33%"
+      "weight": "0.32%"
     },
     {
       "code": "6526",
@@ -6473,7 +6773,7 @@ const HOLDINGS_0051 = {
     {
       "code": "6949",
       "name": "沛爾*-創",
-      "weight": "0.27%"
+      "weight": "0.28%"
     },
     {
       "code": "2467",
@@ -6488,12 +6788,12 @@ const HOLDINGS_0051 = {
     {
       "code": "9910",
       "name": "豐泰",
-      "weight": "0.23%"
+      "weight": "0.24%"
     },
     {
       "code": "6781",
       "name": "AES-KY",
-      "weight": "0.23%"
+      "weight": "0.22%"
     },
     {
       "code": "2838",
@@ -6508,7 +6808,7 @@ const HOLDINGS_0051 = {
     {
       "code": "3532",
       "name": "台勝科",
-      "weight": "0.14%"
+      "weight": "0.15%"
     }
   ]
 };
@@ -6518,6 +6818,306 @@ const FOREIGN_SELL_TOP = {
   "sourceName": "外資賣超排行",
   "sourceUrl": "https://fubon-ebrokerdj.fbs.com.tw/z/zg/zg_DA_0_1.djhtm",
   "stocks": [
+    {
+      "code": "2892",
+      "name": "第一金",
+      "buyVol": -49410,
+      "market": "上市"
+    },
+    {
+      "code": "2890",
+      "name": "永豐金",
+      "buyVol": -44143,
+      "market": "上市"
+    },
+    {
+      "code": "2886",
+      "name": "兆豐金",
+      "buyVol": -33312,
+      "market": "上市"
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "buyVol": -32952,
+      "market": "上市"
+    },
+    {
+      "code": "00919",
+      "name": "群益台灣精選高息",
+      "buyVol": -23411,
+      "market": "上市"
+    },
+    {
+      "code": "2610",
+      "name": "華航",
+      "buyVol": -21705,
+      "market": "上市"
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "buyVol": -17532,
+      "market": "上市"
+    },
+    {
+      "code": "2883",
+      "name": "凱基金",
+      "buyVol": -17129,
+      "market": "上市"
+    },
+    {
+      "code": "2887",
+      "name": "台新新光金",
+      "buyVol": -12500,
+      "market": "上市"
+    },
+    {
+      "code": "00632R",
+      "name": "元大台灣50反1",
+      "buyVol": -12099,
+      "market": "上市"
+    },
+    {
+      "code": "2324",
+      "name": "仁寶",
+      "buyVol": -9398,
+      "market": "上市"
+    },
+    {
+      "code": "2002",
+      "name": "中鋼",
+      "buyVol": -9391,
+      "market": "上市"
+    },
+    {
+      "code": "6770",
+      "name": "力積電",
+      "buyVol": -9308,
+      "market": "上市"
+    },
+    {
+      "code": "2337",
+      "name": "旺宏",
+      "buyVol": -7714,
+      "market": "上市"
+    },
+    {
+      "code": "1402",
+      "name": "遠東新",
+      "buyVol": -6846,
+      "market": "上市"
+    },
+    {
+      "code": "2027",
+      "name": "大成鋼",
+      "buyVol": -6417,
+      "market": "上市"
+    },
+    {
+      "code": "1802",
+      "name": "台玻",
+      "buyVol": -6200,
+      "market": "上市"
+    },
+    {
+      "code": "2618",
+      "name": "長榮航",
+      "buyVol": -6199,
+      "market": "上市"
+    },
+    {
+      "code": "2409",
+      "name": "友達",
+      "buyVol": -5648,
+      "market": "上市"
+    },
+    {
+      "code": "6168",
+      "name": "宏齊",
+      "buyVol": -5568,
+      "market": "上市"
+    },
+    {
+      "code": "2801",
+      "name": "彰銀",
+      "buyVol": -5430,
+      "market": "上市"
+    },
+    {
+      "code": "1314",
+      "name": "中石化",
+      "buyVol": -5142,
+      "market": "上市"
+    },
+    {
+      "code": "009816",
+      "name": "凱基台灣TOP50",
+      "buyVol": -5123,
+      "market": "上市"
+    },
+    {
+      "code": "00929",
+      "name": "復華台灣科技優息",
+      "buyVol": -4998,
+      "market": "上市"
+    },
+    {
+      "code": "2812",
+      "name": "台中銀",
+      "buyVol": -4682,
+      "market": "上市"
+    },
+    {
+      "code": "1101",
+      "name": "台泥",
+      "buyVol": -4675,
+      "market": "上市"
+    },
+    {
+      "code": "1303",
+      "name": "南亞",
+      "buyVol": -4507,
+      "market": "上市"
+    },
+    {
+      "code": "6213",
+      "name": "聯茂",
+      "buyVol": -4291,
+      "market": "上市"
+    },
+    {
+      "code": "1605",
+      "name": "華新",
+      "buyVol": -4183,
+      "market": "上市"
+    },
+    {
+      "code": "4958",
+      "name": "臻鼎-KY",
+      "buyVol": -4107,
+      "market": "上市"
+    },
+    {
+      "code": "4526",
+      "name": "東台",
+      "buyVol": -4036,
+      "market": "上市"
+    },
+    {
+      "code": "2884",
+      "name": "玉山金",
+      "buyVol": -3960,
+      "market": "上市"
+    },
+    {
+      "code": "00412A",
+      "name": "主動安聯亞半導體",
+      "buyVol": -3648,
+      "market": "上市"
+    },
+    {
+      "code": "2347",
+      "name": "聯強",
+      "buyVol": -3477,
+      "market": "上市"
+    },
+    {
+      "code": "3702",
+      "name": "大聯大",
+      "buyVol": -3469,
+      "market": "上市"
+    },
+    {
+      "code": "2455",
+      "name": "全新",
+      "buyVol": -3467,
+      "market": "上市"
+    },
+    {
+      "code": "2834",
+      "name": "臺企銀",
+      "buyVol": -3416,
+      "market": "上市"
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "buyVol": -3405,
+      "market": "上市"
+    },
+    {
+      "code": "00401A",
+      "name": "主動摩根台灣鑫收",
+      "buyVol": -3315,
+      "market": "上市"
+    },
+    {
+      "code": "1301",
+      "name": "台塑",
+      "buyVol": -3311,
+      "market": "上市"
+    },
+    {
+      "code": "6005",
+      "name": "群益證",
+      "buyVol": -3134,
+      "market": "上市"
+    },
+    {
+      "code": "1504",
+      "name": "東元",
+      "buyVol": -3028,
+      "market": "上市"
+    },
+    {
+      "code": "1216",
+      "name": "統一",
+      "buyVol": -2982,
+      "market": "上市"
+    },
+    {
+      "code": "1909",
+      "name": "榮成",
+      "buyVol": -2954,
+      "market": "上市"
+    },
+    {
+      "code": "6257",
+      "name": "矽格",
+      "buyVol": -2952,
+      "market": "上市"
+    },
+    {
+      "code": "2889",
+      "name": "國票金",
+      "buyVol": -2941,
+      "market": "上市"
+    },
+    {
+      "code": "1102",
+      "name": "亞泥",
+      "buyVol": -2855,
+      "market": "上市"
+    },
+    {
+      "code": "8150",
+      "name": "南茂",
+      "buyVol": -2626,
+      "market": "上市"
+    },
+    {
+      "code": "6116",
+      "name": "彩晶",
+      "buyVol": -2500,
+      "market": "上市"
+    },
+    {
+      "code": "00416A",
+      "name": "主動台新臺灣中小",
+      "buyVol": -2438,
+      "market": "上市"
+    },
     {
       "code": "3264",
       "name": "欣銓",
@@ -6819,303 +7419,303 @@ const FOREIGN_SELL_TOP = {
       "market": "上櫃"
     },
     {
-      "code": "00406A",
-      "name": "主動中信台灣收益",
-      "buyVol": -132386,
+      "code": "2892",
+      "name": "第一金",
+      "buyVol": -136932,
       "market": "上市"
     },
     {
       "code": "2890",
       "name": "永豐金",
-      "buyVol": -92698,
+      "buyVol": -136841,
       "market": "上市"
     },
     {
-      "code": "2892",
-      "name": "第一金",
-      "buyVol": -87522,
+      "code": "00406A",
+      "name": "主動中信台灣收益",
+      "buyVol": -126059,
       "market": "上市"
     },
     {
       "code": "2886",
       "name": "兆豐金",
-      "buyVol": -73258,
-      "market": "上市"
-    },
-    {
-      "code": "00991A",
-      "name": "主動復華未來50",
-      "buyVol": -51916,
+      "buyVol": -106570,
       "market": "上市"
     },
     {
       "code": "00919",
       "name": "群益台灣精選高息",
-      "buyVol": -36853,
-      "market": "上市"
-    },
-    {
-      "code": "2324",
-      "name": "仁寶",
-      "buyVol": -21326,
-      "market": "上市"
-    },
-    {
-      "code": "2884",
-      "name": "玉山金",
-      "buyVol": -18343,
-      "market": "上市"
-    },
-    {
-      "code": "1216",
-      "name": "統一",
-      "buyVol": -13473,
-      "market": "上市"
-    },
-    {
-      "code": "2301",
-      "name": "光寶科",
-      "buyVol": -13410,
-      "market": "上市"
-    },
-    {
-      "code": "2834",
-      "name": "臺企銀",
-      "buyVol": -13012,
+      "buyVol": -60265,
       "market": "上市"
     },
     {
       "code": "2303",
       "name": "聯電",
-      "buyVol": -12367,
+      "buyVol": -45319,
+      "market": "上市"
+    },
+    {
+      "code": "00991A",
+      "name": "主動復華未來50",
+      "buyVol": -40791,
+      "market": "上市"
+    },
+    {
+      "code": "2324",
+      "name": "仁寶",
+      "buyVol": -30724,
       "market": "上市"
     },
     {
       "code": "00632R",
       "name": "元大台灣50反1",
-      "buyVol": -11501,
+      "buyVol": -23600,
       "market": "上市"
     },
     {
-      "code": "00409A",
-      "name": "主動復華全球50",
-      "buyVol": -10596,
+      "code": "2610",
+      "name": "華航",
+      "buyVol": -22334,
       "market": "上市"
     },
     {
-      "code": "2812",
-      "name": "台中銀",
-      "buyVol": -9575,
+      "code": "2884",
+      "name": "玉山金",
+      "buyVol": -22303,
       "market": "上市"
     },
     {
-      "code": "00984D",
-      "name": "主動聯博全球非投",
-      "buyVol": -9208,
+      "code": "2301",
+      "name": "光寶科",
+      "buyVol": -16814,
       "market": "上市"
     },
     {
-      "code": "2889",
-      "name": "國票金",
-      "buyVol": -8738,
+      "code": "1216",
+      "name": "統一",
+      "buyVol": -16455,
+      "market": "上市"
+    },
+    {
+      "code": "2834",
+      "name": "臺企銀",
+      "buyVol": -16428,
       "market": "上市"
     },
     {
       "code": "1402",
       "name": "遠東新",
-      "buyVol": -8305,
+      "buyVol": -15151,
+      "market": "上市"
+    },
+    {
+      "code": "2812",
+      "name": "台中銀",
+      "buyVol": -14257,
+      "market": "上市"
+    },
+    {
+      "code": "00409A",
+      "name": "主動復華全球50",
+      "buyVol": -12944,
+      "market": "上市"
+    },
+    {
+      "code": "2883",
+      "name": "凱基金",
+      "buyVol": -12657,
+      "market": "上市"
+    },
+    {
+      "code": "2889",
+      "name": "國票金",
+      "buyVol": -11679,
       "market": "上市"
     },
     {
       "code": "2347",
       "name": "聯強",
-      "buyVol": -7818,
-      "market": "上市"
-    },
-    {
-      "code": "2845",
-      "name": "遠東銀",
-      "buyVol": -7651,
-      "market": "上市"
-    },
-    {
-      "code": "2412",
-      "name": "中華電",
-      "buyVol": -7533,
+      "buyVol": -11294,
       "market": "上市"
     },
     {
       "code": "1102",
       "name": "亞泥",
-      "buyVol": -7176,
+      "buyVol": -10031,
       "market": "上市"
     },
     {
-      "code": "6285",
-      "name": "啟碁",
-      "buyVol": -5970,
-      "market": "上市"
-    },
-    {
-      "code": "2633",
-      "name": "台灣高鐵",
-      "buyVol": -5913,
-      "market": "上市"
-    },
-    {
-      "code": "3711",
-      "name": "日月光投控",
-      "buyVol": -5036,
-      "market": "上市"
-    },
-    {
-      "code": "3702",
-      "name": "大聯大",
-      "buyVol": -4940,
-      "market": "上市"
-    },
-    {
-      "code": "00712",
-      "name": "復華富時不動產",
-      "buyVol": -4587,
-      "market": "上市"
-    },
-    {
-      "code": "2615",
-      "name": "萬海",
-      "buyVol": -4507,
-      "market": "上市"
-    },
-    {
-      "code": "0056",
-      "name": "元大高股息",
-      "buyVol": -4339,
-      "market": "上市"
-    },
-    {
-      "code": "1101",
-      "name": "台泥",
-      "buyVol": -4302,
+      "code": "2845",
+      "name": "遠東銀",
+      "buyVol": -9656,
       "market": "上市"
     },
     {
       "code": "2801",
       "name": "彰銀",
-      "buyVol": -3880,
+      "buyVol": -9310,
       "market": "上市"
     },
     {
-      "code": "3189",
-      "name": "景碩",
-      "buyVol": -3688,
+      "code": "00984D",
+      "name": "主動聯博全球非投",
+      "buyVol": -9303,
       "market": "上市"
     },
     {
-      "code": "00953B",
-      "name": "群益優選非投等債",
-      "buyVol": -3387,
+      "code": "1101",
+      "name": "台泥",
+      "buyVol": -8977,
       "market": "上市"
     },
     {
-      "code": "2105",
-      "name": "正新",
-      "buyVol": -3314,
+      "code": "3702",
+      "name": "大聯大",
+      "buyVol": -8409,
       "market": "上市"
     },
     {
-      "code": "4904",
-      "name": "遠傳",
-      "buyVol": -3238,
+      "code": "0056",
+      "name": "元大高股息",
+      "buyVol": -6711,
       "market": "上市"
     },
     {
-      "code": "00995A",
-      "name": "主動中信台灣卓越",
-      "buyVol": -3020,
+      "code": "2002",
+      "name": "中鋼",
+      "buyVol": -6647,
       "market": "上市"
     },
     {
-      "code": "00918",
-      "name": "大華優利高填息30",
-      "buyVol": -2971,
+      "code": "2633",
+      "name": "台灣高鐵",
+      "buyVol": -6445,
       "market": "上市"
     },
     {
-      "code": "2382",
-      "name": "廣達",
-      "buyVol": -2937,
+      "code": "3711",
+      "name": "日月光投控",
+      "buyVol": -6290,
       "market": "上市"
     },
     {
-      "code": "4938",
-      "name": "和碩",
-      "buyVol": -2713,
+      "code": "1314",
+      "name": "中石化",
+      "buyVol": -6114,
+      "market": "上市"
+    },
+    {
+      "code": "009816",
+      "name": "凱基台灣TOP50",
+      "buyVol": -5799,
       "market": "上市"
     },
     {
       "code": "1909",
       "name": "榮成",
-      "buyVol": -2686,
+      "buyVol": -5640,
       "market": "上市"
     },
     {
-      "code": "00637L",
-      "name": "元大滬深300正2",
-      "buyVol": -2475,
-      "market": "上市"
-    },
-    {
-      "code": "9910",
-      "name": "豐泰",
-      "buyVol": -2443,
-      "market": "上市"
-    },
-    {
-      "code": "9904",
-      "name": "寶成",
-      "buyVol": -2435,
-      "market": "上市"
-    },
-    {
-      "code": "00878",
-      "name": "國泰永續高股息",
-      "buyVol": -2369,
-      "market": "上市"
-    },
-    {
-      "code": "2316",
-      "name": "楠梓電",
-      "buyVol": -2306,
-      "market": "上市"
-    },
-    {
-      "code": "2897",
-      "name": "王道銀行",
-      "buyVol": -2273,
-      "market": "上市"
-    },
-    {
-      "code": "1560",
-      "name": "中砂",
-      "buyVol": -2192,
-      "market": "上市"
-    },
-    {
-      "code": "6257",
-      "name": "矽格",
-      "buyVol": -2126,
-      "market": "上市"
-    },
-    {
-      "code": "2383",
-      "name": "台光電",
-      "buyVol": -2107,
+      "code": "6285",
+      "name": "啟碁",
+      "buyVol": -5432,
       "market": "上市"
     },
     {
       "code": "6005",
       "name": "群益證",
-      "buyVol": -2058,
+      "buyVol": -5192,
+      "market": "上市"
+    },
+    {
+      "code": "6257",
+      "name": "矽格",
+      "buyVol": -5078,
+      "market": "上市"
+    },
+    {
+      "code": "4938",
+      "name": "和碩",
+      "buyVol": -4949,
+      "market": "上市"
+    },
+    {
+      "code": "1303",
+      "name": "南亞",
+      "buyVol": -4719,
+      "market": "上市"
+    },
+    {
+      "code": "4526",
+      "name": "東台",
+      "buyVol": -4589,
+      "market": "上市"
+    },
+    {
+      "code": "6168",
+      "name": "宏齊",
+      "buyVol": -4549,
+      "market": "上市"
+    },
+    {
+      "code": "2382",
+      "name": "廣達",
+      "buyVol": -4517,
+      "market": "上市"
+    },
+    {
+      "code": "00918",
+      "name": "大華優利高填息30",
+      "buyVol": -4493,
+      "market": "上市"
+    },
+    {
+      "code": "2455",
+      "name": "全新",
+      "buyVol": -4295,
+      "market": "上市"
+    },
+    {
+      "code": "00929",
+      "name": "復華台灣科技優息",
+      "buyVol": -4187,
+      "market": "上市"
+    },
+    {
+      "code": "2105",
+      "name": "正新",
+      "buyVol": -4082,
+      "market": "上市"
+    },
+    {
+      "code": "9910",
+      "name": "豐泰",
+      "buyVol": -4067,
+      "market": "上市"
+    },
+    {
+      "code": "3189",
+      "name": "景碩",
+      "buyVol": -3887,
+      "market": "上市"
+    },
+    {
+      "code": "9945",
+      "name": "潤泰新",
+      "buyVol": -3787,
+      "market": "上市"
+    },
+    {
+      "code": "00995A",
+      "name": "主動中信台灣卓越",
+      "buyVol": -3529,
+      "market": "上市"
+    },
+    {
+      "code": "4904",
+      "name": "遠傳",
+      "buyVol": -3363,
       "market": "上市"
     },
     {
@@ -7383,12 +7983,6 @@ const FOREIGN_SELL_TOP = {
       "market": "上櫃"
     },
     {
-      "code": "00942B",
-      "name": "台新美A公司債20+",
-      "buyVol": -436,
-      "market": "上櫃"
-    },
-    {
       "code": "7777",
       "name": "能率亞洲",
       "buyVol": -433,
@@ -7417,1213 +8011,1219 @@ const FOREIGN_SELL_TOP = {
       "name": "漢達",
       "buyVol": -418,
       "market": "上櫃"
+    },
+    {
+      "code": "00726B",
+      "name": "國泰新興投等債",
+      "buyVol": -410,
+      "market": "上櫃"
     }
   ]
 };
 
 const MAJOR_SELL_TOP = {
-  "date": "12/01",
+  "date": "12/02",
   "sourceName": "主力賣超排行",
   "sourceUrl": "https://fubon-ebrokerdj.fbs.com.tw/z/zg/zg_FA_0_1.djhtm",
   "stocks": [
     {
       "code": "00406A",
       "name": "主動中信台灣收益",
-      "buyVol": -277774,
+      "buyVol": -171858,
       "market": "上市"
     },
     {
       "code": "00919",
       "name": "群益台灣精選高息",
-      "buyVol": -148321,
+      "buyVol": -122401,
       "market": "上市"
     },
     {
       "code": "00632R",
       "name": "元大台灣50反1",
-      "buyVol": -39475,
+      "buyVol": -73355,
       "market": "上市"
     },
     {
       "code": "00918",
       "name": "大華優利高填息30",
-      "buyVol": -30900,
-      "market": "上市"
-    },
-    {
-      "code": "2002",
-      "name": "中鋼",
-      "buyVol": -17659,
+      "buyVol": -33899,
       "market": "上市"
     },
     {
       "code": "00953B",
       "name": "群益優選非投等債",
-      "buyVol": -17329,
+      "buyVol": -17909,
       "market": "上市"
     },
     {
-      "code": "2887",
-      "name": "台新新光金",
-      "buyVol": -13242,
-      "market": "上市"
-    },
-    {
-      "code": "2880",
-      "name": "華南金",
-      "buyVol": -12531,
-      "market": "上市"
-    },
-    {
-      "code": "2618",
-      "name": "長榮航",
-      "buyVol": -11180,
-      "market": "上市"
-    },
-    {
-      "code": "5871",
-      "name": "中租-KY",
-      "buyVol": -10622,
-      "market": "上市"
-    },
-    {
-      "code": "2610",
-      "name": "華航",
-      "buyVol": -10143,
-      "market": "上市"
-    },
-    {
-      "code": "00664R",
-      "name": "國泰臺灣加權反1",
-      "buyVol": -7639,
-      "market": "上市"
-    },
-    {
-      "code": "00878",
-      "name": "國泰永續高股息",
-      "buyVol": -7522,
-      "market": "上市"
-    },
-    {
-      "code": "2324",
-      "name": "仁寶",
-      "buyVol": -7452,
-      "market": "上市"
-    },
-    {
-      "code": "00712",
-      "name": "復華富時不動產",
-      "buyVol": -7269,
-      "market": "上市"
-    },
-    {
-      "code": "3481",
-      "name": "群創",
-      "buyVol": -7127,
-      "market": "上市"
-    },
-    {
-      "code": "2884",
-      "name": "玉山金",
-      "buyVol": -5869,
-      "market": "上市"
-    },
-    {
-      "code": "00984D",
-      "name": "主動聯博全球非投",
-      "buyVol": -5014,
-      "market": "上市"
-    },
-    {
-      "code": "00991A",
-      "name": "主動復華未來50",
-      "buyVol": -4866,
-      "market": "上市"
-    },
-    {
-      "code": "2882",
-      "name": "國泰金",
-      "buyVol": -4531,
-      "market": "上市"
-    },
-    {
-      "code": "2891",
-      "name": "中信金",
-      "buyVol": -4493,
-      "market": "上市"
-    },
-    {
-      "code": "00662",
-      "name": "富邦NASDAQ",
-      "buyVol": -4189,
-      "market": "上市"
-    },
-    {
-      "code": "009828",
-      "name": "中信台日韓PCB",
-      "buyVol": -3494,
-      "market": "上市"
-    },
-    {
-      "code": "2412",
-      "name": "中華電",
-      "buyVol": -3478,
-      "market": "上市"
-    },
-    {
-      "code": "009826",
-      "name": "貝萊德世界股票",
-      "buyVol": -3457,
-      "market": "上市"
-    },
-    {
-      "code": "2027",
-      "name": "大成鋼",
-      "buyVol": -3270,
-      "market": "上市"
-    },
-    {
-      "code": "2812",
-      "name": "台中銀",
-      "buyVol": -3144,
-      "market": "上市"
-    },
-    {
-      "code": "4904",
-      "name": "遠傳",
-      "buyVol": -2924,
-      "market": "上市"
-    },
-    {
-      "code": "2327",
-      "name": "國巨*",
-      "buyVol": -2896,
-      "market": "上市"
-    },
-    {
-      "code": "00676R",
-      "name": "富邦臺灣加權反1",
-      "buyVol": -2811,
+      "code": "2344",
+      "name": "華邦電",
+      "buyVol": -17802,
       "market": "上市"
     },
     {
       "code": "0056",
       "name": "元大高股息",
-      "buyVol": -2670,
-      "market": "上市"
-    },
-    {
-      "code": "00753L",
-      "name": "中信中國50正2",
-      "buyVol": -2582,
-      "market": "上市"
-    },
-    {
-      "code": "2356",
-      "name": "英業達",
-      "buyVol": -2483,
-      "market": "上市"
-    },
-    {
-      "code": "1101",
-      "name": "台泥",
-      "buyVol": -2447,
-      "market": "上市"
-    },
-    {
-      "code": "3576",
-      "name": "聯合再生",
-      "buyVol": -2410,
-      "market": "上市"
-    },
-    {
-      "code": "8039",
-      "name": "台虹",
-      "buyVol": -2000,
-      "market": "上市"
-    },
-    {
-      "code": "2889",
-      "name": "國票金",
-      "buyVol": -1981,
-      "market": "上市"
-    },
-    {
-      "code": "6672",
-      "name": "騰輝電子-KY",
-      "buyVol": -1916,
-      "market": "上市"
-    },
-    {
-      "code": "2413",
-      "name": "環科",
-      "buyVol": -1814,
-      "market": "上市"
-    },
-    {
-      "code": "3701",
-      "name": "大眾控",
-      "buyVol": -1805,
-      "market": "上市"
-    },
-    {
-      "code": "5880",
-      "name": "合庫金",
-      "buyVol": -1735,
-      "market": "上市"
-    },
-    {
-      "code": "2301",
-      "name": "光寶科",
-      "buyVol": -1707,
-      "market": "上市"
-    },
-    {
-      "code": "6285",
-      "name": "啟碁",
-      "buyVol": -1702,
-      "market": "上市"
-    },
-    {
-      "code": "2049",
-      "name": "上銀",
-      "buyVol": -1658,
-      "market": "上市"
-    },
-    {
-      "code": "00985B",
-      "name": "群益ESG投等債0-5",
-      "buyVol": -1649,
-      "market": "上市"
-    },
-    {
-      "code": "2912",
-      "name": "統一超",
-      "buyVol": -1588,
-      "market": "上市"
-    },
-    {
-      "code": "1402",
-      "name": "遠東新",
-      "buyVol": -1579,
-      "market": "上市"
-    },
-    {
-      "code": "3189",
-      "name": "景碩",
-      "buyVol": -1535,
+      "buyVol": -16205,
       "market": "上市"
     },
     {
       "code": "00929",
       "name": "復華台灣科技優息",
-      "buyVol": -1493,
-      "market": "上市"
-    },
-    {
-      "code": "2897",
-      "name": "王道銀行",
-      "buyVol": -1489,
-      "market": "上市"
-    },
-    {
-      "code": "8069",
-      "name": "元太",
-      "buyVol": -5922,
-      "market": "上櫃"
-    },
-    {
-      "code": "00887",
-      "name": "永豐中國科技50大",
-      "buyVol": -3669,
-      "market": "上櫃"
-    },
-    {
-      "code": "5347",
-      "name": "世界",
-      "buyVol": -3552,
-      "market": "上櫃"
-    },
-    {
-      "code": "6182",
-      "name": "合晶",
-      "buyVol": -2875,
-      "market": "上櫃"
-    },
-    {
-      "code": "6274",
-      "name": "台燿",
-      "buyVol": -1902,
-      "market": "上櫃"
-    },
-    {
-      "code": "00981B",
-      "name": "第一金優選非投債",
-      "buyVol": -1897,
-      "market": "上櫃"
-    },
-    {
-      "code": "5309",
-      "name": "系統電",
-      "buyVol": -1253,
-      "market": "上櫃"
-    },
-    {
-      "code": "3163",
-      "name": "波若威",
-      "buyVol": -1180,
-      "market": "上櫃"
-    },
-    {
-      "code": "00937B",
-      "name": "群益ESG投等債20+",
-      "buyVol": -1095,
-      "market": "上櫃"
-    },
-    {
-      "code": "6290",
-      "name": "良維",
-      "buyVol": -944,
-      "market": "上櫃"
-    },
-    {
-      "code": "4903",
-      "name": "聯光通",
-      "buyVol": -853,
-      "market": "上櫃"
-    },
-    {
-      "code": "1569",
-      "name": "濱川",
-      "buyVol": -822,
-      "market": "上櫃"
-    },
-    {
-      "code": "00998A",
-      "name": "主動復華金融股息",
-      "buyVol": -606,
-      "market": "上櫃"
-    },
-    {
-      "code": "8932",
-      "name": "智通*",
-      "buyVol": -604,
-      "market": "上櫃"
-    },
-    {
-      "code": "6179",
-      "name": "亞通",
-      "buyVol": -548,
-      "market": "上櫃"
-    },
-    {
-      "code": "6148",
-      "name": "驊宏資",
-      "buyVol": -544,
-      "market": "上櫃"
-    },
-    {
-      "code": "00719B",
-      "name": "元大美債1-3",
-      "buyVol": -514,
-      "market": "上櫃"
-    },
-    {
-      "code": "8227",
-      "name": "巨有科技",
-      "buyVol": -494,
-      "market": "上櫃"
-    },
-    {
-      "code": "4147",
-      "name": "中裕",
-      "buyVol": -440,
-      "market": "上櫃"
-    },
-    {
-      "code": "00933B",
-      "name": "國泰10Y+金融債",
-      "buyVol": -402,
-      "market": "上櫃"
-    },
-    {
-      "code": "8043",
-      "name": "蜜望實",
-      "buyVol": -376,
-      "market": "上櫃"
-    },
-    {
-      "code": "4716",
-      "name": "大立",
-      "buyVol": -359,
-      "market": "上櫃"
-    },
-    {
-      "code": "00877",
-      "name": "復華中國5G",
-      "buyVol": -357,
-      "market": "上櫃"
-    },
-    {
-      "code": "3211",
-      "name": "順達",
-      "buyVol": -329,
-      "market": "上櫃"
-    },
-    {
-      "code": "00950B",
-      "name": "凱基A級公司債",
-      "buyVol": -285,
-      "market": "上櫃"
-    },
-    {
-      "code": "8111",
-      "name": "立碁",
-      "buyVol": -248,
-      "market": "上櫃"
-    },
-    {
-      "code": "5490",
-      "name": "同亨",
-      "buyVol": -242,
-      "market": "上櫃"
-    },
-    {
-      "code": "6188",
-      "name": "廣明",
-      "buyVol": -198,
-      "market": "上櫃"
-    },
-    {
-      "code": "4908",
-      "name": "前鼎",
-      "buyVol": -198,
-      "market": "上櫃"
-    },
-    {
-      "code": "5457",
-      "name": "宣德",
-      "buyVol": -186,
-      "market": "上櫃"
-    },
-    {
-      "code": "4123",
-      "name": "晟德",
-      "buyVol": -184,
-      "market": "上櫃"
-    },
-    {
-      "code": "3685",
-      "name": "元創精密",
-      "buyVol": -180,
-      "market": "上櫃"
-    },
-    {
-      "code": "6016",
-      "name": "康和證",
-      "buyVol": -174,
-      "market": "上櫃"
-    },
-    {
-      "code": "00864B",
-      "name": "中信美國公債0-1",
-      "buyVol": -171,
-      "market": "上櫃"
-    },
-    {
-      "code": "3178",
-      "name": "公準",
-      "buyVol": -169,
-      "market": "上櫃"
-    },
-    {
-      "code": "5864",
-      "name": "致和證",
-      "buyVol": -165,
-      "market": "上櫃"
-    },
-    {
-      "code": "00981D",
-      "name": "主動中信非投等債",
-      "buyVol": -163,
-      "market": "上櫃"
-    },
-    {
-      "code": "8182",
-      "name": "加高",
-      "buyVol": -161,
-      "market": "上櫃"
-    },
-    {
-      "code": "8936",
-      "name": "國統",
-      "buyVol": -152,
-      "market": "上櫃"
-    },
-    {
-      "code": "00959B",
-      "name": "大華投等美債15Y+",
-      "buyVol": -143,
-      "market": "上櫃"
-    },
-    {
-      "code": "3628",
-      "name": "盈正",
-      "buyVol": -134,
-      "market": "上櫃"
-    },
-    {
-      "code": "6547",
-      "name": "高端疫苗",
-      "buyVol": -133,
-      "market": "上櫃"
-    },
-    {
-      "code": "8436",
-      "name": "大江",
-      "buyVol": -133,
-      "market": "上櫃"
-    },
-    {
-      "code": "4979",
-      "name": "華星光",
-      "buyVol": -129,
-      "market": "上櫃"
-    },
-    {
-      "code": "3374",
-      "name": "精材",
-      "buyVol": -126,
-      "market": "上櫃"
-    },
-    {
-      "code": "6187",
-      "name": "萬潤",
-      "buyVol": -116,
-      "market": "上櫃"
-    },
-    {
-      "code": "4303",
-      "name": "信立",
-      "buyVol": -114,
-      "market": "上櫃"
-    },
-    {
-      "code": "7777",
-      "name": "能率亞洲",
-      "buyVol": -112,
-      "market": "上櫃"
-    },
-    {
-      "code": "6803",
-      "name": "崑鼎",
-      "buyVol": -108,
-      "market": "上櫃"
-    },
-    {
-      "code": "6609",
-      "name": "瀧澤科",
-      "buyVol": -107,
-      "market": "上櫃"
-    },
-    {
-      "code": "00406A",
-      "name": "主動中信台灣收益",
-      "buyVol": -547535,
-      "market": "上市"
-    },
-    {
-      "code": "00919",
-      "name": "群益台灣精選高息",
-      "buyVol": -178924,
-      "market": "上市"
-    },
-    {
-      "code": "00632R",
-      "name": "元大台灣50反1",
-      "buyVol": -137741,
-      "market": "上市"
-    },
-    {
-      "code": "00918",
-      "name": "大華優利高填息30",
-      "buyVol": -37828,
-      "market": "上市"
-    },
-    {
-      "code": "00953B",
-      "name": "群益優選非投等債",
-      "buyVol": -36906,
-      "market": "上市"
-    },
-    {
-      "code": "00664R",
-      "name": "國泰臺灣加權反1",
-      "buyVol": -26762,
-      "market": "上市"
-    },
-    {
-      "code": "2887",
-      "name": "台新新光金",
-      "buyVol": -20644,
-      "market": "上市"
-    },
-    {
-      "code": "00984D",
-      "name": "主動聯博全球非投",
-      "buyVol": -18696,
+      "buyVol": -15681,
       "market": "上市"
     },
     {
       "code": "00878",
       "name": "國泰永續高股息",
-      "buyVol": -18676,
+      "buyVol": -14564,
       "market": "上市"
     },
     {
-      "code": "2880",
-      "name": "華南金",
-      "buyVol": -17017,
+      "code": "2303",
+      "name": "聯電",
+      "buyVol": -13225,
       "market": "上市"
     },
     {
-      "code": "0056",
-      "name": "元大高股息",
-      "buyVol": -16794,
+      "code": "1802",
+      "name": "台玻",
+      "buyVol": -11509,
       "market": "上市"
     },
     {
-      "code": "5871",
-      "name": "中租-KY",
-      "buyVol": -16622,
+      "code": "6770",
+      "name": "力積電",
+      "buyVol": -10392,
       "market": "上市"
     },
     {
       "code": "2324",
       "name": "仁寶",
-      "buyVol": -13903,
+      "buyVol": -10303,
       "market": "上市"
     },
     {
-      "code": "2884",
-      "name": "玉山金",
-      "buyVol": -10143,
+      "code": "009816",
+      "name": "凱基台灣TOP50",
+      "buyVol": -9689,
       "market": "上市"
     },
     {
-      "code": "00662",
-      "name": "富邦NASDAQ",
-      "buyVol": -9325,
+      "code": "00673R",
+      "name": "期元大S＆P原油反1",
+      "buyVol": -8837,
       "market": "上市"
     },
     {
-      "code": "00676R",
-      "name": "富邦臺灣加權反1",
-      "buyVol": -7704,
+      "code": "2887",
+      "name": "台新新光金",
+      "buyVol": -7813,
+      "market": "上市"
+    },
+    {
+      "code": "2002",
+      "name": "中鋼",
+      "buyVol": -7596,
+      "market": "上市"
+    },
+    {
+      "code": "00664R",
+      "name": "國泰臺灣加權反1",
+      "buyVol": -7265,
+      "market": "上市"
+    },
+    {
+      "code": "2337",
+      "name": "旺宏",
+      "buyVol": -6636,
+      "market": "上市"
+    },
+    {
+      "code": "00992A",
+      "name": "主動群益科技創新",
+      "buyVol": -6356,
+      "market": "上市"
+    },
+    {
+      "code": "5871",
+      "name": "中租-KY",
+      "buyVol": -5941,
+      "market": "上市"
+    },
+    {
+      "code": "6168",
+      "name": "宏齊",
+      "buyVol": -4734,
+      "market": "上市"
+    },
+    {
+      "code": "1303",
+      "name": "南亞",
+      "buyVol": -4720,
+      "market": "上市"
+    },
+    {
+      "code": "2889",
+      "name": "國票金",
+      "buyVol": -4612,
       "market": "上市"
     },
     {
       "code": "2891",
       "name": "中信金",
-      "buyVol": -7699,
+      "buyVol": -4573,
       "market": "上市"
     },
     {
-      "code": "2834",
-      "name": "臺企銀",
-      "buyVol": -6581,
+      "code": "2409",
+      "name": "友達",
+      "buyVol": -4310,
       "market": "上市"
     },
     {
-      "code": "2812",
-      "name": "台中銀",
-      "buyVol": -6510,
+      "code": "2355",
+      "name": "敬鵬",
+      "buyVol": -4208,
       "market": "上市"
     },
     {
-      "code": "00686R",
-      "name": "群益臺灣加權反1",
-      "buyVol": -6327,
+      "code": "1605",
+      "name": "華新",
+      "buyVol": -3777,
+      "market": "上市"
+    },
+    {
+      "code": "2485",
+      "name": "兆赫",
+      "buyVol": -3571,
       "market": "上市"
     },
     {
       "code": "1314",
       "name": "中石化",
-      "buyVol": -6113,
+      "buyVol": -3440,
       "market": "上市"
     },
     {
-      "code": "2327",
-      "name": "國巨*",
-      "buyVol": -5980,
+      "code": "1301",
+      "name": "台塑",
+      "buyVol": -3221,
       "market": "上市"
     },
     {
-      "code": "009826",
-      "name": "貝萊德世界股票",
-      "buyVol": -5882,
-      "market": "上市"
-    },
-    {
-      "code": "00929",
-      "name": "復華台灣科技優息",
-      "buyVol": -5534,
-      "market": "上市"
-    },
-    {
-      "code": "2889",
-      "name": "國票金",
-      "buyVol": -4959,
-      "market": "上市"
-    },
-    {
-      "code": "2882",
-      "name": "國泰金",
-      "buyVol": -4719,
-      "market": "上市"
-    },
-    {
-      "code": "6285",
-      "name": "啟碁",
-      "buyVol": -4613,
-      "market": "上市"
-    },
-    {
-      "code": "00985B",
-      "name": "群益ESG投等債0-5",
-      "buyVol": -4561,
-      "market": "上市"
-    },
-    {
-      "code": "1102",
-      "name": "亞泥",
-      "buyVol": -4559,
-      "market": "上市"
-    },
-    {
-      "code": "00753L",
-      "name": "中信中國50正2",
-      "buyVol": -4460,
-      "market": "上市"
-    },
-    {
-      "code": "2633",
-      "name": "台灣高鐵",
-      "buyVol": -4227,
-      "market": "上市"
-    },
-    {
-      "code": "2801",
-      "name": "彰銀",
-      "buyVol": -4074,
+      "code": "2812",
+      "name": "台中銀",
+      "buyVol": -3154,
       "market": "上市"
     },
     {
       "code": "8046",
       "name": "南電",
-      "buyVol": -3889,
+      "buyVol": -3033,
       "market": "上市"
     },
     {
-      "code": "2603",
-      "name": "長榮",
-      "buyVol": -3821,
+      "code": "00927",
+      "name": "群益半導體收益",
+      "buyVol": -2944,
       "market": "上市"
     },
     {
-      "code": "2883",
-      "name": "凱基金",
-      "buyVol": -3755,
+      "code": "2492",
+      "name": "華新科",
+      "buyVol": -2859,
       "market": "上市"
     },
     {
-      "code": "009828",
-      "name": "中信台日韓PCB",
-      "buyVol": -3696,
+      "code": "1216",
+      "name": "統一",
+      "buyVol": -2780,
+      "market": "上市"
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "buyVol": -2723,
+      "market": "上市"
+    },
+    {
+      "code": "2801",
+      "name": "彰銀",
+      "buyVol": -2645,
+      "market": "上市"
+    },
+    {
+      "code": "1504",
+      "name": "東元",
+      "buyVol": -2636,
+      "market": "上市"
+    },
+    {
+      "code": "9105",
+      "name": "泰金寶-DR",
+      "buyVol": -2606,
       "market": "上市"
     },
     {
       "code": "1402",
       "name": "遠東新",
-      "buyVol": -3686,
+      "buyVol": -2569,
       "market": "上市"
     },
     {
-      "code": "2002",
-      "name": "中鋼",
-      "buyVol": -3349,
+      "code": "1102",
+      "name": "亞泥",
+      "buyVol": -2504,
       "market": "上市"
     },
     {
-      "code": "2615",
-      "name": "萬海",
-      "buyVol": -3094,
+      "code": "00985B",
+      "name": "群益ESG投等債0-5",
+      "buyVol": -2499,
       "market": "上市"
     },
     {
-      "code": "4904",
-      "name": "遠傳",
-      "buyVol": -2767,
+      "code": "3189",
+      "name": "景碩",
+      "buyVol": -2437,
       "market": "上市"
     },
     {
-      "code": "6672",
-      "name": "騰輝電子-KY",
-      "buyVol": -2755,
+      "code": "00984D",
+      "name": "主動聯博全球非投",
+      "buyVol": -2412,
       "market": "上市"
     },
     {
-      "code": "2376",
-      "name": "技嘉",
-      "buyVol": -2753,
+      "code": "6257",
+      "name": "矽格",
+      "buyVol": -2358,
       "market": "上市"
     },
     {
-      "code": "2356",
-      "name": "英業達",
-      "buyVol": -2692,
+      "code": "2882",
+      "name": "國泰金",
+      "buyVol": -2336,
       "market": "上市"
     },
     {
-      "code": "3231",
-      "name": "緯創",
-      "buyVol": -2277,
+      "code": "8021",
+      "name": "尖點",
+      "buyVol": -2234,
       "market": "上市"
     },
     {
-      "code": "1722",
-      "name": "台肥",
-      "buyVol": -2192,
+      "code": "6116",
+      "name": "彩晶",
+      "buyVol": -2169,
       "market": "上市"
     },
     {
-      "code": "2897",
-      "name": "王道銀行",
-      "buyVol": -2102,
+      "code": "8150",
+      "name": "南茂",
+      "buyVol": -2146,
       "market": "上市"
     },
     {
-      "code": "6152",
-      "name": "百一",
-      "buyVol": -2068,
-      "market": "上市"
+      "code": "1815",
+      "name": "富喬",
+      "buyVol": -13331,
+      "market": "上櫃"
     },
     {
-      "code": "6213",
-      "name": "聯茂",
-      "buyVol": -2058,
-      "market": "上市"
+      "code": "6488",
+      "name": "環球晶",
+      "buyVol": -3504,
+      "market": "上櫃"
     },
     {
-      "code": "00865B",
-      "name": "國泰US短期公債",
-      "buyVol": -2003,
-      "market": "上市"
+      "code": "6147",
+      "name": "頎邦",
+      "buyVol": -3315,
+      "market": "上櫃"
     },
     {
-      "code": "00939",
-      "name": "統一台灣高息動能",
-      "buyVol": -1991,
-      "market": "上市"
+      "code": "3374",
+      "name": "精材",
+      "buyVol": -2183,
+      "market": "上櫃"
+    },
+    {
+      "code": "8358",
+      "name": "金居",
+      "buyVol": -2017,
+      "market": "上櫃"
     },
     {
       "code": "00887",
       "name": "永豐中國科技50大",
-      "buyVol": -11632,
+      "buyVol": -1489,
       "market": "上櫃"
     },
     {
-      "code": "8069",
-      "name": "元太",
-      "buyVol": -4750,
+      "code": "6244",
+      "name": "茂迪",
+      "buyVol": -1437,
       "market": "上櫃"
     },
     {
-      "code": "5347",
-      "name": "世界",
-      "buyVol": -3955,
+      "code": "8042",
+      "name": "金山電",
+      "buyVol": -1322,
       "market": "上櫃"
     },
     {
-      "code": "6274",
-      "name": "台燿",
-      "buyVol": -2790,
+      "code": "6173",
+      "name": "信昌電",
+      "buyVol": -1311,
+      "market": "上櫃"
+    },
+    {
+      "code": "6217",
+      "name": "中探針",
+      "buyVol": -1258,
+      "market": "上櫃"
+    },
+    {
+      "code": "4979",
+      "name": "華星光",
+      "buyVol": -1231,
       "market": "上櫃"
     },
     {
       "code": "6290",
       "name": "良維",
-      "buyVol": -1590,
+      "buyVol": -1124,
       "market": "上櫃"
     },
     {
       "code": "00981B",
       "name": "第一金優選非投債",
-      "buyVol": -1527,
+      "buyVol": -1028,
+      "market": "上櫃"
+    },
+    {
+      "code": "6274",
+      "name": "台燿",
+      "buyVol": -973,
+      "market": "上櫃"
+    },
+    {
+      "code": "3363",
+      "name": "上詮",
+      "buyVol": -915,
+      "market": "上櫃"
+    },
+    {
+      "code": "4174",
+      "name": "浩鼎",
+      "buyVol": -904,
+      "market": "上櫃"
+    },
+    {
+      "code": "2221",
+      "name": "大甲",
+      "buyVol": -902,
+      "market": "上櫃"
+    },
+    {
+      "code": "5475",
+      "name": "德宏",
+      "buyVol": -901,
+      "market": "上櫃"
+    },
+    {
+      "code": "3265",
+      "name": "台星科",
+      "buyVol": -829,
+      "market": "上櫃"
+    },
+    {
+      "code": "5498",
+      "name": "凱崴",
+      "buyVol": -829,
+      "market": "上櫃"
+    },
+    {
+      "code": "6187",
+      "name": "萬潤",
+      "buyVol": -753,
+      "market": "上櫃"
+    },
+    {
+      "code": "3162",
+      "name": "精確",
+      "buyVol": -750,
+      "market": "上櫃"
+    },
+    {
+      "code": "6221",
+      "name": "晉泰",
+      "buyVol": -647,
+      "market": "上櫃"
+    },
+    {
+      "code": "3441",
+      "name": "聯一光",
+      "buyVol": -627,
+      "market": "上櫃"
+    },
+    {
+      "code": "5340",
+      "name": "建榮",
+      "buyVol": -608,
+      "market": "上櫃"
+    },
+    {
+      "code": "5230",
+      "name": "雷笛克光學",
+      "buyVol": -605,
       "market": "上櫃"
     },
     {
       "code": "6182",
       "name": "合晶",
-      "buyVol": -1429,
+      "buyVol": -599,
       "market": "上櫃"
     },
     {
-      "code": "00719B",
-      "name": "元大美債1-3",
-      "buyVol": -1015,
+      "code": "5386",
+      "name": "青雲",
+      "buyVol": -586,
       "market": "上櫃"
     },
     {
-      "code": "4147",
-      "name": "中裕",
-      "buyVol": -827,
+      "code": "3624",
+      "name": "光頡",
+      "buyVol": -574,
       "market": "上櫃"
     },
     {
-      "code": "8932",
-      "name": "智通*",
-      "buyVol": -816,
+      "code": "00933B",
+      "name": "國泰10Y+金融債",
+      "buyVol": -561,
       "market": "上櫃"
     },
     {
-      "code": "00998A",
-      "name": "主動復華金融股息",
-      "buyVol": -805,
+      "code": "3234",
+      "name": "光環",
+      "buyVol": -523,
       "market": "上櫃"
     },
     {
-      "code": "1569",
-      "name": "濱川",
-      "buyVol": -743,
+      "code": "1785",
+      "name": "光洋科",
+      "buyVol": -507,
       "market": "上櫃"
     },
     {
-      "code": "5309",
-      "name": "系統電",
-      "buyVol": -633,
+      "code": "5392",
+      "name": "能率",
+      "buyVol": -506,
       "market": "上櫃"
     },
     {
-      "code": "6179",
-      "name": "亞通",
-      "buyVol": -624,
+      "code": "8099",
+      "name": "大世科",
+      "buyVol": -495,
       "market": "上櫃"
     },
     {
-      "code": "3163",
-      "name": "波若威",
-      "buyVol": -614,
-      "market": "上櫃"
-    },
-    {
-      "code": "00877",
-      "name": "復華中國5G",
-      "buyVol": -522,
-      "market": "上櫃"
-    },
-    {
-      "code": "3221",
-      "name": "台嘉碩",
-      "buyVol": -517,
-      "market": "上櫃"
-    },
-    {
-      "code": "5457",
-      "name": "宣德",
-      "buyVol": -511,
-      "market": "上櫃"
-    },
-    {
-      "code": "4716",
-      "name": "大立",
-      "buyVol": -461,
-      "market": "上櫃"
-    },
-    {
-      "code": "3211",
-      "name": "順達",
-      "buyVol": -443,
-      "market": "上櫃"
-    },
-    {
-      "code": "6547",
-      "name": "高端疫苗",
-      "buyVol": -439,
-      "market": "上櫃"
-    },
-    {
-      "code": "00950B",
-      "name": "凱基A級公司債",
-      "buyVol": -389,
-      "market": "上櫃"
-    },
-    {
-      "code": "8089",
-      "name": "康全電訊",
-      "buyVol": -373,
-      "market": "上櫃"
-    },
-    {
-      "code": "8936",
-      "name": "國統",
-      "buyVol": -366,
-      "market": "上櫃"
-    },
-    {
-      "code": "5009",
-      "name": "榮剛",
-      "buyVol": -365,
-      "market": "上櫃"
-    },
-    {
-      "code": "4123",
-      "name": "晟德",
-      "buyVol": -364,
-      "market": "上櫃"
-    },
-    {
-      "code": "4903",
-      "name": "聯光通",
-      "buyVol": -309,
-      "market": "上櫃"
-    },
-    {
-      "code": "4114",
-      "name": "健喬",
-      "buyVol": -281,
-      "market": "上櫃"
-    },
-    {
-      "code": "00864B",
-      "name": "中信美國公債0-1",
-      "buyVol": -279,
-      "market": "上櫃"
-    },
-    {
-      "code": "3498",
-      "name": "陽程",
-      "buyVol": -264,
-      "market": "上櫃"
-    },
-    {
-      "code": "5864",
-      "name": "致和證",
-      "buyVol": -263,
-      "market": "上櫃"
-    },
-    {
-      "code": "5490",
-      "name": "同亨",
-      "buyVol": -234,
-      "market": "上櫃"
-    },
-    {
-      "code": "00859B",
-      "name": "群益0-1年美債",
-      "buyVol": -231,
-      "market": "上櫃"
-    },
-    {
-      "code": "5512",
-      "name": "力麒",
-      "buyVol": -229,
-      "market": "上櫃"
-    },
-    {
-      "code": "6026",
-      "name": "福邦證",
-      "buyVol": -227,
-      "market": "上櫃"
-    },
-    {
-      "code": "4167",
-      "name": "松瑞藥",
-      "buyVol": -221,
-      "market": "上櫃"
-    },
-    {
-      "code": "6140",
-      "name": "訊達",
-      "buyVol": -179,
-      "market": "上櫃"
-    },
-    {
-      "code": "00981D",
-      "name": "主動中信非投等債",
-      "buyVol": -175,
-      "market": "上櫃"
-    },
-    {
-      "code": "4105",
-      "name": "東洋",
-      "buyVol": -175,
-      "market": "上櫃"
-    },
-    {
-      "code": "8436",
-      "name": "大江",
-      "buyVol": -174,
-      "market": "上櫃"
-    },
-    {
-      "code": "4162",
-      "name": "智擎",
-      "buyVol": -165,
-      "market": "上櫃"
-    },
-    {
-      "code": "3324",
-      "name": "雙鴻",
-      "buyVol": -159,
+      "code": "00937B",
+      "name": "群益ESG投等債20+",
+      "buyVol": -467,
       "market": "上櫃"
     },
     {
       "code": "6620",
       "name": "漢達",
-      "buyVol": -157,
+      "buyVol": -462,
       "market": "上櫃"
     },
     {
-      "code": "6803",
-      "name": "崑鼎",
-      "buyVol": -152,
+      "code": "3691",
+      "name": "碩禾",
+      "buyVol": -459,
       "market": "上櫃"
     },
     {
-      "code": "3628",
-      "name": "盈正",
-      "buyVol": -150,
+      "code": "3260",
+      "name": "威剛",
+      "buyVol": -434,
       "market": "上櫃"
     },
     {
-      "code": "6134",
-      "name": "萬旭",
-      "buyVol": -150,
+      "code": "7767",
+      "name": "仁大資訊",
+      "buyVol": -418,
       "market": "上櫃"
     },
     {
-      "code": "8043",
-      "name": "蜜望實",
-      "buyVol": -144,
+      "code": "3354",
+      "name": "律勝",
+      "buyVol": -408,
       "market": "上櫃"
     },
     {
-      "code": "6509",
-      "name": "聚和",
-      "buyVol": -137,
+      "code": "8936",
+      "name": "國統",
+      "buyVol": -384,
       "market": "上櫃"
     },
     {
-      "code": "7777",
-      "name": "能率亞洲",
-      "buyVol": -137,
+      "code": "00888",
+      "name": "永豐台灣ESG",
+      "buyVol": -376,
       "market": "上櫃"
     },
     {
-      "code": "3141",
-      "name": "晶宏",
-      "buyVol": -134,
+      "code": "8111",
+      "name": "立碁",
+      "buyVol": -363,
+      "market": "上櫃"
+    },
+    {
+      "code": "6016",
+      "name": "康和證",
+      "buyVol": -353,
+      "market": "上櫃"
+    },
+    {
+      "code": "5314",
+      "name": "世紀*",
+      "buyVol": -351,
+      "market": "上櫃"
+    },
+    {
+      "code": "00998A",
+      "name": "主動復華金融股息",
+      "buyVol": -338,
+      "market": "上櫃"
+    },
+    {
+      "code": "4991",
+      "name": "環宇-KY",
+      "buyVol": -329,
+      "market": "上櫃"
+    },
+    {
+      "code": "006201",
+      "name": "元大富櫃50",
+      "buyVol": -317,
+      "market": "上櫃"
+    },
+    {
+      "code": "4971",
+      "name": "IET-KY",
+      "buyVol": -315,
+      "market": "上櫃"
+    },
+    {
+      "code": "6163",
+      "name": "華電網",
+      "buyVol": -310,
+      "market": "上櫃"
+    },
+    {
+      "code": "00406A",
+      "name": "主動中信台灣收益",
+      "buyVol": -486595,
+      "market": "上市"
+    },
+    {
+      "code": "00919",
+      "name": "群益台灣精選高息",
+      "buyVol": -297572,
+      "market": "上市"
+    },
+    {
+      "code": "00632R",
+      "name": "元大台灣50反1",
+      "buyVol": -154701,
+      "market": "上市"
+    },
+    {
+      "code": "00918",
+      "name": "大華優利高填息30",
+      "buyVol": -69487,
+      "market": "上市"
+    },
+    {
+      "code": "00953B",
+      "name": "群益優選非投等債",
+      "buyVol": -46057,
+      "market": "上市"
+    },
+    {
+      "code": "00878",
+      "name": "國泰永續高股息",
+      "buyVol": -29886,
+      "market": "上市"
+    },
+    {
+      "code": "2324",
+      "name": "仁寶",
+      "buyVol": -27312,
+      "market": "上市"
+    },
+    {
+      "code": "2887",
+      "name": "台新新光金",
+      "buyVol": -26661,
+      "market": "上市"
+    },
+    {
+      "code": "00664R",
+      "name": "國泰臺灣加權反1",
+      "buyVol": -25104,
+      "market": "上市"
+    },
+    {
+      "code": "0056",
+      "name": "元大高股息",
+      "buyVol": -23339,
+      "market": "上市"
+    },
+    {
+      "code": "5871",
+      "name": "中租-KY",
+      "buyVol": -20121,
+      "market": "上市"
+    },
+    {
+      "code": "00929",
+      "name": "復華台灣科技優息",
+      "buyVol": -17940,
+      "market": "上市"
+    },
+    {
+      "code": "00984D",
+      "name": "主動聯博全球非投",
+      "buyVol": -15724,
+      "market": "上市"
+    },
+    {
+      "code": "2891",
+      "name": "中信金",
+      "buyVol": -14876,
+      "market": "上市"
+    },
+    {
+      "code": "2884",
+      "name": "玉山金",
+      "buyVol": -13406,
+      "market": "上市"
+    },
+    {
+      "code": "2880",
+      "name": "華南金",
+      "buyVol": -12986,
+      "market": "上市"
+    },
+    {
+      "code": "2002",
+      "name": "中鋼",
+      "buyVol": -11234,
+      "market": "上市"
+    },
+    {
+      "code": "00662",
+      "name": "富邦NASDAQ",
+      "buyVol": -10236,
+      "market": "上市"
+    },
+    {
+      "code": "2889",
+      "name": "國票金",
+      "buyVol": -9218,
+      "market": "上市"
+    },
+    {
+      "code": "2812",
+      "name": "台中銀",
+      "buyVol": -9030,
+      "market": "上市"
+    },
+    {
+      "code": "00676R",
+      "name": "富邦臺灣加權反1",
+      "buyVol": -8647,
+      "market": "上市"
+    },
+    {
+      "code": "1102",
+      "name": "亞泥",
+      "buyVol": -7741,
+      "market": "上市"
+    },
+    {
+      "code": "2801",
+      "name": "彰銀",
+      "buyVol": -7210,
+      "market": "上市"
+    },
+    {
+      "code": "1314",
+      "name": "中石化",
+      "buyVol": -6984,
+      "market": "上市"
+    },
+    {
+      "code": "2882",
+      "name": "國泰金",
+      "buyVol": -6875,
+      "market": "上市"
+    },
+    {
+      "code": "009826",
+      "name": "貝萊德世界股票",
+      "buyVol": -6799,
+      "market": "上市"
+    },
+    {
+      "code": "00712",
+      "name": "復華富時不動產",
+      "buyVol": -6062,
+      "market": "上市"
+    },
+    {
+      "code": "00985B",
+      "name": "群益ESG投等債0-5",
+      "buyVol": -5931,
+      "market": "上市"
+    },
+    {
+      "code": "1402",
+      "name": "遠東新",
+      "buyVol": -5810,
+      "market": "上市"
+    },
+    {
+      "code": "00753L",
+      "name": "中信中國50正2",
+      "buyVol": -5658,
+      "market": "上市"
+    },
+    {
+      "code": "00686R",
+      "name": "群益臺灣加權反1",
+      "buyVol": -5434,
+      "market": "上市"
+    },
+    {
+      "code": "00637L",
+      "name": "元大滬深300正2",
+      "buyVol": -4696,
+      "market": "上市"
+    },
+    {
+      "code": "9105",
+      "name": "泰金寶-DR",
+      "buyVol": -4600,
+      "market": "上市"
+    },
+    {
+      "code": "2834",
+      "name": "臺企銀",
+      "buyVol": -4496,
+      "market": "上市"
+    },
+    {
+      "code": "8046",
+      "name": "南電",
+      "buyVol": -4492,
+      "market": "上市"
+    },
+    {
+      "code": "1303",
+      "name": "南亞",
+      "buyVol": -4149,
+      "market": "上市"
+    },
+    {
+      "code": "6168",
+      "name": "宏齊",
+      "buyVol": -3798,
+      "market": "上市"
+    },
+    {
+      "code": "2633",
+      "name": "台灣高鐵",
+      "buyVol": -3730,
+      "market": "上市"
+    },
+    {
+      "code": "1216",
+      "name": "統一",
+      "buyVol": -3579,
+      "market": "上市"
+    },
+    {
+      "code": "3189",
+      "name": "景碩",
+      "buyVol": -3501,
+      "market": "上市"
+    },
+    {
+      "code": "2845",
+      "name": "遠東銀",
+      "buyVol": -3379,
+      "market": "上市"
+    },
+    {
+      "code": "1722",
+      "name": "台肥",
+      "buyVol": -3075,
+      "market": "上市"
+    },
+    {
+      "code": "2912",
+      "name": "統一超",
+      "buyVol": -3066,
+      "market": "上市"
+    },
+    {
+      "code": "00665L",
+      "name": "富邦恒生國企正2",
+      "buyVol": -2843,
+      "market": "上市"
+    },
+    {
+      "code": "2376",
+      "name": "技嘉",
+      "buyVol": -2771,
+      "market": "上市"
+    },
+    {
+      "code": "2412",
+      "name": "中華電",
+      "buyVol": -2682,
+      "market": "上市"
+    },
+    {
+      "code": "2485",
+      "name": "兆赫",
+      "buyVol": -2635,
+      "market": "上市"
+    },
+    {
+      "code": "9904",
+      "name": "寶成",
+      "buyVol": -2564,
+      "market": "上市"
+    },
+    {
+      "code": "6257",
+      "name": "矽格",
+      "buyVol": -2497,
+      "market": "上市"
+    },
+    {
+      "code": "1714",
+      "name": "和桐",
+      "buyVol": -2462,
+      "market": "上市"
+    },
+    {
+      "code": "00887",
+      "name": "永豐中國科技50大",
+      "buyVol": -13720,
+      "market": "上櫃"
+    },
+    {
+      "code": "8069",
+      "name": "元太",
+      "buyVol": -4757,
+      "market": "上櫃"
+    },
+    {
+      "code": "5347",
+      "name": "世界",
+      "buyVol": -4107,
+      "market": "上櫃"
+    },
+    {
+      "code": "6274",
+      "name": "台燿",
+      "buyVol": -3371,
+      "market": "上櫃"
+    },
+    {
+      "code": "00981B",
+      "name": "第一金優選非投債",
+      "buyVol": -2948,
+      "market": "上櫃"
+    },
+    {
+      "code": "6290",
+      "name": "良維",
+      "buyVol": -2523,
+      "market": "上櫃"
+    },
+    {
+      "code": "6182",
+      "name": "合晶",
+      "buyVol": -1887,
+      "market": "上櫃"
+    },
+    {
+      "code": "6488",
+      "name": "環球晶",
+      "buyVol": -1356,
+      "market": "上櫃"
+    },
+    {
+      "code": "00998A",
+      "name": "主動復華金融股息",
+      "buyVol": -1132,
+      "market": "上櫃"
+    },
+    {
+      "code": "3374",
+      "name": "精材",
+      "buyVol": -1083,
+      "market": "上櫃"
+    },
+    {
+      "code": "00719B",
+      "name": "元大美債1-3",
+      "buyVol": -1048,
+      "market": "上櫃"
+    },
+    {
+      "code": "3221",
+      "name": "台嘉碩",
+      "buyVol": -915,
+      "market": "上櫃"
+    },
+    {
+      "code": "6244",
+      "name": "茂迪",
+      "buyVol": -912,
+      "market": "上櫃"
+    },
+    {
+      "code": "4147",
+      "name": "中裕",
+      "buyVol": -821,
+      "market": "上櫃"
+    },
+    {
+      "code": "4174",
+      "name": "浩鼎",
+      "buyVol": -811,
+      "market": "上櫃"
+    },
+    {
+      "code": "5309",
+      "name": "系統電",
+      "buyVol": -787,
+      "market": "上櫃"
+    },
+    {
+      "code": "00877",
+      "name": "復華中國5G",
+      "buyVol": -785,
+      "market": "上櫃"
+    },
+    {
+      "code": "00933B",
+      "name": "國泰10Y+金融債",
+      "buyVol": -758,
+      "market": "上櫃"
+    },
+    {
+      "code": "4716",
+      "name": "大立",
+      "buyVol": -698,
+      "market": "上櫃"
+    },
+    {
+      "code": "8936",
+      "name": "國統",
+      "buyVol": -644,
+      "market": "上櫃"
+    },
+    {
+      "code": "3363",
+      "name": "上詮",
+      "buyVol": -631,
+      "market": "上櫃"
+    },
+    {
+      "code": "4979",
+      "name": "華星光",
+      "buyVol": -563,
+      "market": "上櫃"
+    },
+    {
+      "code": "1569",
+      "name": "濱川",
+      "buyVol": -556,
+      "market": "上櫃"
+    },
+    {
+      "code": "00950B",
+      "name": "凱基A級公司債",
+      "buyVol": -503,
+      "market": "上櫃"
+    },
+    {
+      "code": "3211",
+      "name": "順達",
+      "buyVol": -502,
+      "market": "上櫃"
+    },
+    {
+      "code": "5009",
+      "name": "榮剛",
+      "buyVol": -481,
+      "market": "上櫃"
+    },
+    {
+      "code": "4903",
+      "name": "聯光通",
+      "buyVol": -471,
+      "market": "上櫃"
+    },
+    {
+      "code": "6187",
+      "name": "萬潤",
+      "buyVol": -466,
+      "market": "上櫃"
+    },
+    {
+      "code": "4123",
+      "name": "晟德",
+      "buyVol": -458,
+      "market": "上櫃"
+    },
+    {
+      "code": "6179",
+      "name": "亞通",
+      "buyVol": -456,
+      "market": "上櫃"
+    },
+    {
+      "code": "00864B",
+      "name": "中信美國公債0-1",
+      "buyVol": -453,
+      "market": "上櫃"
+    },
+    {
+      "code": "6547",
+      "name": "高端疫苗",
+      "buyVol": -448,
+      "market": "上櫃"
+    },
+    {
+      "code": "8099",
+      "name": "大世科",
+      "buyVol": -439,
+      "market": "上櫃"
+    },
+    {
+      "code": "8042",
+      "name": "金山電",
+      "buyVol": -424,
+      "market": "上櫃"
+    },
+    {
+      "code": "3441",
+      "name": "聯一光",
+      "buyVol": -420,
+      "market": "上櫃"
+    },
+    {
+      "code": "3163",
+      "name": "波若威",
+      "buyVol": -399,
+      "market": "上櫃"
+    },
+    {
+      "code": "3354",
+      "name": "律勝",
+      "buyVol": -375,
+      "market": "上櫃"
+    },
+    {
+      "code": "3162",
+      "name": "精確",
+      "buyVol": -372,
+      "market": "上櫃"
+    },
+    {
+      "code": "3260",
+      "name": "威剛",
+      "buyVol": -353,
+      "market": "上櫃"
+    },
+    {
+      "code": "6620",
+      "name": "漢達",
+      "buyVol": -350,
+      "market": "上櫃"
+    },
+    {
+      "code": "6190",
+      "name": "萬泰科",
+      "buyVol": -346,
+      "market": "上櫃"
+    },
+    {
+      "code": "6148",
+      "name": "驊宏資",
+      "buyVol": -338,
+      "market": "上櫃"
+    },
+    {
+      "code": "3265",
+      "name": "台星科",
+      "buyVol": -337,
+      "market": "上櫃"
+    },
+    {
+      "code": "4114",
+      "name": "健喬",
+      "buyVol": -328,
+      "market": "上櫃"
+    },
+    {
+      "code": "5386",
+      "name": "青雲",
+      "buyVol": -315,
+      "market": "上櫃"
+    },
+    {
+      "code": "7767",
+      "name": "仁大資訊",
+      "buyVol": -288,
+      "market": "上櫃"
+    },
+    {
+      "code": "4542",
+      "name": "科嶠",
+      "buyVol": -279,
+      "market": "上櫃"
+    },
+    {
+      "code": "6588",
+      "name": "東典光電",
+      "buyVol": -274,
+      "market": "上櫃"
+    },
+    {
+      "code": "5512",
+      "name": "力麒",
+      "buyVol": -271,
+      "market": "上櫃"
+    },
+    {
+      "code": "4743",
+      "name": "合一",
+      "buyVol": -260,
       "market": "上櫃"
     }
   ]
@@ -8661,13 +9261,13 @@ const SITCA_SELL_TOP = {
     {
       "code": "2880",
       "name": "華南金",
-      "buyVol": -37335,
+      "buyVol": -37208,
       "market": "上市"
     },
     {
       "code": "2887",
       "name": "台新新光金",
-      "buyVol": -34704,
+      "buyVol": -34588,
       "market": "上市"
     },
     {
@@ -8679,7 +9279,7 @@ const SITCA_SELL_TOP = {
     {
       "code": "2881",
       "name": "富邦金",
-      "buyVol": -15913,
+      "buyVol": -15845,
       "market": "上市"
     },
     {
@@ -8691,7 +9291,7 @@ const SITCA_SELL_TOP = {
     {
       "code": "5876",
       "name": "上海商銀",
-      "buyVol": -13279,
+      "buyVol": -13145,
       "market": "上市"
     },
     {
@@ -8757,7 +9357,7 @@ const SITCA_SELL_TOP = {
     {
       "code": "2308",
       "name": "台達電",
-      "buyVol": -2540,
+      "buyVol": -2553,
       "market": "上市"
     },
     {
@@ -8793,7 +9393,7 @@ const SITCA_SELL_TOP = {
     {
       "code": "2368",
       "name": "金像電",
-      "buyVol": -1773,
+      "buyVol": -1779,
       "market": "上市"
     },
     {
@@ -8805,7 +9405,7 @@ const SITCA_SELL_TOP = {
     {
       "code": "2449",
       "name": "京元電子",
-      "buyVol": -1539,
+      "buyVol": -1550,
       "market": "上市"
     },
     {
@@ -8827,15 +9427,15 @@ const SITCA_SELL_TOP = {
       "market": "上市"
     },
     {
-      "code": "2317",
-      "name": "鴻海",
-      "buyVol": -1218,
-      "market": "上市"
-    },
-    {
       "code": "2634",
       "name": "漢翔",
       "buyVol": -1120,
+      "market": "上市"
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "buyVol": -1119,
       "market": "上市"
     },
     {
@@ -8853,7 +9453,7 @@ const SITCA_SELL_TOP = {
     {
       "code": "2801",
       "name": "彰銀",
-      "buyVol": -892,
+      "buyVol": -837,
       "market": "上市"
     },
     {
@@ -8889,7 +9489,7 @@ const SITCA_SELL_TOP = {
     {
       "code": "6505",
       "name": "台塑化",
-      "buyVol": -403,
+      "buyVol": -372,
       "market": "上市"
     },
     {
@@ -8967,7 +9567,7 @@ const SITCA_SELL_TOP = {
     {
       "code": "5904",
       "name": "寶雅*",
-      "buyVol": -822,
+      "buyVol": -784,
       "market": "上櫃"
     },
     {
@@ -9004,6 +9604,12 @@ const SITCA_SELL_TOP = {
       "code": "3324",
       "name": "雙鴻",
       "buyVol": -190,
+      "market": "上櫃"
+    },
+    {
+      "code": "4991",
+      "name": "環宇-KY",
+      "buyVol": -169,
       "market": "上櫃"
     },
     {
@@ -9079,6 +9685,12 @@ const SITCA_SELL_TOP = {
       "market": "上櫃"
     },
     {
+      "code": "6510",
+      "name": "精測",
+      "buyVol": -30,
+      "market": "上櫃"
+    },
+    {
       "code": "006201",
       "name": "元大富櫃50",
       "buyVol": -30,
@@ -9094,12 +9706,6 @@ const SITCA_SELL_TOP = {
       "code": "4105",
       "name": "東洋",
       "buyVol": -19,
-      "market": "上櫃"
-    },
-    {
-      "code": "6510",
-      "name": "精測",
-      "buyVol": -16,
       "market": "上櫃"
     },
     {
@@ -9136,12 +9742,6 @@ const SITCA_SELL_TOP = {
       "code": "6122",
       "name": "擎邦",
       "buyVol": -5,
-      "market": "上櫃"
-    },
-    {
-      "code": "4991",
-      "name": "環宇-KY",
-      "buyVol": -4,
       "market": "上櫃"
     },
     {
@@ -9333,7 +9933,11 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D",
       "MajorBuy3D",
-      "MajorBuy"
+      "MajorBuy",
+      "ForeignBuy1D",
+      "ForeignBuy3D",
+      "MajorBuy1D",
+      "ForeignBuy"
     ],
     "sparkline": [
       2100.0,
@@ -9719,10 +10323,7 @@ const STOCK_DATABASE = [
       "ValueTop",
       "SitcaBuy3D",
       "SitcaBuy",
-      "SitcaBuy5D",
-      "MajorBuy1D",
-      "MajorBuy3D",
-      "MajorBuy"
+      "SitcaBuy5D"
     ],
     "sparkline": [
       3720.0,
@@ -10878,7 +11479,6 @@ const STOCK_DATABASE = [
       "SitcaBuy3D",
       "SitcaBuy",
       "SitcaBuy5D",
-      "MajorBuy1D",
       "MajorBuy3D",
       "MajorBuy"
     ],
@@ -12034,9 +12634,9 @@ const STOCK_DATABASE = [
       "ValueTop",
       "SitcaBuy",
       "SitcaBuy5D",
-      "MajorBuy1D",
-      "MajorBuy",
-      "Top100"
+      "Top100",
+      "ForeignBuy1D",
+      "ForeignBuy"
     ],
     "sparkline": [
       596.0,
@@ -13573,10 +14173,7 @@ const STOCK_DATABASE = [
       "0051",
       "Top100",
       "ForeignBuy3D",
-      "MajorBuy1D",
-      "MajorBuy3D",
-      "ForeignBuy",
-      "MajorBuy"
+      "ForeignBuy"
     ],
     "sparkline": [
       48.9,
@@ -13959,9 +14556,7 @@ const STOCK_DATABASE = [
     "categories": [
       "半導體-功率",
       "ForeignBuy3D",
-      "ForeignBuy",
-      "MajorBuy",
-      "MajorBuy1D"
+      "ForeignBuy"
     ],
     "sparkline": [
       46.95,
@@ -14345,9 +14940,6 @@ const STOCK_DATABASE = [
       "半導體-功率",
       "ValueTop",
       "Top100",
-      "MajorBuy1D",
-      "MajorBuy3D",
-      "MajorBuy",
       "SitcaBuy3D",
       "SitcaBuy"
     ],
@@ -14734,8 +15326,7 @@ const STOCK_DATABASE = [
       "MajorBuy3D",
       "MajorBuy",
       "Top100",
-      "ValueTop",
-      "MajorBuy1D"
+      "ValueTop"
     ],
     "sparkline": [
       129.5,
@@ -15502,9 +16093,6 @@ const STOCK_DATABASE = [
     "categories": [
       "半導體-被動元件",
       "0051",
-      "MajorBuy1D",
-      "MajorBuy3D",
-      "MajorBuy",
       "ValueTop",
       "TurnoverRate"
     ],
@@ -16276,10 +16864,10 @@ const STOCK_DATABASE = [
       "Top100",
       "ValueTop",
       "ForeignBuy3D",
-      "MajorBuy1D",
       "MajorBuy3D",
       "ForeignBuy",
-      "MajorBuy"
+      "MajorBuy",
+      "ForeignBuy1D"
     ],
     "sparkline": [
       293.5,
@@ -16664,12 +17252,7 @@ const STOCK_DATABASE = [
       "0050",
       "Top100",
       "ValueTop",
-      "MajorBuy3D",
-      "ForeignBuy",
-      "MajorBuy",
-      "ForeignBuy3D",
       "SitcaBuy5D",
-      "MajorBuy1D",
       "SitcaBuy"
     ],
     "sparkline": [
@@ -17054,12 +17637,8 @@ const STOCK_DATABASE = [
       "半導體-記憶體",
       "SitcaBuy",
       "ValueTop",
-      "Top100",
       "SitcaBuy3D",
-      "SitcaBuy5D",
-      "MajorBuy",
-      "MajorBuy3D",
-      "MajorBuy1D"
+      "SitcaBuy5D"
     ],
     "sparkline": [
       254.0,
@@ -17446,8 +18025,7 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "MajorBuy3D",
       "MajorBuy",
-      "SitcaBuy3D",
-      "MajorBuy1D"
+      "SitcaBuy3D"
     ],
     "sparkline": [
       1455.0,
@@ -19365,7 +19943,7 @@ const STOCK_DATABASE = [
       "ValueTop",
       "ForeignBuy",
       "ForeignBuy3D",
-      "Top100"
+      "ForeignBuy1D"
     ],
     "sparkline": [
       247.0,
@@ -19748,7 +20326,9 @@ const STOCK_DATABASE = [
     "categories": [
       "0051",
       "MajorBuy1D",
-      "MajorBuy"
+      "MajorBuy",
+      "ForeignBuy1D",
+      "ForeignBuy"
     ],
     "sparkline": [
       103.5,
@@ -20138,7 +20718,9 @@ const STOCK_DATABASE = [
       "SitcaBuy3D",
       "SitcaBuy",
       "SitcaBuy5D",
-      "ValueTop"
+      "ValueTop",
+      "ForeignBuy1D",
+      "MajorBuy1D"
     ],
     "sparkline": [
       32.95,
@@ -20521,8 +21103,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051",
       "Top100",
-      "ForeignBuy3D",
-      "ForeignBuy"
+      "MajorBuy3D",
+      "MajorBuy"
     ],
     "sparkline": [
       25.1,
@@ -20905,7 +21487,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0050",
       "ForeignBuy",
-      "ForeignBuy3D"
+      "ForeignBuy3D",
+      "ForeignBuy1D"
     ],
     "sparkline": [
       148.0,
@@ -21290,7 +21873,8 @@ const STOCK_DATABASE = [
       "ForeignBuy",
       "Top100",
       "ValueTop",
-      "ForeignBuy3D"
+      "ForeignBuy3D",
+      "ForeignBuy1D"
     ],
     "sparkline": [
       103.5,
@@ -21674,7 +22258,8 @@ const STOCK_DATABASE = [
       "0050",
       "Top100",
       "ForeignBuy3D",
-      "ForeignBuy"
+      "ForeignBuy",
+      "ForeignBuy1D"
     ],
     "sparkline": [
       73.1,
@@ -22060,8 +22645,8 @@ const STOCK_DATABASE = [
       "SitcaBuy3D",
       "SitcaBuy5D",
       "SitcaBuy",
-      "MajorBuy1D",
-      "MajorBuy"
+      "MajorBuy",
+      "MajorBuy3D"
     ],
     "sparkline": [
       53.4,
@@ -22829,7 +23414,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D",
       "MajorBuy1D",
-      "MajorBuy"
+      "MajorBuy",
+      "MajorBuy3D"
     ],
     "sparkline": [
       40.15,
@@ -23212,7 +23798,10 @@ const STOCK_DATABASE = [
     "categories": [
       "0050",
       "SitcaBuy",
-      "SitcaBuy5D"
+      "SitcaBuy5D",
+      "MajorBuy1D",
+      "MajorBuy3D",
+      "MajorBuy"
     ],
     "sparkline": [
       63.2,
@@ -23981,7 +24570,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "MajorBuy1D",
       "MajorBuy",
-      "ValueTop"
+      "ValueTop",
+      "MajorBuy3D"
     ],
     "sparkline": [
       39.1,
@@ -24364,7 +24954,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0050",
       "ForeignBuy3D",
-      "ForeignBuy"
+      "ForeignBuy",
+      "ForeignBuy1D"
     ],
     "sparkline": [
       48.85,
@@ -25131,9 +25722,7 @@ const STOCK_DATABASE = [
     "vMa10": 95805,
     "categories": [
       "0050",
-      "Top100",
-      "ForeignBuy3D",
-      "ForeignBuy"
+      "Top100"
     ],
     "sparkline": [
       35.7,
@@ -26656,7 +27245,7 @@ const STOCK_DATABASE = [
     "prevClose": 215.0,
     "open": 220.5,
     "high": 227.0,
-    "low": 207.5,
+    "low": 206.0,
     "volume": 17877,
     "ma5": 205.8,
     "ma10": 197.65,
@@ -26757,7 +27346,7 @@ const STOCK_DATABASE = [
       {
         "open": 220.5,
         "high": 227.0,
-        "low": 207.5,
+        "low": 206.0,
         "close": 209.5,
         "prevClose": 215.0,
         "volume": 17877,
@@ -26890,7 +27479,7 @@ const STOCK_DATABASE = [
       {
         "open": 220.5,
         "high": 227.0,
-        "low": 207.5,
+        "low": 206.0,
         "close": 209.5,
         "prevClose": 215.0,
         "volume": 17877,
@@ -27012,7 +27601,7 @@ const STOCK_DATABASE = [
       {
         "open": 220.5,
         "high": 227.0,
-        "low": 207.5,
+        "low": 206.0,
         "close": 209.5,
         "prevClose": 215.0,
         "volume": 17877,
@@ -28948,9 +29537,7 @@ const STOCK_DATABASE = [
     "code": "6505",
     "name": "台塑化",
     "categories": [
-      "0050",
-      "MajorBuy",
-      "MajorBuy3D"
+      "0050"
     ],
     "price": 85.7,
     "prevClose": 90.0,
@@ -29336,9 +29923,7 @@ const STOCK_DATABASE = [
       "SitcaBuy5D",
       "SitcaBuy",
       "MajorBuy3D",
-      "MajorBuy",
-      "ForeignBuy3D",
-      "ForeignBuy"
+      "MajorBuy"
     ],
     "price": 46.85,
     "prevClose": 47.9,
@@ -29723,8 +30308,6 @@ const STOCK_DATABASE = [
       "SitcaBuy3D",
       "SitcaBuy5D",
       "SitcaBuy",
-      "MajorBuy3D",
-      "MajorBuy",
       "Top100"
     ],
     "price": 21.85,
@@ -32025,7 +32608,9 @@ const STOCK_DATABASE = [
       "0050",
       "SitcaBuy3D",
       "SitcaBuy5D",
-      "SitcaBuy"
+      "SitcaBuy",
+      "ForeignBuy1D",
+      "ForeignBuy"
     ],
     "price": 161.0,
     "prevClose": 162.5,
@@ -33933,7 +34518,7 @@ const STOCK_DATABASE = [
         "d": 61.1
       }
     ],
-    "isDisposed": false,
+    "isDisposed": true,
     "low5d": 4585.0,
     "low10d": 3335.0,
     "low20d": 3335.0
@@ -34713,7 +35298,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D",
       "ForeignBuy",
-      "ForeignBuy3D"
+      "ForeignBuy3D",
+      "ForeignBuy1D"
     ],
     "price": 122.5,
     "prevClose": 123.5,
@@ -35477,10 +36063,7 @@ const STOCK_DATABASE = [
     "name": "旺宏",
     "categories": [
       "0051",
-      "Top100",
-      "MajorBuy1D",
-      "MajorBuy",
-      "MajorBuy3D"
+      "Top100"
     ],
     "price": 71.0,
     "prevClose": 74.2,
@@ -36642,7 +37225,6 @@ const STOCK_DATABASE = [
       "ForeignBuy",
       "Top100",
       "ValueTop",
-      "MajorBuy1D",
       "MajorBuy",
       "MajorBuy3D"
     ],
@@ -37029,7 +37611,9 @@ const STOCK_DATABASE = [
       "ValueTop",
       "ForeignBuy3D",
       "ForeignBuy",
-      "ForeignBuy1D"
+      "ForeignBuy1D",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 124.0,
     "prevClose": 126.5,
@@ -37413,7 +37997,6 @@ const STOCK_DATABASE = [
       "Top100",
       "ValueTop",
       "TurnoverRate",
-      "MajorBuy1D",
       "MajorBuy3D",
       "MajorBuy",
       "SitcaBuy3D",
@@ -37803,9 +38386,7 @@ const STOCK_DATABASE = [
       "Top100",
       "TurnoverRate",
       "ForeignBuy",
-      "MajorBuy",
-      "ForeignBuy3D",
-      "MajorBuy3D"
+      "ForeignBuy3D"
     ],
     "price": 362.0,
     "prevClose": 383.0,
@@ -38578,7 +39159,6 @@ const STOCK_DATABASE = [
       "ValueTop",
       "TurnoverRate",
       "ForeignBuy3D",
-      "MajorBuy1D",
       "MajorBuy3D",
       "ForeignBuy",
       "MajorBuy"
@@ -44990,7 +45570,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D",
       "MajorBuy1D",
-      "MajorBuy"
+      "MajorBuy",
+      "MajorBuy3D"
     ],
     "price": 57.1,
     "prevClose": 56.6,
@@ -46424,7 +47005,9 @@ const STOCK_DATABASE = [
       "TurnoverRate",
       "ForeignBuy1D",
       "ForeignBuy3D",
-      "ForeignBuy"
+      "ForeignBuy",
+      "MajorBuy3D",
+      "MajorBuy"
     ],
     "price": 894.0,
     "prevClose": 918.0,
@@ -48556,7 +49139,9 @@ const STOCK_DATABASE = [
     "code": "2049",
     "name": "上銀",
     "categories": [
-      "0051"
+      "0051",
+      "ForeignBuy1D",
+      "ForeignBuy"
     ],
     "price": 297.5,
     "prevClose": 306.5,
@@ -48911,7 +49496,9 @@ const STOCK_DATABASE = [
     "code": "2353",
     "name": "宏碁",
     "categories": [
-      "0051"
+      "0051",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 27.75,
     "prevClose": 27.85,
@@ -49270,7 +49857,6 @@ const STOCK_DATABASE = [
       "Top100",
       "ValueTop",
       "TurnoverRate",
-      "MajorBuy1D",
       "ForeignBuy",
       "MajorBuy",
       "ForeignBuy3D",
@@ -49631,7 +50217,9 @@ const STOCK_DATABASE = [
     "categories": [
       "0051",
       "SitcaBuy3D",
-      "SitcaBuy"
+      "SitcaBuy",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 46.25,
     "prevClose": 44.35,
@@ -49987,8 +50575,6 @@ const STOCK_DATABASE = [
     "name": "台泥",
     "categories": [
       "0051",
-      "MajorBuy",
-      "MajorBuy3D",
       "SitcaBuy3D",
       "SitcaBuy5D",
       "SitcaBuy"
@@ -50355,7 +50941,10 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "Top100",
       "SitcaBuy5D",
-      "TurnoverRate"
+      "TurnoverRate",
+      "ForeignBuy1D",
+      "ForeignBuy3D",
+      "ForeignBuy"
     ],
     "price": 226.0,
     "prevClose": 222.5,
@@ -51067,7 +51656,10 @@ const STOCK_DATABASE = [
     "categories": [
       "0051",
       "ForeignBuy",
-      "ForeignBuy3D"
+      "ForeignBuy3D",
+      "ForeignBuy1D",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 51.4,
     "prevClose": 49.95,
@@ -51778,7 +52370,6 @@ const STOCK_DATABASE = [
     "name": "台塑",
     "categories": [
       "0051",
-      "MajorBuy1D",
       "MajorBuy",
       "ForeignBuy",
       "ForeignBuy3D",
@@ -52493,7 +53084,6 @@ const STOCK_DATABASE = [
     "name": "台化",
     "categories": [
       "0051",
-      "MajorBuy1D",
       "MajorBuy",
       "ForeignBuy3D",
       "MajorBuy3D",
@@ -53209,7 +53799,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051",
       "ForeignBuy",
-      "ForeignBuy3D"
+      "ForeignBuy3D",
+      "ForeignBuy1D"
     ],
     "price": 42.0,
     "prevClose": 42.15,
@@ -55344,7 +55935,10 @@ const STOCK_DATABASE = [
     "name": "中租-KY",
     "categories": [
       "0051",
-      "Top100"
+      "Top100",
+      "ForeignBuy1D",
+      "ForeignBuy3D",
+      "ForeignBuy"
     ],
     "price": 95.9,
     "prevClose": 96.5,
@@ -56054,7 +56648,9 @@ const STOCK_DATABASE = [
     "code": "2834",
     "name": "臺企銀",
     "categories": [
-      "0051"
+      "0051",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 16.45,
     "prevClose": 16.45,
@@ -57119,9 +57715,7 @@ const STOCK_DATABASE = [
     "code": "1605",
     "name": "華新",
     "categories": [
-      "0051",
-      "ForeignBuy",
-      "ForeignBuy3D"
+      "0051"
     ],
     "price": 29.8,
     "prevClose": 30.6,
@@ -57479,7 +58073,9 @@ const STOCK_DATABASE = [
       "0051",
       "ValueTop",
       "TurnoverRate",
-      "Top100"
+      "Top100",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 516.0,
     "prevClose": 479.0,
@@ -60324,7 +60920,9 @@ const STOCK_DATABASE = [
       "TurnoverRate",
       "SitcaBuy3D",
       "SitcaBuy5D",
-      "SitcaBuy"
+      "SitcaBuy",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 208.5,
     "prevClose": 213.5,
@@ -63885,7 +64483,7 @@ const STOCK_DATABASE = [
     "prevClose": 387.0,
     "open": 392.0,
     "high": 400.5,
-    "low": 382.5,
+    "low": 382.0,
     "volume": 3205,
     "ma5": 377.1,
     "ma10": 373.2,
@@ -64030,7 +64628,7 @@ const STOCK_DATABASE = [
       {
         "open": 392.0,
         "high": 400.5,
-        "low": 382.5,
+        "low": 382.0,
         "close": 385.0,
         "prevClose": 387.0,
         "volume": 3205,
@@ -64152,7 +64750,7 @@ const STOCK_DATABASE = [
       {
         "open": 392.0,
         "high": 400.5,
-        "low": 382.5,
+        "low": 382.0,
         "close": 385.0,
         "prevClose": 387.0,
         "volume": 3205,
@@ -64214,7 +64812,7 @@ const STOCK_DATABASE = [
       {
         "open": 392.0,
         "high": 400.5,
-        "low": 382.5,
+        "low": 382.0,
         "close": 385.0,
         "prevClose": 387.0,
         "volume": 3205,
@@ -64950,7 +65548,9 @@ const STOCK_DATABASE = [
       "0051",
       "SitcaBuy3D",
       "SitcaBuy5D",
-      "SitcaBuy"
+      "SitcaBuy",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 29.35,
     "prevClose": 29.55,
@@ -71718,7 +72318,9 @@ const STOCK_DATABASE = [
       "ValueTop",
       "ForeignBuy",
       "ForeignBuy1D",
-      "ForeignBuy3D"
+      "ForeignBuy3D",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 175.0,
     "prevClose": 174.5,
@@ -72075,7 +72677,6 @@ const STOCK_DATABASE = [
     "categories": [
       "Top100",
       "ForeignBuy3D",
-      "MajorBuy1D",
       "MajorBuy3D",
       "ForeignBuy",
       "MajorBuy",
@@ -72791,8 +73392,6 @@ const STOCK_DATABASE = [
     "name": "晶豪科",
     "categories": [
       "0051",
-      "MajorBuy3D",
-      "MajorBuy",
       "ForeignBuy3D",
       "ForeignBuy"
     ],
@@ -73505,8 +74104,9 @@ const STOCK_DATABASE = [
     "name": "聯亞",
     "categories": [
       "ValueTop",
-      "Top100",
-      "TurnoverRate"
+      "TurnoverRate",
+      "MajorBuy3D",
+      "MajorBuy"
     ],
     "price": 1665.0,
     "prevClose": 1680.0,
@@ -74576,9 +75176,10 @@ const STOCK_DATABASE = [
     "categories": [
       "ValueTop",
       "SitcaBuy3D",
-      "ForeignBuy3D",
       "SitcaBuy",
-      "ForeignBuy"
+      "MajorBuy1D",
+      "MajorBuy3D",
+      "MajorBuy"
     ],
     "price": 874.0,
     "prevClose": 888.0,
@@ -76727,12 +77328,12 @@ const STOCK_DATABASE = [
     "categories": [
       "Top100",
       "TurnoverRate",
-      "MajorBuy1D",
       "MajorBuy3D",
       "MajorBuy",
       "ValueTop",
       "ForeignBuy3D",
-      "ForeignBuy"
+      "ForeignBuy",
+      "ForeignBuy1D"
     ],
     "price": 69.8,
     "prevClose": 71.6,
@@ -77087,9 +77688,7 @@ const STOCK_DATABASE = [
     "code": "2471",
     "name": "資通",
     "categories": [
-      "TurnoverRate",
-      "MajorBuy1D",
-      "MajorBuy"
+      "TurnoverRate"
     ],
     "price": 74.8,
     "prevClose": 72.4,
@@ -78158,9 +78757,6 @@ const STOCK_DATABASE = [
     "name": "安碁資訊",
     "categories": [
       "TurnoverRate",
-      "MajorBuy1D",
-      "MajorBuy3D",
-      "MajorBuy",
       "ValueTop"
     ],
     "price": 232.0,
@@ -78520,7 +79116,10 @@ const STOCK_DATABASE = [
       "TurnoverRate",
       "ForeignBuy1D",
       "ForeignBuy3D",
-      "ForeignBuy"
+      "ForeignBuy",
+      "MajorBuy1D",
+      "MajorBuy3D",
+      "MajorBuy"
     ],
     "price": 32.7,
     "prevClose": 29.75,
@@ -79594,11 +80193,8 @@ const STOCK_DATABASE = [
     "code": "6173",
     "name": "信昌電",
     "categories": [
-      "MajorBuy1D",
       "MajorBuy3D",
-      "ForeignBuy",
       "MajorBuy",
-      "ForeignBuy3D",
       "Top100",
       "ValueTop",
       "SitcaBuy3D",
@@ -81743,8 +82339,6 @@ const STOCK_DATABASE = [
     "name": "仁大資訊",
     "categories": [
       "TurnoverRate",
-      "MajorBuy1D",
-      "MajorBuy",
       "Top100"
     ],
     "price": 66.2,
@@ -82459,8 +83053,6 @@ const STOCK_DATABASE = [
       "Top100",
       "ValueTop",
       "TurnoverRate",
-      "MajorBuy",
-      "MajorBuy3D",
       "SitcaBuy3D",
       "SitcaBuy"
     ],
@@ -83179,7 +83771,6 @@ const STOCK_DATABASE = [
       "ValueTop",
       "TurnoverRate",
       "ForeignBuy3D",
-      "MajorBuy1D",
       "MajorBuy3D",
       "ForeignBuy",
       "MajorBuy"
@@ -83188,7 +83779,7 @@ const STOCK_DATABASE = [
     "prevClose": 106.0,
     "open": 110.0,
     "high": 111.5,
-    "low": 99.1,
+    "low": 99.3,
     "volume": 7055,
     "ma5": 98.32,
     "ma10": 92.27,
@@ -83336,7 +83927,7 @@ const STOCK_DATABASE = [
       {
         "open": 110.0,
         "high": 111.5,
-        "low": 99.1,
+        "low": 99.3,
         "close": 100.0,
         "prevClose": 106.0,
         "volume": 7055,
@@ -83458,7 +84049,7 @@ const STOCK_DATABASE = [
       {
         "open": 110.0,
         "high": 111.5,
-        "low": 99.1,
+        "low": 99.3,
         "close": 100.0,
         "prevClose": 106.0,
         "volume": 7055,
@@ -83520,7 +84111,7 @@ const STOCK_DATABASE = [
       {
         "open": 110.0,
         "high": 111.5,
-        "low": 99.1,
+        "low": 99.3,
         "close": 100.0,
         "prevClose": 106.0,
         "volume": 7055,
@@ -83538,11 +84129,9 @@ const STOCK_DATABASE = [
     "name": "環宇-KY",
     "categories": [
       "ValueTop",
-      "MajorBuy1D",
       "MajorBuy",
       "MajorBuy3D",
       "ForeignBuy1D",
-      "ForeignBuy3D",
       "TurnoverRate",
       "ForeignBuy"
     ],
@@ -83904,7 +84493,7 @@ const STOCK_DATABASE = [
       "MajorBuy3D",
       "ForeignBuy",
       "MajorBuy",
-      "MajorBuy1D"
+      "ForeignBuy1D"
     ],
     "price": 109.0,
     "prevClose": 116.5,
@@ -84260,7 +84849,9 @@ const STOCK_DATABASE = [
     "name": "康全電訊",
     "categories": [
       "ForeignBuy",
-      "ForeignBuy3D"
+      "ForeignBuy3D",
+      "MajorBuy3D",
+      "MajorBuy"
     ],
     "price": 30.9,
     "prevClose": 30.65,
@@ -84616,13 +85207,10 @@ const STOCK_DATABASE = [
     "name": "萬泰科",
     "categories": [
       "ForeignBuy",
-      "MajorBuy3D",
-      "MajorBuy",
       "Top100",
       "ValueTop",
       "ForeignBuy3D",
       "TurnoverRate",
-      "MajorBuy1D",
       "ForeignBuy1D"
     ],
     "price": 72.0,
@@ -86059,7 +86647,10 @@ const STOCK_DATABASE = [
       "SitcaBuy3D",
       "ForeignBuy1D",
       "ForeignBuy",
-      "ForeignBuy3D"
+      "ForeignBuy3D",
+      "MajorBuy1D",
+      "MajorBuy3D",
+      "MajorBuy"
     ],
     "price": 207.0,
     "prevClose": 211.0,
@@ -86770,10 +87361,8 @@ const STOCK_DATABASE = [
     "code": "3691",
     "name": "碩禾",
     "categories": [
-      "MajorBuy1D",
       "MajorBuy3D",
       "MajorBuy",
-      "Top100",
       "ValueTop",
       "TurnoverRate",
       "ForeignBuy3D",
@@ -87126,363 +87715,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "3691.TWO",
-    "isDisposed": false
-  },
-  {
-    "code": "6163",
-    "name": "華電網",
-    "categories": [
-      "MajorBuy3D",
-      "MajorBuy"
-    ],
-    "price": 36.5,
-    "prevClose": 39.15,
-    "open": 39.5,
-    "high": 40.85,
-    "low": 36.35,
-    "volume": 2894,
-    "ma5": 36.42,
-    "ma10": 34.19,
-    "ma20": 36.08,
-    "ma60": 39.57,
-    "vMa5": 3505,
-    "vMa10": 3649,
-    "maxVol10d": 7339,
-    "hasVolumeBurst": true,
-    "high5d": 40.85,
-    "high10d": 40.85,
-    "high20d": 44.9,
-    "low5d": 31.8,
-    "low10d": 28.55,
-    "low20d": 28.55,
-    "sparkline": [
-      34.35,
-      30.95,
-      29.85,
-      32.8,
-      31.85,
-      33.6,
-      34.95,
-      37.9,
-      39.15,
-      36.5
-    ],
-    "kd": {
-      "k": 61.2,
-      "d": 48.4,
-      "prevK": 59.5,
-      "prevD": 42.0,
-      "h8": 40.0,
-      "l8": 28.55
-    },
-    "history10d": [
-      {
-        "open": 38.2,
-        "high": 40.0,
-        "low": 34.35,
-        "close": 34.35,
-        "prevClose": 38.15,
-        "volume": 7339,
-        "ma5": 39.24,
-        "ma10": 37.77,
-        "k": 43.0,
-        "d": 52.0
-      },
-      {
-        "open": 31.0,
-        "high": 32.2,
-        "low": 30.95,
-        "close": 30.95,
-        "prevClose": 34.35,
-        "volume": 3254,
-        "ma5": 37.1,
-        "ma10": 37.59,
-        "k": 28.6,
-        "d": 44.2
-      },
-      {
-        "open": 28.55,
-        "high": 30.5,
-        "low": 28.55,
-        "close": 29.85,
-        "prevClose": 30.95,
-        "volume": 2540,
-        "ma5": 34.83,
-        "ma10": 37.1,
-        "k": 21.7,
-        "d": 36.7
-      },
-      {
-        "open": 32.75,
-        "high": 32.8,
-        "low": 32.7,
-        "close": 32.8,
-        "prevClose": 29.85,
-        "volume": 566,
-        "ma5": 33.22,
-        "ma10": 36.62,
-        "k": 23.2,
-        "d": 32.2
-      },
-      {
-        "open": 32.7,
-        "high": 35.3,
-        "low": 31.7,
-        "close": 31.85,
-        "prevClose": 32.8,
-        "volume": 5269,
-        "ma5": 31.96,
-        "ma10": 35.96,
-        "k": 22.2,
-        "d": 28.9
-      },
-      {
-        "open": 33.05,
-        "high": 33.9,
-        "low": 31.8,
-        "close": 33.6,
-        "prevClose": 31.85,
-        "volume": 2363,
-        "ma5": 31.81,
-        "ma10": 35.52,
-        "k": 25.1,
-        "d": 27.6
-      },
-      {
-        "open": 33.55,
-        "high": 36.7,
-        "low": 33.05,
-        "close": 34.95,
-        "prevClose": 33.6,
-        "volume": 5622,
-        "ma5": 32.61,
-        "ma10": 34.85,
-        "k": 29.8,
-        "d": 28.3
-      },
-      {
-        "open": 36.2,
-        "high": 38.35,
-        "low": 35.6,
-        "close": 37.9,
-        "prevClose": 34.95,
-        "volume": 3513,
-        "ma5": 34.22,
-        "ma10": 34.52,
-        "k": 43.0,
-        "d": 33.2
-      },
-      {
-        "open": 38.0,
-        "high": 40.0,
-        "low": 38.0,
-        "close": 39.15,
-        "prevClose": 37.9,
-        "volume": 3131,
-        "ma5": 35.49,
-        "ma10": 34.36,
-        "k": 59.5,
-        "d": 42.0
-      },
-      {
-        "open": 39.5,
-        "high": 40.85,
-        "low": 36.35,
-        "close": 36.5,
-        "prevClose": 39.15,
-        "volume": 2894,
-        "ma5": 36.42,
-        "ma10": 34.19,
-        "k": 61.2,
-        "d": 48.4
-      }
-    ],
-    "k10d": [
-      {
-        "open": 38.2,
-        "high": 40.0,
-        "low": 34.35,
-        "close": 34.35,
-        "prevClose": 38.15,
-        "volume": 7339,
-        "ma5": 39.24,
-        "ma10": 37.77,
-        "k": 43.0,
-        "d": 52.0
-      },
-      {
-        "open": 31.0,
-        "high": 32.2,
-        "low": 30.95,
-        "close": 30.95,
-        "prevClose": 34.35,
-        "volume": 3254,
-        "ma5": 37.1,
-        "ma10": 37.59,
-        "k": 28.6,
-        "d": 44.2
-      },
-      {
-        "open": 28.55,
-        "high": 30.5,
-        "low": 28.55,
-        "close": 29.85,
-        "prevClose": 30.95,
-        "volume": 2540,
-        "ma5": 34.83,
-        "ma10": 37.1,
-        "k": 21.7,
-        "d": 36.7
-      },
-      {
-        "open": 32.75,
-        "high": 32.8,
-        "low": 32.7,
-        "close": 32.8,
-        "prevClose": 29.85,
-        "volume": 566,
-        "ma5": 33.22,
-        "ma10": 36.62,
-        "k": 23.2,
-        "d": 32.2
-      },
-      {
-        "open": 32.7,
-        "high": 35.3,
-        "low": 31.7,
-        "close": 31.85,
-        "prevClose": 32.8,
-        "volume": 5269,
-        "ma5": 31.96,
-        "ma10": 35.96,
-        "k": 22.2,
-        "d": 28.9
-      },
-      {
-        "open": 33.05,
-        "high": 33.9,
-        "low": 31.8,
-        "close": 33.6,
-        "prevClose": 31.85,
-        "volume": 2363,
-        "ma5": 31.81,
-        "ma10": 35.52,
-        "k": 25.1,
-        "d": 27.6
-      },
-      {
-        "open": 33.55,
-        "high": 36.7,
-        "low": 33.05,
-        "close": 34.95,
-        "prevClose": 33.6,
-        "volume": 5622,
-        "ma5": 32.61,
-        "ma10": 34.85,
-        "k": 29.8,
-        "d": 28.3
-      },
-      {
-        "open": 36.2,
-        "high": 38.35,
-        "low": 35.6,
-        "close": 37.9,
-        "prevClose": 34.95,
-        "volume": 3513,
-        "ma5": 34.22,
-        "ma10": 34.52,
-        "k": 43.0,
-        "d": 33.2
-      },
-      {
-        "open": 38.0,
-        "high": 40.0,
-        "low": 38.0,
-        "close": 39.15,
-        "prevClose": 37.9,
-        "volume": 3131,
-        "ma5": 35.49,
-        "ma10": 34.36,
-        "k": 59.5,
-        "d": 42.0
-      },
-      {
-        "open": 39.5,
-        "high": 40.85,
-        "low": 36.35,
-        "close": 36.5,
-        "prevClose": 39.15,
-        "volume": 2894,
-        "ma5": 36.42,
-        "ma10": 34.19,
-        "k": 61.2,
-        "d": 48.4
-      }
-    ],
-    "k5d": [
-      {
-        "open": 33.05,
-        "high": 33.9,
-        "low": 31.8,
-        "close": 33.6,
-        "prevClose": 31.85,
-        "volume": 2363,
-        "ma5": 31.81,
-        "ma10": 35.52,
-        "k": 25.1,
-        "d": 27.6
-      },
-      {
-        "open": 33.55,
-        "high": 36.7,
-        "low": 33.05,
-        "close": 34.95,
-        "prevClose": 33.6,
-        "volume": 5622,
-        "ma5": 32.61,
-        "ma10": 34.85,
-        "k": 29.8,
-        "d": 28.3
-      },
-      {
-        "open": 36.2,
-        "high": 38.35,
-        "low": 35.6,
-        "close": 37.9,
-        "prevClose": 34.95,
-        "volume": 3513,
-        "ma5": 34.22,
-        "ma10": 34.52,
-        "k": 43.0,
-        "d": 33.2
-      },
-      {
-        "open": 38.0,
-        "high": 40.0,
-        "low": 38.0,
-        "close": 39.15,
-        "prevClose": 37.9,
-        "volume": 3131,
-        "ma5": 35.49,
-        "ma10": 34.36,
-        "k": 59.5,
-        "d": 42.0
-      },
-      {
-        "open": 39.5,
-        "high": 40.85,
-        "low": 36.35,
-        "close": 36.5,
-        "prevClose": 39.15,
-        "volume": 2894,
-        "ma5": 36.42,
-        "ma10": 34.19,
-        "k": 61.2,
-        "d": 48.4
-      }
-    ],
-    "symbol": "6163.TWO",
-    "isDisposed": false
+    "isDisposed": true
   },
   {
     "code": "6150",
@@ -87490,7 +87723,6 @@ const STOCK_DATABASE = [
     "categories": [
       "TurnoverRate",
       "ForeignBuy3D",
-      "MajorBuy1D",
       "MajorBuy3D",
       "ForeignBuy",
       "MajorBuy"
@@ -87853,12 +88085,13 @@ const STOCK_DATABASE = [
       "ForeignBuy",
       "MajorBuy1D",
       "MajorBuy",
-      "ForeignBuy3D"
+      "ForeignBuy3D",
+      "MajorBuy3D"
     ],
     "price": 38.25,
     "prevClose": 34.8,
     "open": 36.35,
-    "high": 38.1,
+    "high": 37.95,
     "low": 33.75,
     "volume": 12916,
     "ma5": 33.67,
@@ -87869,9 +88102,9 @@ const STOCK_DATABASE = [
     "vMa10": 5940,
     "maxVol10d": 12916,
     "hasVolumeBurst": true,
-    "high5d": 38.1,
-    "high10d": 38.1,
-    "high20d": 38.1,
+    "high5d": 37.95,
+    "high10d": 37.95,
+    "high20d": 37.95,
     "low5d": 29.75,
     "low10d": 24.75,
     "low20d": 21.15,
@@ -87888,8 +88121,8 @@ const STOCK_DATABASE = [
       38.25
     ],
     "kd": {
-      "k": 78.8,
-      "d": 66.0,
+      "k": 79.2,
+      "d": 66.1,
       "prevK": 67.6,
       "prevD": 59.6,
       "h8": 35.95,
@@ -88006,15 +88239,15 @@ const STOCK_DATABASE = [
       },
       {
         "open": 36.35,
-        "high": 38.1,
+        "high": 37.95,
         "low": 33.75,
         "close": 38.25,
         "prevClose": 34.8,
         "volume": 12916,
         "ma5": 33.67,
         "ma10": 31.54,
-        "k": 78.8,
-        "d": 66.0
+        "k": 79.2,
+        "d": 66.1
       }
     ],
     "k10d": [
@@ -88128,15 +88361,15 @@ const STOCK_DATABASE = [
       },
       {
         "open": 36.35,
-        "high": 38.1,
+        "high": 37.95,
         "low": 33.75,
         "close": 38.25,
         "prevClose": 34.8,
         "volume": 12916,
         "ma5": 33.67,
         "ma10": 31.54,
-        "k": 78.8,
-        "d": 66.0
+        "k": 79.2,
+        "d": 66.1
       }
     ],
     "k5d": [
@@ -88190,15 +88423,15 @@ const STOCK_DATABASE = [
       },
       {
         "open": 36.35,
-        "high": 38.1,
+        "high": 37.95,
         "low": 33.75,
         "close": 38.25,
         "prevClose": 34.8,
         "volume": 12916,
         "ma5": 33.67,
         "ma10": 31.54,
-        "k": 78.8,
-        "d": 66.0
+        "k": 79.2,
+        "d": 66.1
       }
     ],
     "symbol": "6140.TWO",
@@ -88209,7 +88442,6 @@ const STOCK_DATABASE = [
     "name": "雷笛克光學",
     "categories": [
       "TurnoverRate",
-      "MajorBuy1D",
       "MajorBuy",
       "Top100",
       "MajorBuy3D",
@@ -88572,7 +88804,9 @@ const STOCK_DATABASE = [
       "ValueTop",
       "TurnoverRate",
       "ForeignBuy1D",
-      "ForeignBuy"
+      "ForeignBuy",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 401.0,
     "prevClose": 410.5,
@@ -88927,11 +89161,7 @@ const STOCK_DATABASE = [
     "code": "6217",
     "name": "中探針",
     "categories": [
-      "MajorBuy1D",
-      "MajorBuy3D",
-      "MajorBuy",
       "Top100",
-      "ValueTop",
       "TurnoverRate"
     ],
     "price": 102.0,
@@ -89288,7 +89518,6 @@ const STOCK_DATABASE = [
     "name": "德宏",
     "categories": [
       "ValueTop",
-      "MajorBuy1D",
       "MajorBuy3D",
       "MajorBuy",
       "Top100",
@@ -89657,7 +89886,8 @@ const STOCK_DATABASE = [
       "Top100",
       "ValueTop",
       "ForeignBuy3D",
-      "ForeignBuy"
+      "ForeignBuy",
+      "ForeignBuy1D"
     ],
     "price": 162.0,
     "prevClose": 164.5,
@@ -91086,7 +91316,10 @@ const STOCK_DATABASE = [
       "MajorBuy1D",
       "MajorBuy",
       "Top100",
-      "TurnoverRate"
+      "TurnoverRate",
+      "ForeignBuy1D",
+      "MajorBuy3D",
+      "ForeignBuy"
     ],
     "price": 45.35,
     "prevClose": 41.25,
@@ -92512,9 +92745,6 @@ const STOCK_DATABASE = [
     "name": "大甲",
     "categories": [
       "TurnoverRate",
-      "MajorBuy1D",
-      "MajorBuy3D",
-      "MajorBuy",
       "Top100",
       "ValueTop"
     ],
@@ -93227,9 +93457,6 @@ const STOCK_DATABASE = [
     "code": "6244",
     "name": "茂迪",
     "categories": [
-      "MajorBuy",
-      "MajorBuy3D",
-      "MajorBuy1D",
       "Top100"
     ],
     "price": 18.6,
@@ -93940,7 +94167,6 @@ const STOCK_DATABASE = [
     "code": "6234",
     "name": "高僑",
     "categories": [
-      "MajorBuy1D",
       "MajorBuy",
       "ForeignBuy1D",
       "MajorBuy3D",
@@ -96441,7 +96667,6 @@ const STOCK_DATABASE = [
     "name": "中環",
     "categories": [
       "ForeignBuy3D",
-      "MajorBuy1D",
       "ForeignBuy",
       "MajorBuy",
       "MajorBuy3D"
@@ -97160,7 +97385,8 @@ const STOCK_DATABASE = [
       "MajorBuy1D",
       "ForeignBuy",
       "MajorBuy",
-      "ForeignBuy3D"
+      "ForeignBuy3D",
+      "MajorBuy3D"
     ],
     "price": 688.0,
     "prevClose": 672.0,
@@ -97515,11 +97741,9 @@ const STOCK_DATABASE = [
     "code": "9933",
     "name": "中鼎",
     "categories": [
-      "MajorBuy",
       "ForeignBuy3D",
       "ForeignBuy",
       "SitcaBuy3D",
-      "MajorBuy3D",
       "SitcaBuy"
     ],
     "price": 58.6,
@@ -97875,7 +98099,11 @@ const STOCK_DATABASE = [
     "code": "6152",
     "name": "百一",
     "categories": [
-      "TurnoverRate"
+      "TurnoverRate",
+      "ForeignBuy1D",
+      "MajorBuy1D",
+      "ForeignBuy",
+      "MajorBuy"
     ],
     "price": 18.25,
     "prevClose": 18.1,
@@ -98585,7 +98813,9 @@ const STOCK_DATABASE = [
     "code": "2484",
     "name": "希華",
     "categories": [
-      "TurnoverRate"
+      "TurnoverRate",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 61.7,
     "prevClose": 59.7,
@@ -98943,9 +99173,7 @@ const STOCK_DATABASE = [
       "TurnoverRate",
       "ValueTop",
       "ForeignBuy1D",
-      "MajorBuy1D",
       "ForeignBuy",
-      "MajorBuy",
       "Top100"
     ],
     "price": 227.5,
@@ -99304,7 +99532,8 @@ const STOCK_DATABASE = [
       "ForeignBuy1D",
       "MajorBuy1D",
       "ForeignBuy",
-      "MajorBuy"
+      "MajorBuy",
+      "MajorBuy3D"
     ],
     "price": 35.0,
     "prevClose": 31.85,
@@ -101800,7 +102029,6 @@ const STOCK_DATABASE = [
     "code": "5340",
     "name": "建榮",
     "categories": [
-      "MajorBuy1D",
       "MajorBuy3D",
       "ForeignBuy",
       "MajorBuy",
@@ -102160,7 +102388,6 @@ const STOCK_DATABASE = [
     "name": "晉泰",
     "categories": [
       "ForeignBuy3D",
-      "MajorBuy1D",
       "MajorBuy3D",
       "ForeignBuy",
       "MajorBuy",
@@ -102521,7 +102748,6 @@ const STOCK_DATABASE = [
     "name": "台半",
     "categories": [
       "ForeignBuy3D",
-      "MajorBuy1D",
       "MajorBuy3D",
       "ForeignBuy",
       "MajorBuy"
@@ -102530,7 +102756,7 @@ const STOCK_DATABASE = [
     "prevClose": 73.0,
     "open": 74.5,
     "high": 75.8,
-    "low": 69.8,
+    "low": 69.9,
     "volume": 2722,
     "ma5": 69.36,
     "ma10": 66.56,
@@ -102678,7 +102904,7 @@ const STOCK_DATABASE = [
       {
         "open": 74.5,
         "high": 75.8,
-        "low": 69.8,
+        "low": 69.9,
         "close": 70.8,
         "prevClose": 73.0,
         "volume": 2722,
@@ -102800,7 +103026,7 @@ const STOCK_DATABASE = [
       {
         "open": 74.5,
         "high": 75.8,
-        "low": 69.8,
+        "low": 69.9,
         "close": 70.8,
         "prevClose": 73.0,
         "volume": 2722,
@@ -102862,7 +103088,7 @@ const STOCK_DATABASE = [
       {
         "open": 74.5,
         "high": 75.8,
-        "low": 69.8,
+        "low": 69.9,
         "close": 70.8,
         "prevClose": 73.0,
         "volume": 2722,
@@ -102873,363 +103099,6 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "5425.TWO",
-    "isDisposed": false
-  },
-  {
-    "code": "5498",
-    "name": "凱崴",
-    "categories": [
-      "MajorBuy1D",
-      "MajorBuy3D",
-      "MajorBuy"
-    ],
-    "price": 42.35,
-    "prevClose": 44.45,
-    "open": 44.9,
-    "high": 45.8,
-    "low": 41.85,
-    "volume": 4920,
-    "ma5": 40.37,
-    "ma10": 38.41,
-    "ma20": 42.1,
-    "ma60": 49.74,
-    "vMa5": 2290,
-    "vMa10": 1961,
-    "maxVol10d": 4920,
-    "hasVolumeBurst": true,
-    "high5d": 45.8,
-    "high10d": 45.8,
-    "high20d": 53.9,
-    "low5d": 36.2,
-    "low10d": 31.6,
-    "low20d": 31.6,
-    "sparkline": [
-      38.3,
-      34.5,
-      35.45,
-      38.95,
-      35.1,
-      37.8,
-      36.8,
-      40.45,
-      44.45,
-      42.35
-    ],
-    "kd": {
-      "k": 66.2,
-      "d": 49.7,
-      "prevK": 61.4,
-      "prevD": 41.4,
-      "h8": 44.45,
-      "l8": 31.6
-    },
-    "history10d": [
-      {
-        "open": 41.7,
-        "high": 42.4,
-        "low": 38.3,
-        "close": 38.3,
-        "prevClose": 42.55,
-        "volume": 2446,
-        "ma5": 44.2,
-        "ma10": 45.38,
-        "k": 29.0,
-        "d": 42.8
-      },
-      {
-        "open": 34.8,
-        "high": 35.6,
-        "low": 34.5,
-        "close": 34.5,
-        "prevClose": 38.3,
-        "volume": 1393,
-        "ma5": 40.88,
-        "ma10": 44.85,
-        "k": 19.3,
-        "d": 35.0
-      },
-      {
-        "open": 31.6,
-        "high": 36.5,
-        "low": 31.6,
-        "close": 35.45,
-        "prevClose": 34.5,
-        "volume": 2455,
-        "ma5": 38.69,
-        "ma10": 44.02,
-        "k": 18.6,
-        "d": 29.5
-      },
-      {
-        "open": 38.95,
-        "high": 38.95,
-        "low": 38.95,
-        "close": 38.95,
-        "prevClose": 35.45,
-        "volume": 199,
-        "ma5": 37.95,
-        "ma10": 43.25,
-        "k": 23.4,
-        "d": 27.5
-      },
-      {
-        "open": 36.05,
-        "high": 39.05,
-        "low": 35.1,
-        "close": 35.1,
-        "prevClose": 38.95,
-        "volume": 1667,
-        "ma5": 36.46,
-        "ma10": 41.63,
-        "k": 21.0,
-        "d": 25.3
-      },
-      {
-        "open": 36.55,
-        "high": 38.0,
-        "low": 36.2,
-        "close": 37.8,
-        "prevClose": 35.1,
-        "volume": 1378,
-        "ma5": 36.36,
-        "ma10": 40.28,
-        "k": 24.5,
-        "d": 25.0
-      },
-      {
-        "open": 37.55,
-        "high": 38.8,
-        "low": 36.8,
-        "close": 36.8,
-        "prevClose": 37.8,
-        "volume": 1070,
-        "ma5": 36.82,
-        "ma10": 38.85,
-        "k": 28.4,
-        "d": 26.1
-      },
-      {
-        "open": 38.25,
-        "high": 40.45,
-        "low": 38.25,
-        "close": 40.45,
-        "prevClose": 36.8,
-        "volume": 1474,
-        "ma5": 37.82,
-        "ma10": 38.25,
-        "k": 42.1,
-        "d": 31.5
-      },
-      {
-        "open": 41.85,
-        "high": 44.45,
-        "low": 41.45,
-        "close": 44.45,
-        "prevClose": 40.45,
-        "volume": 2606,
-        "ma5": 38.92,
-        "ma10": 38.43,
-        "k": 61.4,
-        "d": 41.4
-      },
-      {
-        "open": 44.9,
-        "high": 45.8,
-        "low": 41.85,
-        "close": 42.35,
-        "prevClose": 44.45,
-        "volume": 4920,
-        "ma5": 40.37,
-        "ma10": 38.41,
-        "k": 66.2,
-        "d": 49.7
-      }
-    ],
-    "k10d": [
-      {
-        "open": 41.7,
-        "high": 42.4,
-        "low": 38.3,
-        "close": 38.3,
-        "prevClose": 42.55,
-        "volume": 2446,
-        "ma5": 44.2,
-        "ma10": 45.38,
-        "k": 29.0,
-        "d": 42.8
-      },
-      {
-        "open": 34.8,
-        "high": 35.6,
-        "low": 34.5,
-        "close": 34.5,
-        "prevClose": 38.3,
-        "volume": 1393,
-        "ma5": 40.88,
-        "ma10": 44.85,
-        "k": 19.3,
-        "d": 35.0
-      },
-      {
-        "open": 31.6,
-        "high": 36.5,
-        "low": 31.6,
-        "close": 35.45,
-        "prevClose": 34.5,
-        "volume": 2455,
-        "ma5": 38.69,
-        "ma10": 44.02,
-        "k": 18.6,
-        "d": 29.5
-      },
-      {
-        "open": 38.95,
-        "high": 38.95,
-        "low": 38.95,
-        "close": 38.95,
-        "prevClose": 35.45,
-        "volume": 199,
-        "ma5": 37.95,
-        "ma10": 43.25,
-        "k": 23.4,
-        "d": 27.5
-      },
-      {
-        "open": 36.05,
-        "high": 39.05,
-        "low": 35.1,
-        "close": 35.1,
-        "prevClose": 38.95,
-        "volume": 1667,
-        "ma5": 36.46,
-        "ma10": 41.63,
-        "k": 21.0,
-        "d": 25.3
-      },
-      {
-        "open": 36.55,
-        "high": 38.0,
-        "low": 36.2,
-        "close": 37.8,
-        "prevClose": 35.1,
-        "volume": 1378,
-        "ma5": 36.36,
-        "ma10": 40.28,
-        "k": 24.5,
-        "d": 25.0
-      },
-      {
-        "open": 37.55,
-        "high": 38.8,
-        "low": 36.8,
-        "close": 36.8,
-        "prevClose": 37.8,
-        "volume": 1070,
-        "ma5": 36.82,
-        "ma10": 38.85,
-        "k": 28.4,
-        "d": 26.1
-      },
-      {
-        "open": 38.25,
-        "high": 40.45,
-        "low": 38.25,
-        "close": 40.45,
-        "prevClose": 36.8,
-        "volume": 1474,
-        "ma5": 37.82,
-        "ma10": 38.25,
-        "k": 42.1,
-        "d": 31.5
-      },
-      {
-        "open": 41.85,
-        "high": 44.45,
-        "low": 41.45,
-        "close": 44.45,
-        "prevClose": 40.45,
-        "volume": 2606,
-        "ma5": 38.92,
-        "ma10": 38.43,
-        "k": 61.4,
-        "d": 41.4
-      },
-      {
-        "open": 44.9,
-        "high": 45.8,
-        "low": 41.85,
-        "close": 42.35,
-        "prevClose": 44.45,
-        "volume": 4920,
-        "ma5": 40.37,
-        "ma10": 38.41,
-        "k": 66.2,
-        "d": 49.7
-      }
-    ],
-    "k5d": [
-      {
-        "open": 36.55,
-        "high": 38.0,
-        "low": 36.2,
-        "close": 37.8,
-        "prevClose": 35.1,
-        "volume": 1378,
-        "ma5": 36.36,
-        "ma10": 40.28,
-        "k": 24.5,
-        "d": 25.0
-      },
-      {
-        "open": 37.55,
-        "high": 38.8,
-        "low": 36.8,
-        "close": 36.8,
-        "prevClose": 37.8,
-        "volume": 1070,
-        "ma5": 36.82,
-        "ma10": 38.85,
-        "k": 28.4,
-        "d": 26.1
-      },
-      {
-        "open": 38.25,
-        "high": 40.45,
-        "low": 38.25,
-        "close": 40.45,
-        "prevClose": 36.8,
-        "volume": 1474,
-        "ma5": 37.82,
-        "ma10": 38.25,
-        "k": 42.1,
-        "d": 31.5
-      },
-      {
-        "open": 41.85,
-        "high": 44.45,
-        "low": 41.45,
-        "close": 44.45,
-        "prevClose": 40.45,
-        "volume": 2606,
-        "ma5": 38.92,
-        "ma10": 38.43,
-        "k": 61.4,
-        "d": 41.4
-      },
-      {
-        "open": 44.9,
-        "high": 45.8,
-        "low": 41.85,
-        "close": 42.35,
-        "prevClose": 44.45,
-        "volume": 4920,
-        "ma5": 40.37,
-        "ma10": 38.41,
-        "k": 66.2,
-        "d": 49.7
-      }
-    ],
-    "symbol": "5498.TWO",
     "isDisposed": false
   },
   {
@@ -103592,10 +103461,10 @@ const STOCK_DATABASE = [
     "code": "8086",
     "name": "宏捷科",
     "categories": [
-      "MajorBuy1D",
       "ForeignBuy",
       "MajorBuy",
-      "ForeignBuy3D"
+      "ForeignBuy3D",
+      "MajorBuy3D"
     ],
     "price": 93.0,
     "prevClose": 95.1,
@@ -103952,7 +103821,9 @@ const STOCK_DATABASE = [
     "categories": [
       "Top100",
       "ForeignBuy1D",
-      "ForeignBuy"
+      "ForeignBuy",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 81.8,
     "prevClose": 84.6,
@@ -105024,9 +104895,7 @@ const STOCK_DATABASE = [
     "categories": [
       "SitcaBuy3D",
       "SitcaBuy5D",
-      "MajorBuy1D",
-      "SitcaBuy",
-      "MajorBuy"
+      "SitcaBuy"
     ],
     "price": 21.3,
     "prevClose": 21.7,
@@ -106092,1079 +105961,9 @@ const STOCK_DATABASE = [
     "isDisposed": false
   },
   {
-    "code": "4960",
-    "name": "誠美材",
-    "categories": [
-      "ForeignBuy",
-      "ForeignBuy3D"
-    ],
-    "price": 24.75,
-    "prevClose": 25.7,
-    "open": 26.5,
-    "high": 26.9,
-    "low": 24.5,
-    "volume": 7584,
-    "ma5": 24.28,
-    "ma10": 23.59,
-    "ma20": 26.62,
-    "ma60": 25.75,
-    "vMa5": 9336,
-    "vMa10": 9323,
-    "maxVol10d": 20383,
-    "hasVolumeBurst": true,
-    "high5d": 27.3,
-    "high10d": 27.6,
-    "high20d": 34.95,
-    "low5d": 22.25,
-    "low10d": 20.7,
-    "low20d": 20.7,
-    "sparkline": [
-      24.75,
-      22.3,
-      21.8,
-      23.95,
-      21.7,
-      23.3,
-      22.8,
-      24.85,
-      25.7,
-      24.75
-    ],
-    "kd": {
-      "k": 49.8,
-      "d": 35.8,
-      "prevK": 44.0,
-      "prevD": 28.8,
-      "h8": 27.3,
-      "l8": 20.7
-    },
-    "history10d": [
-      {
-        "open": 27.45,
-        "high": 27.6,
-        "low": 24.75,
-        "close": 24.75,
-        "prevClose": 27.45,
-        "volume": 15003,
-        "ma5": 28.3,
-        "ma10": 29.15,
-        "k": 18.8,
-        "d": 30.7
-      },
-      {
-        "open": 22.3,
-        "high": 22.7,
-        "low": 22.3,
-        "close": 22.3,
-        "prevClose": 24.75,
-        "volume": 6604,
-        "ma5": 26.19,
-        "ma10": 28.66,
-        "k": 12.5,
-        "d": 24.7
-      },
-      {
-        "open": 21.3,
-        "high": 22.5,
-        "low": 20.7,
-        "close": 21.8,
-        "prevClose": 22.3,
-        "volume": 12561,
-        "ma5": 24.63,
-        "ma10": 27.85,
-        "k": 10.9,
-        "d": 20.1
-      },
-      {
-        "open": 23.95,
-        "high": 23.95,
-        "low": 23.95,
-        "close": 23.95,
-        "prevClose": 21.8,
-        "volume": 1694,
-        "ma5": 24.05,
-        "ma10": 27.29,
-        "k": 14.9,
-        "d": 18.3
-      },
-      {
-        "open": 22.15,
-        "high": 24.3,
-        "low": 21.6,
-        "close": 21.7,
-        "prevClose": 23.95,
-        "volume": 10691,
-        "ma5": 22.9,
-        "ma10": 26.29,
-        "k": 12.3,
-        "d": 16.3
-      },
-      {
-        "open": 22.6,
-        "high": 23.8,
-        "low": 22.25,
-        "close": 23.3,
-        "prevClose": 21.7,
-        "volume": 6487,
-        "ma5": 22.61,
-        "ma10": 25.45,
-        "k": 15.5,
-        "d": 16.1
-      },
-      {
-        "open": 23.7,
-        "high": 24.3,
-        "low": 22.8,
-        "close": 22.8,
-        "prevClose": 23.3,
-        "volume": 6162,
-        "ma5": 22.71,
-        "ma10": 24.45,
-        "k": 18.1,
-        "d": 16.8
-      },
-      {
-        "open": 24.0,
-        "high": 25.05,
-        "low": 24.0,
-        "close": 24.85,
-        "prevClose": 22.8,
-        "volume": 6062,
-        "ma5": 23.32,
-        "ma10": 23.98,
-        "k": 29.8,
-        "d": 21.1
-      },
-      {
-        "open": 25.1,
-        "high": 27.3,
-        "low": 25.1,
-        "close": 25.7,
-        "prevClose": 24.85,
-        "volume": 20383,
-        "ma5": 23.67,
-        "ma10": 23.86,
-        "k": 44.0,
-        "d": 28.8
-      },
-      {
-        "open": 26.5,
-        "high": 26.9,
-        "low": 24.5,
-        "close": 24.75,
-        "prevClose": 25.7,
-        "volume": 7584,
-        "ma5": 24.28,
-        "ma10": 23.59,
-        "k": 49.8,
-        "d": 35.8
-      }
-    ],
-    "k10d": [
-      {
-        "open": 27.45,
-        "high": 27.6,
-        "low": 24.75,
-        "close": 24.75,
-        "prevClose": 27.45,
-        "volume": 15003,
-        "ma5": 28.3,
-        "ma10": 29.15,
-        "k": 18.8,
-        "d": 30.7
-      },
-      {
-        "open": 22.3,
-        "high": 22.7,
-        "low": 22.3,
-        "close": 22.3,
-        "prevClose": 24.75,
-        "volume": 6604,
-        "ma5": 26.19,
-        "ma10": 28.66,
-        "k": 12.5,
-        "d": 24.7
-      },
-      {
-        "open": 21.3,
-        "high": 22.5,
-        "low": 20.7,
-        "close": 21.8,
-        "prevClose": 22.3,
-        "volume": 12561,
-        "ma5": 24.63,
-        "ma10": 27.85,
-        "k": 10.9,
-        "d": 20.1
-      },
-      {
-        "open": 23.95,
-        "high": 23.95,
-        "low": 23.95,
-        "close": 23.95,
-        "prevClose": 21.8,
-        "volume": 1694,
-        "ma5": 24.05,
-        "ma10": 27.29,
-        "k": 14.9,
-        "d": 18.3
-      },
-      {
-        "open": 22.15,
-        "high": 24.3,
-        "low": 21.6,
-        "close": 21.7,
-        "prevClose": 23.95,
-        "volume": 10691,
-        "ma5": 22.9,
-        "ma10": 26.29,
-        "k": 12.3,
-        "d": 16.3
-      },
-      {
-        "open": 22.6,
-        "high": 23.8,
-        "low": 22.25,
-        "close": 23.3,
-        "prevClose": 21.7,
-        "volume": 6487,
-        "ma5": 22.61,
-        "ma10": 25.45,
-        "k": 15.5,
-        "d": 16.1
-      },
-      {
-        "open": 23.7,
-        "high": 24.3,
-        "low": 22.8,
-        "close": 22.8,
-        "prevClose": 23.3,
-        "volume": 6162,
-        "ma5": 22.71,
-        "ma10": 24.45,
-        "k": 18.1,
-        "d": 16.8
-      },
-      {
-        "open": 24.0,
-        "high": 25.05,
-        "low": 24.0,
-        "close": 24.85,
-        "prevClose": 22.8,
-        "volume": 6062,
-        "ma5": 23.32,
-        "ma10": 23.98,
-        "k": 29.8,
-        "d": 21.1
-      },
-      {
-        "open": 25.1,
-        "high": 27.3,
-        "low": 25.1,
-        "close": 25.7,
-        "prevClose": 24.85,
-        "volume": 20383,
-        "ma5": 23.67,
-        "ma10": 23.86,
-        "k": 44.0,
-        "d": 28.8
-      },
-      {
-        "open": 26.5,
-        "high": 26.9,
-        "low": 24.5,
-        "close": 24.75,
-        "prevClose": 25.7,
-        "volume": 7584,
-        "ma5": 24.28,
-        "ma10": 23.59,
-        "k": 49.8,
-        "d": 35.8
-      }
-    ],
-    "k5d": [
-      {
-        "open": 22.6,
-        "high": 23.8,
-        "low": 22.25,
-        "close": 23.3,
-        "prevClose": 21.7,
-        "volume": 6487,
-        "ma5": 22.61,
-        "ma10": 25.45,
-        "k": 15.5,
-        "d": 16.1
-      },
-      {
-        "open": 23.7,
-        "high": 24.3,
-        "low": 22.8,
-        "close": 22.8,
-        "prevClose": 23.3,
-        "volume": 6162,
-        "ma5": 22.71,
-        "ma10": 24.45,
-        "k": 18.1,
-        "d": 16.8
-      },
-      {
-        "open": 24.0,
-        "high": 25.05,
-        "low": 24.0,
-        "close": 24.85,
-        "prevClose": 22.8,
-        "volume": 6062,
-        "ma5": 23.32,
-        "ma10": 23.98,
-        "k": 29.8,
-        "d": 21.1
-      },
-      {
-        "open": 25.1,
-        "high": 27.3,
-        "low": 25.1,
-        "close": 25.7,
-        "prevClose": 24.85,
-        "volume": 20383,
-        "ma5": 23.67,
-        "ma10": 23.86,
-        "k": 44.0,
-        "d": 28.8
-      },
-      {
-        "open": 26.5,
-        "high": 26.9,
-        "low": 24.5,
-        "close": 24.75,
-        "prevClose": 25.7,
-        "volume": 7584,
-        "ma5": 24.28,
-        "ma10": 23.59,
-        "k": 49.8,
-        "d": 35.8
-      }
-    ],
-    "symbol": "4960.TW",
-    "isDisposed": false
-  },
-  {
-    "code": "6269",
-    "name": "台郡",
-    "categories": [
-      "MajorBuy1D",
-      "MajorBuy"
-    ],
-    "price": 64.2,
-    "prevClose": 67.7,
-    "open": 69.0,
-    "high": 70.0,
-    "low": 62.8,
-    "volume": 12801,
-    "ma5": 64.86,
-    "ma10": 62.95,
-    "ma20": 67.76,
-    "ma60": 69.0,
-    "vMa5": 14122,
-    "vMa10": 13360,
-    "maxVol10d": 20587,
-    "hasVolumeBurst": true,
-    "high5d": 70.3,
-    "high10d": 70.3,
-    "high20d": 83.2,
-    "low5d": 62.3,
-    "low10d": 54.0,
-    "low20d": 54.0,
-    "sparkline": [
-      61.3,
-      55.4,
-      60.9,
-      66.9,
-      60.7,
-      64.6,
-      63.1,
-      64.7,
-      67.7,
-      64.2
-    ],
-    "kd": {
-      "k": 59.2,
-      "d": 49.0,
-      "prevK": 57.5,
-      "prevD": 44.0,
-      "h8": 70.3,
-      "l8": 54.0
-    },
-    "history10d": [
-      {
-        "open": 68.0,
-        "high": 68.5,
-        "low": 61.3,
-        "close": 61.3,
-        "prevClose": 68.1,
-        "volume": 15729,
-        "ma5": 70.22,
-        "ma10": 72.22,
-        "k": 34.7,
-        "d": 50.3
-      },
-      {
-        "open": 58.8,
-        "high": 59.4,
-        "low": 55.2,
-        "close": 55.4,
-        "prevClose": 61.3,
-        "volume": 12597,
-        "ma5": 65.2,
-        "ma10": 71.26,
-        "k": 23.4,
-        "d": 41.3
-      },
-      {
-        "open": 55.3,
-        "high": 60.9,
-        "low": 54.0,
-        "close": 60.9,
-        "prevClose": 55.4,
-        "volume": 13218,
-        "ma5": 62.68,
-        "ma10": 70.2,
-        "k": 23.5,
-        "d": 35.4
-      },
-      {
-        "open": 66.9,
-        "high": 66.9,
-        "low": 66.9,
-        "close": 66.9,
-        "prevClose": 60.9,
-        "volume": 857,
-        "ma5": 62.52,
-        "ma10": 69.03,
-        "k": 30.4,
-        "d": 33.7
-      },
-      {
-        "open": 66.0,
-        "high": 67.4,
-        "low": 60.3,
-        "close": 60.7,
-        "prevClose": 66.9,
-        "volume": 20587,
-        "ma5": 61.04,
-        "ma10": 67.15,
-        "k": 28.0,
-        "d": 31.8
-      },
-      {
-        "open": 63.0,
-        "high": 66.2,
-        "low": 63.0,
-        "close": 64.6,
-        "prevClose": 60.7,
-        "volume": 15404,
-        "ma5": 61.7,
-        "ma10": 65.96,
-        "k": 32.1,
-        "d": 31.9
-      },
-      {
-        "open": 64.6,
-        "high": 66.8,
-        "low": 62.3,
-        "close": 63.1,
-        "prevClose": 64.6,
-        "volume": 12704,
-        "ma5": 63.24,
-        "ma10": 64.22,
-        "k": 37.4,
-        "d": 33.7
-      },
-      {
-        "open": 65.0,
-        "high": 66.8,
-        "low": 63.8,
-        "close": 64.7,
-        "prevClose": 63.1,
-        "volume": 12684,
-        "ma5": 64.0,
-        "ma10": 63.34,
-        "k": 44.2,
-        "d": 37.2
-      },
-      {
-        "open": 65.4,
-        "high": 70.3,
-        "low": 65.0,
-        "close": 67.7,
-        "prevClose": 64.7,
-        "volume": 17017,
-        "ma5": 64.16,
-        "ma10": 63.34,
-        "k": 57.5,
-        "d": 44.0
-      },
-      {
-        "open": 69.0,
-        "high": 70.0,
-        "low": 62.8,
-        "close": 64.2,
-        "prevClose": 67.7,
-        "volume": 12801,
-        "ma5": 64.86,
-        "ma10": 62.95,
-        "k": 59.2,
-        "d": 49.0
-      }
-    ],
-    "k10d": [
-      {
-        "open": 68.0,
-        "high": 68.5,
-        "low": 61.3,
-        "close": 61.3,
-        "prevClose": 68.1,
-        "volume": 15729,
-        "ma5": 70.22,
-        "ma10": 72.22,
-        "k": 34.7,
-        "d": 50.3
-      },
-      {
-        "open": 58.8,
-        "high": 59.4,
-        "low": 55.2,
-        "close": 55.4,
-        "prevClose": 61.3,
-        "volume": 12597,
-        "ma5": 65.2,
-        "ma10": 71.26,
-        "k": 23.4,
-        "d": 41.3
-      },
-      {
-        "open": 55.3,
-        "high": 60.9,
-        "low": 54.0,
-        "close": 60.9,
-        "prevClose": 55.4,
-        "volume": 13218,
-        "ma5": 62.68,
-        "ma10": 70.2,
-        "k": 23.5,
-        "d": 35.4
-      },
-      {
-        "open": 66.9,
-        "high": 66.9,
-        "low": 66.9,
-        "close": 66.9,
-        "prevClose": 60.9,
-        "volume": 857,
-        "ma5": 62.52,
-        "ma10": 69.03,
-        "k": 30.4,
-        "d": 33.7
-      },
-      {
-        "open": 66.0,
-        "high": 67.4,
-        "low": 60.3,
-        "close": 60.7,
-        "prevClose": 66.9,
-        "volume": 20587,
-        "ma5": 61.04,
-        "ma10": 67.15,
-        "k": 28.0,
-        "d": 31.8
-      },
-      {
-        "open": 63.0,
-        "high": 66.2,
-        "low": 63.0,
-        "close": 64.6,
-        "prevClose": 60.7,
-        "volume": 15404,
-        "ma5": 61.7,
-        "ma10": 65.96,
-        "k": 32.1,
-        "d": 31.9
-      },
-      {
-        "open": 64.6,
-        "high": 66.8,
-        "low": 62.3,
-        "close": 63.1,
-        "prevClose": 64.6,
-        "volume": 12704,
-        "ma5": 63.24,
-        "ma10": 64.22,
-        "k": 37.4,
-        "d": 33.7
-      },
-      {
-        "open": 65.0,
-        "high": 66.8,
-        "low": 63.8,
-        "close": 64.7,
-        "prevClose": 63.1,
-        "volume": 12684,
-        "ma5": 64.0,
-        "ma10": 63.34,
-        "k": 44.2,
-        "d": 37.2
-      },
-      {
-        "open": 65.4,
-        "high": 70.3,
-        "low": 65.0,
-        "close": 67.7,
-        "prevClose": 64.7,
-        "volume": 17017,
-        "ma5": 64.16,
-        "ma10": 63.34,
-        "k": 57.5,
-        "d": 44.0
-      },
-      {
-        "open": 69.0,
-        "high": 70.0,
-        "low": 62.8,
-        "close": 64.2,
-        "prevClose": 67.7,
-        "volume": 12801,
-        "ma5": 64.86,
-        "ma10": 62.95,
-        "k": 59.2,
-        "d": 49.0
-      }
-    ],
-    "k5d": [
-      {
-        "open": 63.0,
-        "high": 66.2,
-        "low": 63.0,
-        "close": 64.6,
-        "prevClose": 60.7,
-        "volume": 15404,
-        "ma5": 61.7,
-        "ma10": 65.96,
-        "k": 32.1,
-        "d": 31.9
-      },
-      {
-        "open": 64.6,
-        "high": 66.8,
-        "low": 62.3,
-        "close": 63.1,
-        "prevClose": 64.6,
-        "volume": 12704,
-        "ma5": 63.24,
-        "ma10": 64.22,
-        "k": 37.4,
-        "d": 33.7
-      },
-      {
-        "open": 65.0,
-        "high": 66.8,
-        "low": 63.8,
-        "close": 64.7,
-        "prevClose": 63.1,
-        "volume": 12684,
-        "ma5": 64.0,
-        "ma10": 63.34,
-        "k": 44.2,
-        "d": 37.2
-      },
-      {
-        "open": 65.4,
-        "high": 70.3,
-        "low": 65.0,
-        "close": 67.7,
-        "prevClose": 64.7,
-        "volume": 17017,
-        "ma5": 64.16,
-        "ma10": 63.34,
-        "k": 57.5,
-        "d": 44.0
-      },
-      {
-        "open": 69.0,
-        "high": 70.0,
-        "low": 62.8,
-        "close": 64.2,
-        "prevClose": 67.7,
-        "volume": 12801,
-        "ma5": 64.86,
-        "ma10": 62.95,
-        "k": 59.2,
-        "d": 49.0
-      }
-    ],
-    "symbol": "6269.TW",
-    "isDisposed": false
-  },
-  {
-    "code": "9105",
-    "name": "泰金寶-DR",
-    "categories": [
-      "ForeignBuy",
-      "ForeignBuy3D"
-    ],
-    "price": 6.19,
-    "prevClose": 6.39,
-    "open": 6.53,
-    "high": 6.56,
-    "low": 6.16,
-    "volume": 10327,
-    "ma5": 6.26,
-    "ma10": 6.21,
-    "ma20": 6.74,
-    "ma60": 7.96,
-    "vMa5": 10328,
-    "vMa10": 12544,
-    "maxVol10d": 21913,
-    "hasVolumeBurst": false,
-    "high5d": 6.59,
-    "high10d": 6.75,
-    "high20d": 7.84,
-    "low5d": 6.14,
-    "low10d": 5.7,
-    "low20d": 5.7,
-    "sparkline": [
-      6.19,
-      5.83,
-      6.02,
-      6.62,
-      6.1,
-      6.2,
-      6.21,
-      6.33,
-      6.39,
-      6.19
-    ],
-    "kd": {
-      "k": 48.0,
-      "d": 38.7,
-      "prevK": 45.4,
-      "prevD": 34.1,
-      "h8": 6.62,
-      "l8": 5.7
-    },
-    "history10d": [
-      {
-        "open": 6.7,
-        "high": 6.75,
-        "low": 6.12,
-        "close": 6.19,
-        "prevClose": 6.65,
-        "volume": 21913,
-        "ma5": 6.88,
-        "ma10": 7.17,
-        "k": 20.9,
-        "d": 32.8
-      },
-      {
-        "open": 6.06,
-        "high": 6.06,
-        "low": 5.81,
-        "close": 5.83,
-        "prevClose": 6.19,
-        "volume": 17875,
-        "ma5": 6.49,
-        "ma10": 7.04,
-        "k": 14.3,
-        "d": 26.6
-      },
-      {
-        "open": 5.7,
-        "high": 6.07,
-        "low": 5.7,
-        "close": 6.02,
-        "prevClose": 5.83,
-        "volume": 11484,
-        "ma5": 6.3,
-        "ma10": 6.88,
-        "k": 14.7,
-        "d": 22.7
-      },
-      {
-        "open": 6.62,
-        "high": 6.62,
-        "low": 6.62,
-        "close": 6.62,
-        "prevClose": 6.02,
-        "volume": 7415,
-        "ma5": 6.26,
-        "ma10": 6.8,
-        "k": 24.7,
-        "d": 23.3
-      },
-      {
-        "open": 6.45,
-        "high": 6.45,
-        "low": 5.96,
-        "close": 6.1,
-        "prevClose": 6.62,
-        "volume": 15113,
-        "ma5": 6.15,
-        "ma10": 6.65,
-        "k": 22.9,
-        "d": 23.2
-      },
-      {
-        "open": 6.14,
-        "high": 6.38,
-        "low": 6.14,
-        "close": 6.2,
-        "prevClose": 6.1,
-        "volume": 10501,
-        "ma5": 6.15,
-        "ma10": 6.52,
-        "k": 23.5,
-        "d": 23.3
-      },
-      {
-        "open": 6.21,
-        "high": 6.25,
-        "low": 6.16,
-        "close": 6.21,
-        "prevClose": 6.2,
-        "volume": 5533,
-        "ma5": 6.23,
-        "ma10": 6.36,
-        "k": 28.3,
-        "d": 25.0
-      },
-      {
-        "open": 6.28,
-        "high": 6.41,
-        "low": 6.28,
-        "close": 6.33,
-        "prevClose": 6.21,
-        "volume": 11967,
-        "ma5": 6.29,
-        "ma10": 6.3,
-        "k": 35.3,
-        "d": 28.4
-      },
-      {
-        "open": 6.39,
-        "high": 6.59,
-        "low": 6.36,
-        "close": 6.39,
-        "prevClose": 6.33,
-        "volume": 13314,
-        "ma5": 6.25,
-        "ma10": 6.25,
-        "k": 45.4,
-        "d": 34.1
-      },
-      {
-        "open": 6.53,
-        "high": 6.56,
-        "low": 6.16,
-        "close": 6.19,
-        "prevClose": 6.39,
-        "volume": 10327,
-        "ma5": 6.26,
-        "ma10": 6.21,
-        "k": 48.0,
-        "d": 38.7
-      }
-    ],
-    "k10d": [
-      {
-        "open": 6.7,
-        "high": 6.75,
-        "low": 6.12,
-        "close": 6.19,
-        "prevClose": 6.65,
-        "volume": 21913,
-        "ma5": 6.88,
-        "ma10": 7.17,
-        "k": 20.9,
-        "d": 32.8
-      },
-      {
-        "open": 6.06,
-        "high": 6.06,
-        "low": 5.81,
-        "close": 5.83,
-        "prevClose": 6.19,
-        "volume": 17875,
-        "ma5": 6.49,
-        "ma10": 7.04,
-        "k": 14.3,
-        "d": 26.6
-      },
-      {
-        "open": 5.7,
-        "high": 6.07,
-        "low": 5.7,
-        "close": 6.02,
-        "prevClose": 5.83,
-        "volume": 11484,
-        "ma5": 6.3,
-        "ma10": 6.88,
-        "k": 14.7,
-        "d": 22.7
-      },
-      {
-        "open": 6.62,
-        "high": 6.62,
-        "low": 6.62,
-        "close": 6.62,
-        "prevClose": 6.02,
-        "volume": 7415,
-        "ma5": 6.26,
-        "ma10": 6.8,
-        "k": 24.7,
-        "d": 23.3
-      },
-      {
-        "open": 6.45,
-        "high": 6.45,
-        "low": 5.96,
-        "close": 6.1,
-        "prevClose": 6.62,
-        "volume": 15113,
-        "ma5": 6.15,
-        "ma10": 6.65,
-        "k": 22.9,
-        "d": 23.2
-      },
-      {
-        "open": 6.14,
-        "high": 6.38,
-        "low": 6.14,
-        "close": 6.2,
-        "prevClose": 6.1,
-        "volume": 10501,
-        "ma5": 6.15,
-        "ma10": 6.52,
-        "k": 23.5,
-        "d": 23.3
-      },
-      {
-        "open": 6.21,
-        "high": 6.25,
-        "low": 6.16,
-        "close": 6.21,
-        "prevClose": 6.2,
-        "volume": 5533,
-        "ma5": 6.23,
-        "ma10": 6.36,
-        "k": 28.3,
-        "d": 25.0
-      },
-      {
-        "open": 6.28,
-        "high": 6.41,
-        "low": 6.28,
-        "close": 6.33,
-        "prevClose": 6.21,
-        "volume": 11967,
-        "ma5": 6.29,
-        "ma10": 6.3,
-        "k": 35.3,
-        "d": 28.4
-      },
-      {
-        "open": 6.39,
-        "high": 6.59,
-        "low": 6.36,
-        "close": 6.39,
-        "prevClose": 6.33,
-        "volume": 13314,
-        "ma5": 6.25,
-        "ma10": 6.25,
-        "k": 45.4,
-        "d": 34.1
-      },
-      {
-        "open": 6.53,
-        "high": 6.56,
-        "low": 6.16,
-        "close": 6.19,
-        "prevClose": 6.39,
-        "volume": 10327,
-        "ma5": 6.26,
-        "ma10": 6.21,
-        "k": 48.0,
-        "d": 38.7
-      }
-    ],
-    "k5d": [
-      {
-        "open": 6.14,
-        "high": 6.38,
-        "low": 6.14,
-        "close": 6.2,
-        "prevClose": 6.1,
-        "volume": 10501,
-        "ma5": 6.15,
-        "ma10": 6.52,
-        "k": 23.5,
-        "d": 23.3
-      },
-      {
-        "open": 6.21,
-        "high": 6.25,
-        "low": 6.16,
-        "close": 6.21,
-        "prevClose": 6.2,
-        "volume": 5533,
-        "ma5": 6.23,
-        "ma10": 6.36,
-        "k": 28.3,
-        "d": 25.0
-      },
-      {
-        "open": 6.28,
-        "high": 6.41,
-        "low": 6.28,
-        "close": 6.33,
-        "prevClose": 6.21,
-        "volume": 11967,
-        "ma5": 6.29,
-        "ma10": 6.3,
-        "k": 35.3,
-        "d": 28.4
-      },
-      {
-        "open": 6.39,
-        "high": 6.59,
-        "low": 6.36,
-        "close": 6.39,
-        "prevClose": 6.33,
-        "volume": 13314,
-        "ma5": 6.25,
-        "ma10": 6.25,
-        "k": 45.4,
-        "d": 34.1
-      },
-      {
-        "open": 6.53,
-        "high": 6.56,
-        "low": 6.16,
-        "close": 6.19,
-        "prevClose": 6.39,
-        "volume": 10327,
-        "ma5": 6.26,
-        "ma10": 6.21,
-        "k": 48.0,
-        "d": 38.7
-      }
-    ],
-    "symbol": "9105.TW",
-    "isDisposed": false
-  },
-  {
     "code": "6112",
     "name": "邁達特",
     "categories": [
-      "MajorBuy1D",
-      "MajorBuy",
       "TurnoverRate"
     ],
     "price": 48.3,
@@ -107514,362 +106313,6 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "6112.TW",
-    "isDisposed": false
-  },
-  {
-    "code": "6116",
-    "name": "彩晶",
-    "categories": [
-      "MajorBuy3D",
-      "MajorBuy"
-    ],
-    "price": 11.5,
-    "prevClose": 11.9,
-    "open": 12.15,
-    "high": 12.25,
-    "low": 11.4,
-    "volume": 12460,
-    "ma5": 11.48,
-    "ma10": 11.16,
-    "ma20": 11.75,
-    "ma60": 13.63,
-    "vMa5": 11437,
-    "vMa10": 13436,
-    "maxVol10d": 22966,
-    "hasVolumeBurst": false,
-    "high5d": 12.25,
-    "high10d": 12.25,
-    "high20d": 13.6,
-    "low5d": 11.0,
-    "low10d": 9.91,
-    "low20d": 9.91,
-    "sparkline": [
-      11.0,
-      10.2,
-      10.6,
-      11.65,
-      10.75,
-      11.2,
-      11.1,
-      11.7,
-      11.9,
-      11.5
-    ],
-    "kd": {
-      "k": 65.3,
-      "d": 53.3,
-      "prevK": 63.9,
-      "prevD": 47.3,
-      "h8": 12.1,
-      "l8": 9.91
-    },
-    "history10d": [
-      {
-        "open": 11.7,
-        "high": 11.85,
-        "low": 11.0,
-        "close": 11.0,
-        "prevClose": 11.75,
-        "volume": 17325,
-        "ma5": 11.89,
-        "ma10": 12.23,
-        "k": 28.0,
-        "d": 39.6
-      },
-      {
-        "open": 10.65,
-        "high": 10.8,
-        "low": 10.15,
-        "close": 10.2,
-        "prevClose": 11.0,
-        "volume": 22966,
-        "ma5": 11.38,
-        "ma10": 12.03,
-        "k": 19.2,
-        "d": 32.8
-      },
-      {
-        "open": 9.91,
-        "high": 10.75,
-        "low": 9.91,
-        "close": 10.6,
-        "prevClose": 10.2,
-        "volume": 18578,
-        "ma5": 11.1,
-        "ma10": 11.82,
-        "k": 19.0,
-        "d": 28.2
-      },
-      {
-        "open": 11.65,
-        "high": 11.65,
-        "low": 11.65,
-        "close": 11.65,
-        "prevClose": 10.6,
-        "volume": 3919,
-        "ma5": 11.04,
-        "ma10": 11.72,
-        "k": 28.4,
-        "d": 28.3
-      },
-      {
-        "open": 11.45,
-        "high": 11.5,
-        "low": 10.5,
-        "close": 10.75,
-        "prevClose": 11.65,
-        "volume": 14384,
-        "ma5": 10.84,
-        "ma10": 11.52,
-        "k": 28.1,
-        "d": 28.2
-      },
-      {
-        "open": 11.0,
-        "high": 11.5,
-        "low": 11.0,
-        "close": 11.2,
-        "prevClose": 10.75,
-        "volume": 13085,
-        "ma5": 10.88,
-        "ma10": 11.38,
-        "k": 34.2,
-        "d": 30.2
-      },
-      {
-        "open": 11.1,
-        "high": 11.45,
-        "low": 11.1,
-        "close": 11.1,
-        "prevClose": 11.2,
-        "volume": 10312,
-        "ma5": 11.06,
-        "ma10": 11.22,
-        "k": 39.0,
-        "d": 33.1
-      },
-      {
-        "open": 11.55,
-        "high": 11.7,
-        "low": 11.35,
-        "close": 11.7,
-        "prevClose": 11.1,
-        "volume": 10307,
-        "ma5": 11.28,
-        "ma10": 11.19,
-        "k": 50.5,
-        "d": 38.9
-      },
-      {
-        "open": 11.7,
-        "high": 12.1,
-        "low": 11.6,
-        "close": 11.9,
-        "prevClose": 11.7,
-        "volume": 11021,
-        "ma5": 11.33,
-        "ma10": 11.18,
-        "k": 63.9,
-        "d": 47.3
-      },
-      {
-        "open": 12.15,
-        "high": 12.25,
-        "low": 11.4,
-        "close": 11.5,
-        "prevClose": 11.9,
-        "volume": 12460,
-        "ma5": 11.48,
-        "ma10": 11.16,
-        "k": 65.3,
-        "d": 53.3
-      }
-    ],
-    "k10d": [
-      {
-        "open": 11.7,
-        "high": 11.85,
-        "low": 11.0,
-        "close": 11.0,
-        "prevClose": 11.75,
-        "volume": 17325,
-        "ma5": 11.89,
-        "ma10": 12.23,
-        "k": 28.0,
-        "d": 39.6
-      },
-      {
-        "open": 10.65,
-        "high": 10.8,
-        "low": 10.15,
-        "close": 10.2,
-        "prevClose": 11.0,
-        "volume": 22966,
-        "ma5": 11.38,
-        "ma10": 12.03,
-        "k": 19.2,
-        "d": 32.8
-      },
-      {
-        "open": 9.91,
-        "high": 10.75,
-        "low": 9.91,
-        "close": 10.6,
-        "prevClose": 10.2,
-        "volume": 18578,
-        "ma5": 11.1,
-        "ma10": 11.82,
-        "k": 19.0,
-        "d": 28.2
-      },
-      {
-        "open": 11.65,
-        "high": 11.65,
-        "low": 11.65,
-        "close": 11.65,
-        "prevClose": 10.6,
-        "volume": 3919,
-        "ma5": 11.04,
-        "ma10": 11.72,
-        "k": 28.4,
-        "d": 28.3
-      },
-      {
-        "open": 11.45,
-        "high": 11.5,
-        "low": 10.5,
-        "close": 10.75,
-        "prevClose": 11.65,
-        "volume": 14384,
-        "ma5": 10.84,
-        "ma10": 11.52,
-        "k": 28.1,
-        "d": 28.2
-      },
-      {
-        "open": 11.0,
-        "high": 11.5,
-        "low": 11.0,
-        "close": 11.2,
-        "prevClose": 10.75,
-        "volume": 13085,
-        "ma5": 10.88,
-        "ma10": 11.38,
-        "k": 34.2,
-        "d": 30.2
-      },
-      {
-        "open": 11.1,
-        "high": 11.45,
-        "low": 11.1,
-        "close": 11.1,
-        "prevClose": 11.2,
-        "volume": 10312,
-        "ma5": 11.06,
-        "ma10": 11.22,
-        "k": 39.0,
-        "d": 33.1
-      },
-      {
-        "open": 11.55,
-        "high": 11.7,
-        "low": 11.35,
-        "close": 11.7,
-        "prevClose": 11.1,
-        "volume": 10307,
-        "ma5": 11.28,
-        "ma10": 11.19,
-        "k": 50.5,
-        "d": 38.9
-      },
-      {
-        "open": 11.7,
-        "high": 12.1,
-        "low": 11.6,
-        "close": 11.9,
-        "prevClose": 11.7,
-        "volume": 11021,
-        "ma5": 11.33,
-        "ma10": 11.18,
-        "k": 63.9,
-        "d": 47.3
-      },
-      {
-        "open": 12.15,
-        "high": 12.25,
-        "low": 11.4,
-        "close": 11.5,
-        "prevClose": 11.9,
-        "volume": 12460,
-        "ma5": 11.48,
-        "ma10": 11.16,
-        "k": 65.3,
-        "d": 53.3
-      }
-    ],
-    "k5d": [
-      {
-        "open": 11.0,
-        "high": 11.5,
-        "low": 11.0,
-        "close": 11.2,
-        "prevClose": 10.75,
-        "volume": 13085,
-        "ma5": 10.88,
-        "ma10": 11.38,
-        "k": 34.2,
-        "d": 30.2
-      },
-      {
-        "open": 11.1,
-        "high": 11.45,
-        "low": 11.1,
-        "close": 11.1,
-        "prevClose": 11.2,
-        "volume": 10312,
-        "ma5": 11.06,
-        "ma10": 11.22,
-        "k": 39.0,
-        "d": 33.1
-      },
-      {
-        "open": 11.55,
-        "high": 11.7,
-        "low": 11.35,
-        "close": 11.7,
-        "prevClose": 11.1,
-        "volume": 10307,
-        "ma5": 11.28,
-        "ma10": 11.19,
-        "k": 50.5,
-        "d": 38.9
-      },
-      {
-        "open": 11.7,
-        "high": 12.1,
-        "low": 11.6,
-        "close": 11.9,
-        "prevClose": 11.7,
-        "volume": 11021,
-        "ma5": 11.33,
-        "ma10": 11.18,
-        "k": 63.9,
-        "d": 47.3
-      },
-      {
-        "open": 12.15,
-        "high": 12.25,
-        "low": 11.4,
-        "close": 11.5,
-        "prevClose": 11.9,
-        "volume": 12460,
-        "ma5": 11.48,
-        "ma10": 11.16,
-        "k": 65.3,
-        "d": 53.3
-      }
-    ],
-    "symbol": "6116.TW",
     "isDisposed": false
   },
   {
@@ -108238,7 +106681,8 @@ const STOCK_DATABASE = [
       "MajorBuy1D",
       "ForeignBuy",
       "MajorBuy",
-      "ForeignBuy3D"
+      "ForeignBuy3D",
+      "MajorBuy3D"
     ],
     "price": 70.7,
     "prevClose": 70.7,
@@ -108954,7 +107398,8 @@ const STOCK_DATABASE = [
       "MajorBuy1D",
       "ForeignBuy",
       "MajorBuy",
-      "ForeignBuy3D"
+      "ForeignBuy3D",
+      "MajorBuy3D"
     ],
     "price": 260.0,
     "prevClose": 267.0,
@@ -109306,724 +107751,9 @@ const STOCK_DATABASE = [
     "isDisposed": false
   },
   {
-    "code": "3029",
-    "name": "零壹",
-    "categories": [
-      "MajorBuy1D",
-      "MajorBuy"
-    ],
-    "price": 131.0,
-    "prevClose": 135.0,
-    "open": 136.0,
-    "high": 140.0,
-    "low": 128.5,
-    "volume": 5794,
-    "ma5": 122.4,
-    "ma10": 116.4,
-    "ma20": 120.33,
-    "ma60": 119.37,
-    "vMa5": 4250,
-    "vMa10": 4091,
-    "maxVol10d": 6935,
-    "hasVolumeBurst": true,
-    "high5d": 140.0,
-    "high10d": 140.0,
-    "high20d": 140.5,
-    "low5d": 107.5,
-    "low10d": 103.0,
-    "low20d": 103.0,
-    "sparkline": [
-      113.5,
-      108.0,
-      107.0,
-      113.5,
-      110.0,
-      111.0,
-      112.0,
-      123.0,
-      135.0,
-      131.0
-    ],
-    "kd": {
-      "k": 68.3,
-      "d": 52.4,
-      "prevK": 64.6,
-      "prevD": 44.4,
-      "h8": 135.0,
-      "l8": 103.0
-    },
-    "history10d": [
-      {
-        "open": 121.0,
-        "high": 122.5,
-        "low": 112.0,
-        "close": 113.5,
-        "prevClose": 121.0,
-        "volume": 4685,
-        "ma5": 125.1,
-        "ma10": 124.3,
-        "k": 42.3,
-        "d": 57.9
-      },
-      {
-        "open": 111.0,
-        "high": 113.5,
-        "low": 104.0,
-        "close": 108.0,
-        "prevClose": 113.5,
-        "volume": 5147,
-        "ma5": 119.1,
-        "ma10": 123.85,
-        "k": 31.9,
-        "d": 49.2
-      },
-      {
-        "open": 106.0,
-        "high": 109.5,
-        "low": 103.0,
-        "close": 107.0,
-        "prevClose": 108.0,
-        "volume": 2561,
-        "ma5": 114.5,
-        "ma10": 123.15,
-        "k": 24.8,
-        "d": 41.1
-      },
-      {
-        "open": 116.0,
-        "high": 117.5,
-        "low": 113.5,
-        "close": 113.5,
-        "prevClose": 107.0,
-        "volume": 3842,
-        "ma5": 112.6,
-        "ma10": 122.0,
-        "k": 25.9,
-        "d": 36.0
-      },
-      {
-        "open": 109.0,
-        "high": 117.0,
-        "low": 105.5,
-        "close": 110.0,
-        "prevClose": 113.5,
-        "volume": 3424,
-        "ma5": 110.4,
-        "ma10": 119.5,
-        "k": 23.5,
-        "d": 31.8
-      },
-      {
-        "open": 108.0,
-        "high": 113.5,
-        "low": 108.0,
-        "close": 111.0,
-        "prevClose": 110.0,
-        "volume": 2539,
-        "ma5": 109.9,
-        "ma10": 117.5,
-        "k": 22.9,
-        "d": 28.8
-      },
-      {
-        "open": 111.0,
-        "high": 113.5,
-        "low": 107.5,
-        "close": 112.0,
-        "prevClose": 111.0,
-        "volume": 2165,
-        "ma5": 110.7,
-        "ma10": 114.9,
-        "k": 26.8,
-        "d": 28.1
-      },
-      {
-        "open": 113.5,
-        "high": 123.0,
-        "low": 113.5,
-        "close": 123.0,
-        "prevClose": 112.0,
-        "volume": 3818,
-        "ma5": 113.9,
-        "ma10": 114.2,
-        "k": 46.8,
-        "d": 34.4
-      },
-      {
-        "open": 128.0,
-        "high": 135.0,
-        "low": 123.0,
-        "close": 135.0,
-        "prevClose": 123.0,
-        "volume": 6935,
-        "ma5": 118.2,
-        "ma10": 115.4,
-        "k": 64.6,
-        "d": 44.4
-      },
-      {
-        "open": 136.0,
-        "high": 140.0,
-        "low": 128.5,
-        "close": 131.0,
-        "prevClose": 135.0,
-        "volume": 5794,
-        "ma5": 122.4,
-        "ma10": 116.4,
-        "k": 68.3,
-        "d": 52.4
-      }
-    ],
-    "k10d": [
-      {
-        "open": 121.0,
-        "high": 122.5,
-        "low": 112.0,
-        "close": 113.5,
-        "prevClose": 121.0,
-        "volume": 4685,
-        "ma5": 125.1,
-        "ma10": 124.3,
-        "k": 42.3,
-        "d": 57.9
-      },
-      {
-        "open": 111.0,
-        "high": 113.5,
-        "low": 104.0,
-        "close": 108.0,
-        "prevClose": 113.5,
-        "volume": 5147,
-        "ma5": 119.1,
-        "ma10": 123.85,
-        "k": 31.9,
-        "d": 49.2
-      },
-      {
-        "open": 106.0,
-        "high": 109.5,
-        "low": 103.0,
-        "close": 107.0,
-        "prevClose": 108.0,
-        "volume": 2561,
-        "ma5": 114.5,
-        "ma10": 123.15,
-        "k": 24.8,
-        "d": 41.1
-      },
-      {
-        "open": 116.0,
-        "high": 117.5,
-        "low": 113.5,
-        "close": 113.5,
-        "prevClose": 107.0,
-        "volume": 3842,
-        "ma5": 112.6,
-        "ma10": 122.0,
-        "k": 25.9,
-        "d": 36.0
-      },
-      {
-        "open": 109.0,
-        "high": 117.0,
-        "low": 105.5,
-        "close": 110.0,
-        "prevClose": 113.5,
-        "volume": 3424,
-        "ma5": 110.4,
-        "ma10": 119.5,
-        "k": 23.5,
-        "d": 31.8
-      },
-      {
-        "open": 108.0,
-        "high": 113.5,
-        "low": 108.0,
-        "close": 111.0,
-        "prevClose": 110.0,
-        "volume": 2539,
-        "ma5": 109.9,
-        "ma10": 117.5,
-        "k": 22.9,
-        "d": 28.8
-      },
-      {
-        "open": 111.0,
-        "high": 113.5,
-        "low": 107.5,
-        "close": 112.0,
-        "prevClose": 111.0,
-        "volume": 2165,
-        "ma5": 110.7,
-        "ma10": 114.9,
-        "k": 26.8,
-        "d": 28.1
-      },
-      {
-        "open": 113.5,
-        "high": 123.0,
-        "low": 113.5,
-        "close": 123.0,
-        "prevClose": 112.0,
-        "volume": 3818,
-        "ma5": 113.9,
-        "ma10": 114.2,
-        "k": 46.8,
-        "d": 34.4
-      },
-      {
-        "open": 128.0,
-        "high": 135.0,
-        "low": 123.0,
-        "close": 135.0,
-        "prevClose": 123.0,
-        "volume": 6935,
-        "ma5": 118.2,
-        "ma10": 115.4,
-        "k": 64.6,
-        "d": 44.4
-      },
-      {
-        "open": 136.0,
-        "high": 140.0,
-        "low": 128.5,
-        "close": 131.0,
-        "prevClose": 135.0,
-        "volume": 5794,
-        "ma5": 122.4,
-        "ma10": 116.4,
-        "k": 68.3,
-        "d": 52.4
-      }
-    ],
-    "k5d": [
-      {
-        "open": 108.0,
-        "high": 113.5,
-        "low": 108.0,
-        "close": 111.0,
-        "prevClose": 110.0,
-        "volume": 2539,
-        "ma5": 109.9,
-        "ma10": 117.5,
-        "k": 22.9,
-        "d": 28.8
-      },
-      {
-        "open": 111.0,
-        "high": 113.5,
-        "low": 107.5,
-        "close": 112.0,
-        "prevClose": 111.0,
-        "volume": 2165,
-        "ma5": 110.7,
-        "ma10": 114.9,
-        "k": 26.8,
-        "d": 28.1
-      },
-      {
-        "open": 113.5,
-        "high": 123.0,
-        "low": 113.5,
-        "close": 123.0,
-        "prevClose": 112.0,
-        "volume": 3818,
-        "ma5": 113.9,
-        "ma10": 114.2,
-        "k": 46.8,
-        "d": 34.4
-      },
-      {
-        "open": 128.0,
-        "high": 135.0,
-        "low": 123.0,
-        "close": 135.0,
-        "prevClose": 123.0,
-        "volume": 6935,
-        "ma5": 118.2,
-        "ma10": 115.4,
-        "k": 64.6,
-        "d": 44.4
-      },
-      {
-        "open": 136.0,
-        "high": 140.0,
-        "low": 128.5,
-        "close": 131.0,
-        "prevClose": 135.0,
-        "volume": 5794,
-        "ma5": 122.4,
-        "ma10": 116.4,
-        "k": 68.3,
-        "d": 52.4
-      }
-    ],
-    "symbol": "3029.TW",
-    "isDisposed": false
-  },
-  {
-    "code": "2312",
-    "name": "金寶",
-    "categories": [
-      "MajorBuy1D",
-      "MajorBuy"
-    ],
-    "price": 24.3,
-    "prevClose": 25.05,
-    "open": 26.0,
-    "high": 26.0,
-    "low": 24.15,
-    "volume": 8703,
-    "ma5": 23.73,
-    "ma10": 22.72,
-    "ma20": 24.56,
-    "ma60": 28.98,
-    "vMa5": 9311,
-    "vMa10": 10129,
-    "maxVol10d": 15085,
-    "hasVolumeBurst": false,
-    "high5d": 26.0,
-    "high10d": 26.0,
-    "high20d": 29.5,
-    "low5d": 21.5,
-    "low10d": 20.1,
-    "low20d": 20.1,
-    "sparkline": [
-      22.3,
-      20.5,
-      21.2,
-      23.3,
-      21.25,
-      22.5,
-      22.65,
-      24.15,
-      25.05,
-      24.3
-    ],
-    "kd": {
-      "k": 66.1,
-      "d": 51.1,
-      "prevK": 63.6,
-      "prevD": 43.6,
-      "h8": 25.75,
-      "l8": 20.1
-    },
-    "history10d": [
-      {
-        "open": 24.2,
-        "high": 24.3,
-        "low": 22.3,
-        "close": 22.3,
-        "prevClose": 24.2,
-        "volume": 11970,
-        "ma5": 24.41,
-        "ma10": 25.89,
-        "k": 13.5,
-        "d": 21.1
-      },
-      {
-        "open": 21.75,
-        "high": 21.75,
-        "low": 20.2,
-        "close": 20.5,
-        "prevClose": 22.3,
-        "volume": 15085,
-        "ma5": 23.13,
-        "ma10": 25.35,
-        "k": 10.1,
-        "d": 17.4
-      },
-      {
-        "open": 20.1,
-        "high": 21.45,
-        "low": 20.1,
-        "close": 21.2,
-        "prevClose": 20.5,
-        "volume": 12588,
-        "ma5": 22.45,
-        "ma10": 24.62,
-        "k": 11.1,
-        "d": 15.3
-      },
-      {
-        "open": 23.2,
-        "high": 23.3,
-        "low": 23.2,
-        "close": 23.3,
-        "prevClose": 21.2,
-        "volume": 4685,
-        "ma5": 22.3,
-        "ma10": 24.15,
-        "k": 20.3,
-        "d": 17.0
-      },
-      {
-        "open": 22.0,
-        "high": 22.6,
-        "low": 21.0,
-        "close": 21.25,
-        "prevClose": 23.3,
-        "volume": 10404,
-        "ma5": 21.71,
-        "ma10": 23.51,
-        "k": 18.7,
-        "d": 17.5
-      },
-      {
-        "open": 21.5,
-        "high": 22.75,
-        "low": 21.5,
-        "close": 22.5,
-        "prevClose": 21.25,
-        "volume": 5819,
-        "ma5": 21.75,
-        "ma10": 23.08,
-        "k": 24.6,
-        "d": 19.9
-      },
-      {
-        "open": 22.7,
-        "high": 23.1,
-        "low": 22.5,
-        "close": 22.65,
-        "prevClose": 22.5,
-        "volume": 7853,
-        "ma5": 22.18,
-        "ma10": 22.65,
-        "k": 34.3,
-        "d": 24.7
-      },
-      {
-        "open": 23.1,
-        "high": 24.75,
-        "low": 23.0,
-        "close": 24.15,
-        "prevClose": 22.65,
-        "volume": 12010,
-        "ma5": 22.77,
-        "ma10": 22.61,
-        "k": 51.6,
-        "d": 33.6
-      },
-      {
-        "open": 24.4,
-        "high": 25.75,
-        "low": 24.25,
-        "close": 25.05,
-        "prevClose": 24.15,
-        "volume": 12168,
-        "ma5": 23.12,
-        "ma10": 22.71,
-        "k": 63.6,
-        "d": 43.6
-      },
-      {
-        "open": 26.0,
-        "high": 26.0,
-        "low": 24.15,
-        "close": 24.3,
-        "prevClose": 25.05,
-        "volume": 8703,
-        "ma5": 23.73,
-        "ma10": 22.72,
-        "k": 66.1,
-        "d": 51.1
-      }
-    ],
-    "k10d": [
-      {
-        "open": 24.2,
-        "high": 24.3,
-        "low": 22.3,
-        "close": 22.3,
-        "prevClose": 24.2,
-        "volume": 11970,
-        "ma5": 24.41,
-        "ma10": 25.89,
-        "k": 13.5,
-        "d": 21.1
-      },
-      {
-        "open": 21.75,
-        "high": 21.75,
-        "low": 20.2,
-        "close": 20.5,
-        "prevClose": 22.3,
-        "volume": 15085,
-        "ma5": 23.13,
-        "ma10": 25.35,
-        "k": 10.1,
-        "d": 17.4
-      },
-      {
-        "open": 20.1,
-        "high": 21.45,
-        "low": 20.1,
-        "close": 21.2,
-        "prevClose": 20.5,
-        "volume": 12588,
-        "ma5": 22.45,
-        "ma10": 24.62,
-        "k": 11.1,
-        "d": 15.3
-      },
-      {
-        "open": 23.2,
-        "high": 23.3,
-        "low": 23.2,
-        "close": 23.3,
-        "prevClose": 21.2,
-        "volume": 4685,
-        "ma5": 22.3,
-        "ma10": 24.15,
-        "k": 20.3,
-        "d": 17.0
-      },
-      {
-        "open": 22.0,
-        "high": 22.6,
-        "low": 21.0,
-        "close": 21.25,
-        "prevClose": 23.3,
-        "volume": 10404,
-        "ma5": 21.71,
-        "ma10": 23.51,
-        "k": 18.7,
-        "d": 17.5
-      },
-      {
-        "open": 21.5,
-        "high": 22.75,
-        "low": 21.5,
-        "close": 22.5,
-        "prevClose": 21.25,
-        "volume": 5819,
-        "ma5": 21.75,
-        "ma10": 23.08,
-        "k": 24.6,
-        "d": 19.9
-      },
-      {
-        "open": 22.7,
-        "high": 23.1,
-        "low": 22.5,
-        "close": 22.65,
-        "prevClose": 22.5,
-        "volume": 7853,
-        "ma5": 22.18,
-        "ma10": 22.65,
-        "k": 34.3,
-        "d": 24.7
-      },
-      {
-        "open": 23.1,
-        "high": 24.75,
-        "low": 23.0,
-        "close": 24.15,
-        "prevClose": 22.65,
-        "volume": 12010,
-        "ma5": 22.77,
-        "ma10": 22.61,
-        "k": 51.6,
-        "d": 33.6
-      },
-      {
-        "open": 24.4,
-        "high": 25.75,
-        "low": 24.25,
-        "close": 25.05,
-        "prevClose": 24.15,
-        "volume": 12168,
-        "ma5": 23.12,
-        "ma10": 22.71,
-        "k": 63.6,
-        "d": 43.6
-      },
-      {
-        "open": 26.0,
-        "high": 26.0,
-        "low": 24.15,
-        "close": 24.3,
-        "prevClose": 25.05,
-        "volume": 8703,
-        "ma5": 23.73,
-        "ma10": 22.72,
-        "k": 66.1,
-        "d": 51.1
-      }
-    ],
-    "k5d": [
-      {
-        "open": 21.5,
-        "high": 22.75,
-        "low": 21.5,
-        "close": 22.5,
-        "prevClose": 21.25,
-        "volume": 5819,
-        "ma5": 21.75,
-        "ma10": 23.08,
-        "k": 24.6,
-        "d": 19.9
-      },
-      {
-        "open": 22.7,
-        "high": 23.1,
-        "low": 22.5,
-        "close": 22.65,
-        "prevClose": 22.5,
-        "volume": 7853,
-        "ma5": 22.18,
-        "ma10": 22.65,
-        "k": 34.3,
-        "d": 24.7
-      },
-      {
-        "open": 23.1,
-        "high": 24.75,
-        "low": 23.0,
-        "close": 24.15,
-        "prevClose": 22.65,
-        "volume": 12010,
-        "ma5": 22.77,
-        "ma10": 22.61,
-        "k": 51.6,
-        "d": 33.6
-      },
-      {
-        "open": 24.4,
-        "high": 25.75,
-        "low": 24.25,
-        "close": 25.05,
-        "prevClose": 24.15,
-        "volume": 12168,
-        "ma5": 23.12,
-        "ma10": 22.71,
-        "k": 63.6,
-        "d": 43.6
-      },
-      {
-        "open": 26.0,
-        "high": 26.0,
-        "low": 24.15,
-        "close": 24.3,
-        "prevClose": 25.05,
-        "volume": 8703,
-        "ma5": 23.73,
-        "ma10": 22.72,
-        "k": 66.1,
-        "d": 51.1
-      }
-    ],
-    "symbol": "2312.TW",
-    "isDisposed": false
-  },
-  {
     "code": "8042",
     "name": "金山電",
     "categories": [
-      "MajorBuy1D",
-      "MajorBuy3D",
-      "MajorBuy",
       "Top100",
       "ValueTop",
       "TurnoverRate"
@@ -110378,367 +108108,9 @@ const STOCK_DATABASE = [
     "isDisposed": false
   },
   {
-    "code": "5392",
-    "name": "能率",
-    "categories": [
-      "MajorBuy1D",
-      "MajorBuy"
-    ],
-    "price": 30.7,
-    "prevClose": 31.1,
-    "open": 31.8,
-    "high": 33.0,
-    "low": 30.5,
-    "volume": 3484,
-    "ma5": 28.5,
-    "ma10": 26.92,
-    "ma20": 29.02,
-    "ma60": 35.53,
-    "vMa5": 1403,
-    "vMa10": 1305,
-    "maxVol10d": 3484,
-    "hasVolumeBurst": true,
-    "high5d": 33.0,
-    "high10d": 33.0,
-    "high20d": 34.4,
-    "low5d": 25.65,
-    "low10d": 23.0,
-    "low20d": 23.0,
-    "sparkline": [
-      26.45,
-      23.9,
-      24.35,
-      26.75,
-      25.2,
-      26.2,
-      26.2,
-      28.3,
-      31.1,
-      30.7
-    ],
-    "kd": {
-      "k": 66.4,
-      "d": 48.8,
-      "prevK": 61.0,
-      "prevD": 40.1,
-      "h8": 31.1,
-      "l8": 23.0
-    },
-    "history10d": [
-      {
-        "open": 29.3,
-        "high": 29.3,
-        "low": 26.4,
-        "close": 26.45,
-        "prevClose": 29.3,
-        "volume": 1517,
-        "ma5": 29.39,
-        "ma10": 30.57,
-        "k": 15.4,
-        "d": 22.6
-      },
-      {
-        "open": 25.95,
-        "high": 25.95,
-        "low": 23.85,
-        "close": 23.9,
-        "prevClose": 26.45,
-        "volume": 1881,
-        "ma5": 27.77,
-        "ma10": 29.9,
-        "k": 10.4,
-        "d": 18.5
-      },
-      {
-        "open": 23.4,
-        "high": 25.1,
-        "low": 23.0,
-        "close": 24.35,
-        "prevClose": 23.9,
-        "volume": 983,
-        "ma5": 26.62,
-        "ma10": 29.06,
-        "k": 11.3,
-        "d": 16.1
-      },
-      {
-        "open": 26.75,
-        "high": 26.75,
-        "low": 26.6,
-        "close": 26.75,
-        "prevClose": 24.35,
-        "volume": 823,
-        "ma5": 26.15,
-        "ma10": 28.55,
-        "k": 19.5,
-        "d": 17.3
-      },
-      {
-        "open": 26.5,
-        "high": 26.6,
-        "low": 24.15,
-        "close": 25.2,
-        "prevClose": 26.75,
-        "volume": 838,
-        "ma5": 25.33,
-        "ma10": 27.88,
-        "k": 20.4,
-        "d": 18.3
-      },
-      {
-        "open": 26.2,
-        "high": 26.5,
-        "low": 25.65,
-        "close": 26.2,
-        "prevClose": 25.2,
-        "volume": 554,
-        "ma5": 25.28,
-        "ma10": 27.34,
-        "k": 25.1,
-        "d": 20.6
-      },
-      {
-        "open": 26.5,
-        "high": 26.65,
-        "low": 26.05,
-        "close": 26.2,
-        "prevClose": 26.2,
-        "volume": 389,
-        "ma5": 25.74,
-        "ma10": 26.76,
-        "k": 29.8,
-        "d": 23.7
-      },
-      {
-        "open": 27.2,
-        "high": 28.8,
-        "low": 26.95,
-        "close": 28.3,
-        "prevClose": 26.2,
-        "volume": 1120,
-        "ma5": 26.53,
-        "ma10": 26.58,
-        "k": 41.6,
-        "d": 29.6
-      },
-      {
-        "open": 28.4,
-        "high": 31.1,
-        "low": 28.4,
-        "close": 31.1,
-        "prevClose": 28.3,
-        "volume": 1466,
-        "ma5": 27.4,
-        "ma10": 26.78,
-        "k": 61.0,
-        "d": 40.1
-      },
-      {
-        "open": 31.8,
-        "high": 33.0,
-        "low": 30.5,
-        "close": 30.7,
-        "prevClose": 31.1,
-        "volume": 3484,
-        "ma5": 28.5,
-        "ma10": 26.92,
-        "k": 66.4,
-        "d": 48.8
-      }
-    ],
-    "k10d": [
-      {
-        "open": 29.3,
-        "high": 29.3,
-        "low": 26.4,
-        "close": 26.45,
-        "prevClose": 29.3,
-        "volume": 1517,
-        "ma5": 29.39,
-        "ma10": 30.57,
-        "k": 15.4,
-        "d": 22.6
-      },
-      {
-        "open": 25.95,
-        "high": 25.95,
-        "low": 23.85,
-        "close": 23.9,
-        "prevClose": 26.45,
-        "volume": 1881,
-        "ma5": 27.77,
-        "ma10": 29.9,
-        "k": 10.4,
-        "d": 18.5
-      },
-      {
-        "open": 23.4,
-        "high": 25.1,
-        "low": 23.0,
-        "close": 24.35,
-        "prevClose": 23.9,
-        "volume": 983,
-        "ma5": 26.62,
-        "ma10": 29.06,
-        "k": 11.3,
-        "d": 16.1
-      },
-      {
-        "open": 26.75,
-        "high": 26.75,
-        "low": 26.6,
-        "close": 26.75,
-        "prevClose": 24.35,
-        "volume": 823,
-        "ma5": 26.15,
-        "ma10": 28.55,
-        "k": 19.5,
-        "d": 17.3
-      },
-      {
-        "open": 26.5,
-        "high": 26.6,
-        "low": 24.15,
-        "close": 25.2,
-        "prevClose": 26.75,
-        "volume": 838,
-        "ma5": 25.33,
-        "ma10": 27.88,
-        "k": 20.4,
-        "d": 18.3
-      },
-      {
-        "open": 26.2,
-        "high": 26.5,
-        "low": 25.65,
-        "close": 26.2,
-        "prevClose": 25.2,
-        "volume": 554,
-        "ma5": 25.28,
-        "ma10": 27.34,
-        "k": 25.1,
-        "d": 20.6
-      },
-      {
-        "open": 26.5,
-        "high": 26.65,
-        "low": 26.05,
-        "close": 26.2,
-        "prevClose": 26.2,
-        "volume": 389,
-        "ma5": 25.74,
-        "ma10": 26.76,
-        "k": 29.8,
-        "d": 23.7
-      },
-      {
-        "open": 27.2,
-        "high": 28.8,
-        "low": 26.95,
-        "close": 28.3,
-        "prevClose": 26.2,
-        "volume": 1120,
-        "ma5": 26.53,
-        "ma10": 26.58,
-        "k": 41.6,
-        "d": 29.6
-      },
-      {
-        "open": 28.4,
-        "high": 31.1,
-        "low": 28.4,
-        "close": 31.1,
-        "prevClose": 28.3,
-        "volume": 1466,
-        "ma5": 27.4,
-        "ma10": 26.78,
-        "k": 61.0,
-        "d": 40.1
-      },
-      {
-        "open": 31.8,
-        "high": 33.0,
-        "low": 30.5,
-        "close": 30.7,
-        "prevClose": 31.1,
-        "volume": 3484,
-        "ma5": 28.5,
-        "ma10": 26.92,
-        "k": 66.4,
-        "d": 48.8
-      }
-    ],
-    "k5d": [
-      {
-        "open": 26.2,
-        "high": 26.5,
-        "low": 25.65,
-        "close": 26.2,
-        "prevClose": 25.2,
-        "volume": 554,
-        "ma5": 25.28,
-        "ma10": 27.34,
-        "k": 25.1,
-        "d": 20.6
-      },
-      {
-        "open": 26.5,
-        "high": 26.65,
-        "low": 26.05,
-        "close": 26.2,
-        "prevClose": 26.2,
-        "volume": 389,
-        "ma5": 25.74,
-        "ma10": 26.76,
-        "k": 29.8,
-        "d": 23.7
-      },
-      {
-        "open": 27.2,
-        "high": 28.8,
-        "low": 26.95,
-        "close": 28.3,
-        "prevClose": 26.2,
-        "volume": 1120,
-        "ma5": 26.53,
-        "ma10": 26.58,
-        "k": 41.6,
-        "d": 29.6
-      },
-      {
-        "open": 28.4,
-        "high": 31.1,
-        "low": 28.4,
-        "close": 31.1,
-        "prevClose": 28.3,
-        "volume": 1466,
-        "ma5": 27.4,
-        "ma10": 26.78,
-        "k": 61.0,
-        "d": 40.1
-      },
-      {
-        "open": 31.8,
-        "high": 33.0,
-        "low": 30.5,
-        "close": 30.7,
-        "prevClose": 31.1,
-        "volume": 3484,
-        "ma5": 28.5,
-        "ma10": 26.92,
-        "k": 66.4,
-        "d": 48.8
-      }
-    ],
-    "symbol": "5392.TWO",
-    "isDisposed": false
-  },
-  {
     "code": "3363",
     "name": "上詮",
     "categories": [
-      "MajorBuy1D",
-      "MajorBuy",
       "ValueTop",
       "TurnoverRate"
     ],
@@ -111806,7 +109178,13 @@ const STOCK_DATABASE = [
     "name": "元晶",
     "categories": [
       "Top100",
-      "TurnoverRate"
+      "TurnoverRate",
+      "ForeignBuy1D",
+      "ForeignBuy3D",
+      "MajorBuy1D",
+      "MajorBuy3D",
+      "ForeignBuy",
+      "MajorBuy"
     ],
     "price": 28.85,
     "prevClose": 26.25,
@@ -112161,7 +109539,11 @@ const STOCK_DATABASE = [
     "code": "3576",
     "name": "聯合再生",
     "categories": [
-      "Top100"
+      "Top100",
+      "ForeignBuy1D",
+      "MajorBuy1D",
+      "ForeignBuy",
+      "MajorBuy"
     ],
     "price": 15.8,
     "prevClose": 15.3,
@@ -113231,7 +110613,6 @@ const STOCK_DATABASE = [
     "code": "3265",
     "name": "台星科",
     "categories": [
-      "Top100",
       "ValueTop"
     ],
     "price": 130.0,
@@ -114298,7 +111679,6 @@ const STOCK_DATABASE = [
     "code": "6870",
     "name": "騰雲",
     "categories": [
-      "ValueTop",
       "ForeignBuy1D",
       "ForeignBuy"
     ],
@@ -117512,7 +114892,9 @@ const STOCK_DATABASE = [
       "ForeignBuy1D",
       "ForeignBuy3D",
       "TurnoverRate",
-      "ForeignBuy"
+      "ForeignBuy",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 26.95,
     "prevClose": 25.4,
@@ -117868,7 +115250,9 @@ const STOCK_DATABASE = [
     "name": "同亨",
     "categories": [
       "ForeignBuy1D",
-      "ForeignBuy"
+      "ForeignBuy",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 28.6,
     "prevClose": 27.9,
@@ -118937,7 +116321,9 @@ const STOCK_DATABASE = [
     "name": "川寶",
     "categories": [
       "ForeignBuy1D",
-      "ForeignBuy"
+      "ForeignBuy",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 58.2,
     "prevClose": 56.2,
@@ -119294,7 +116680,9 @@ const STOCK_DATABASE = [
     "categories": [
       "ForeignBuy1D",
       "TurnoverRate",
-      "ForeignBuy"
+      "ForeignBuy",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 30.9,
     "prevClose": 28.1,
@@ -120362,13 +117750,15 @@ const STOCK_DATABASE = [
     "name": "廣明",
     "categories": [
       "ForeignBuy1D",
-      "ForeignBuy"
+      "ForeignBuy",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 49.4,
     "prevClose": 49.8,
     "open": 49.95,
     "high": 50.5,
-    "low": 49.15,
+    "low": 49.1,
     "volume": 1781,
     "ma5": 46.04,
     "ma10": 44.02,
@@ -120516,7 +117906,7 @@ const STOCK_DATABASE = [
       {
         "open": 49.95,
         "high": 50.5,
-        "low": 49.15,
+        "low": 49.1,
         "close": 49.4,
         "prevClose": 49.8,
         "volume": 1781,
@@ -120638,7 +118028,7 @@ const STOCK_DATABASE = [
       {
         "open": 49.95,
         "high": 50.5,
-        "low": 49.15,
+        "low": 49.1,
         "close": 49.4,
         "prevClose": 49.8,
         "volume": 1781,
@@ -120700,7 +118090,7 @@ const STOCK_DATABASE = [
       {
         "open": 49.95,
         "high": 50.5,
-        "low": 49.15,
+        "low": 49.1,
         "close": 49.4,
         "prevClose": 49.8,
         "volume": 1781,
@@ -120714,367 +118104,11 @@ const STOCK_DATABASE = [
     "isDisposed": false
   },
   {
-    "code": "8234",
-    "name": "新漢",
-    "categories": [
-      "ForeignBuy1D",
-      "ForeignBuy"
-    ],
-    "price": 49.7,
-    "prevClose": 49.65,
-    "open": 52.7,
-    "high": 53.3,
-    "low": 49.65,
-    "volume": 622,
-    "ma5": 47.18,
-    "ma10": 45.03,
-    "ma20": 47.41,
-    "ma60": 57.36,
-    "vMa5": 362,
-    "vMa10": 388,
-    "maxVol10d": 733,
-    "hasVolumeBurst": true,
-    "high5d": 53.3,
-    "high10d": 53.3,
-    "high20d": 56.2,
-    "low5d": 43.4,
-    "low10d": 39.0,
-    "low20d": 39.0,
-    "sparkline": [
-      43.5,
-      39.9,
-      41.65,
-      45.8,
-      43.5,
-      44.8,
-      44.2,
-      47.55,
-      49.65,
-      49.7
-    ],
-    "kd": {
-      "k": 70.4,
-      "d": 56.4,
-      "prevK": 68.1,
-      "prevD": 49.4,
-      "h8": 50.8,
-      "l8": 39.0
-    },
-    "history10d": [
-      {
-        "open": 47.4,
-        "high": 47.4,
-        "low": 43.05,
-        "close": 43.5,
-        "prevClose": 47.7,
-        "volume": 524,
-        "ma5": 47.44,
-        "ma10": 48.97,
-        "k": 17.9,
-        "d": 21.7
-      },
-      {
-        "open": 41.1,
-        "high": 41.8,
-        "low": 39.8,
-        "close": 39.9,
-        "prevClose": 43.5,
-        "volume": 733,
-        "ma5": 45.2,
-        "ma10": 48.1,
-        "k": 12.2,
-        "d": 18.5
-      },
-      {
-        "open": 39.85,
-        "high": 42.3,
-        "low": 39.0,
-        "close": 41.65,
-        "prevClose": 39.9,
-        "volume": 361,
-        "ma5": 43.87,
-        "ma10": 47.13,
-        "k": 14.7,
-        "d": 17.2
-      },
-      {
-        "open": 45.7,
-        "high": 45.8,
-        "low": 45.7,
-        "close": 45.8,
-        "prevClose": 41.65,
-        "volume": 100,
-        "ma5": 43.71,
-        "ma10": 46.6,
-        "k": 26.6,
-        "d": 20.3
-      },
-      {
-        "open": 42.0,
-        "high": 45.05,
-        "low": 41.65,
-        "close": 43.5,
-        "prevClose": 45.8,
-        "volume": 354,
-        "ma5": 42.87,
-        "ma10": 45.78,
-        "k": 29.0,
-        "d": 23.2
-      },
-      {
-        "open": 44.3,
-        "high": 44.95,
-        "low": 43.4,
-        "close": 44.8,
-        "prevClose": 43.5,
-        "volume": 347,
-        "ma5": 43.13,
-        "ma10": 45.28,
-        "k": 33.9,
-        "d": 26.8
-      },
-      {
-        "open": 45.0,
-        "high": 45.2,
-        "low": 43.85,
-        "close": 44.2,
-        "prevClose": 44.8,
-        "volume": 188,
-        "ma5": 43.99,
-        "ma10": 44.6,
-        "k": 40.6,
-        "d": 31.4
-      },
-      {
-        "open": 45.8,
-        "high": 47.55,
-        "low": 45.15,
-        "close": 47.55,
-        "prevClose": 44.2,
-        "volume": 241,
-        "ma5": 45.17,
-        "ma10": 44.52,
-        "k": 57.1,
-        "d": 40.0
-      },
-      {
-        "open": 47.8,
-        "high": 50.8,
-        "low": 47.8,
-        "close": 49.65,
-        "prevClose": 47.55,
-        "volume": 410,
-        "ma5": 45.94,
-        "ma10": 44.83,
-        "k": 68.1,
-        "d": 49.4
-      },
-      {
-        "open": 52.7,
-        "high": 53.3,
-        "low": 49.65,
-        "close": 49.7,
-        "prevClose": 49.65,
-        "volume": 622,
-        "ma5": 47.18,
-        "ma10": 45.03,
-        "k": 70.4,
-        "d": 56.4
-      }
-    ],
-    "k10d": [
-      {
-        "open": 47.4,
-        "high": 47.4,
-        "low": 43.05,
-        "close": 43.5,
-        "prevClose": 47.7,
-        "volume": 524,
-        "ma5": 47.44,
-        "ma10": 48.97,
-        "k": 17.9,
-        "d": 21.7
-      },
-      {
-        "open": 41.1,
-        "high": 41.8,
-        "low": 39.8,
-        "close": 39.9,
-        "prevClose": 43.5,
-        "volume": 733,
-        "ma5": 45.2,
-        "ma10": 48.1,
-        "k": 12.2,
-        "d": 18.5
-      },
-      {
-        "open": 39.85,
-        "high": 42.3,
-        "low": 39.0,
-        "close": 41.65,
-        "prevClose": 39.9,
-        "volume": 361,
-        "ma5": 43.87,
-        "ma10": 47.13,
-        "k": 14.7,
-        "d": 17.2
-      },
-      {
-        "open": 45.7,
-        "high": 45.8,
-        "low": 45.7,
-        "close": 45.8,
-        "prevClose": 41.65,
-        "volume": 100,
-        "ma5": 43.71,
-        "ma10": 46.6,
-        "k": 26.6,
-        "d": 20.3
-      },
-      {
-        "open": 42.0,
-        "high": 45.05,
-        "low": 41.65,
-        "close": 43.5,
-        "prevClose": 45.8,
-        "volume": 354,
-        "ma5": 42.87,
-        "ma10": 45.78,
-        "k": 29.0,
-        "d": 23.2
-      },
-      {
-        "open": 44.3,
-        "high": 44.95,
-        "low": 43.4,
-        "close": 44.8,
-        "prevClose": 43.5,
-        "volume": 347,
-        "ma5": 43.13,
-        "ma10": 45.28,
-        "k": 33.9,
-        "d": 26.8
-      },
-      {
-        "open": 45.0,
-        "high": 45.2,
-        "low": 43.85,
-        "close": 44.2,
-        "prevClose": 44.8,
-        "volume": 188,
-        "ma5": 43.99,
-        "ma10": 44.6,
-        "k": 40.6,
-        "d": 31.4
-      },
-      {
-        "open": 45.8,
-        "high": 47.55,
-        "low": 45.15,
-        "close": 47.55,
-        "prevClose": 44.2,
-        "volume": 241,
-        "ma5": 45.17,
-        "ma10": 44.52,
-        "k": 57.1,
-        "d": 40.0
-      },
-      {
-        "open": 47.8,
-        "high": 50.8,
-        "low": 47.8,
-        "close": 49.65,
-        "prevClose": 47.55,
-        "volume": 410,
-        "ma5": 45.94,
-        "ma10": 44.83,
-        "k": 68.1,
-        "d": 49.4
-      },
-      {
-        "open": 52.7,
-        "high": 53.3,
-        "low": 49.65,
-        "close": 49.7,
-        "prevClose": 49.65,
-        "volume": 622,
-        "ma5": 47.18,
-        "ma10": 45.03,
-        "k": 70.4,
-        "d": 56.4
-      }
-    ],
-    "k5d": [
-      {
-        "open": 44.3,
-        "high": 44.95,
-        "low": 43.4,
-        "close": 44.8,
-        "prevClose": 43.5,
-        "volume": 347,
-        "ma5": 43.13,
-        "ma10": 45.28,
-        "k": 33.9,
-        "d": 26.8
-      },
-      {
-        "open": 45.0,
-        "high": 45.2,
-        "low": 43.85,
-        "close": 44.2,
-        "prevClose": 44.8,
-        "volume": 188,
-        "ma5": 43.99,
-        "ma10": 44.6,
-        "k": 40.6,
-        "d": 31.4
-      },
-      {
-        "open": 45.8,
-        "high": 47.55,
-        "low": 45.15,
-        "close": 47.55,
-        "prevClose": 44.2,
-        "volume": 241,
-        "ma5": 45.17,
-        "ma10": 44.52,
-        "k": 57.1,
-        "d": 40.0
-      },
-      {
-        "open": 47.8,
-        "high": 50.8,
-        "low": 47.8,
-        "close": 49.65,
-        "prevClose": 47.55,
-        "volume": 410,
-        "ma5": 45.94,
-        "ma10": 44.83,
-        "k": 68.1,
-        "d": 49.4
-      },
-      {
-        "open": 52.7,
-        "high": 53.3,
-        "low": 49.65,
-        "close": 49.7,
-        "prevClose": 49.65,
-        "volume": 622,
-        "ma5": 47.18,
-        "ma10": 45.03,
-        "k": 70.4,
-        "d": 56.4
-      }
-    ],
-    "symbol": "8234.TWO",
-    "isDisposed": false
-  },
-  {
     "code": "3178",
     "name": "公準",
     "categories": [
-      "ForeignBuy1D",
-      "ForeignBuy"
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 71.0,
     "prevClose": 64.6,
@@ -121423,362 +118457,6 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "3178.TWO",
-    "isDisposed": false
-  },
-  {
-    "code": "3597",
-    "name": "映興",
-    "categories": [
-      "ForeignBuy1D",
-      "ForeignBuy"
-    ],
-    "price": 32.45,
-    "prevClose": 34.2,
-    "open": 35.0,
-    "high": 35.3,
-    "low": 31.8,
-    "volume": 589,
-    "ma5": 32.78,
-    "ma10": 31.79,
-    "ma20": 34.99,
-    "ma60": 35.3,
-    "vMa5": 728,
-    "vMa10": 568,
-    "maxVol10d": 925,
-    "hasVolumeBurst": true,
-    "high5d": 35.3,
-    "high10d": 36.95,
-    "high20d": 45.15,
-    "low5d": 28.9,
-    "low10d": 27.2,
-    "low20d": 27.2,
-    "sparkline": [
-      33.3,
-      30.0,
-      29.35,
-      32.25,
-      29.05,
-      31.95,
-      31.5,
-      33.8,
-      34.2,
-      32.45
-    ],
-    "kd": {
-      "k": 52.9,
-      "d": 39.8,
-      "prevK": 46.9,
-      "prevD": 33.3,
-      "h8": 35.1,
-      "l8": 27.2
-    },
-    "history10d": [
-      {
-        "open": 36.9,
-        "high": 36.95,
-        "low": 33.3,
-        "close": 33.3,
-        "prevClose": 37.0,
-        "volume": 473,
-        "ma5": 37.67,
-        "ma10": 37.67,
-        "k": 27.3,
-        "d": 38.2
-      },
-      {
-        "open": 30.0,
-        "high": 30.25,
-        "low": 30.0,
-        "close": 30.0,
-        "prevClose": 33.3,
-        "volume": 205,
-        "ma5": 35.22,
-        "ma10": 37.2,
-        "k": 18.2,
-        "d": 31.5
-      },
-      {
-        "open": 28.5,
-        "high": 30.1,
-        "low": 27.2,
-        "close": 29.35,
-        "prevClose": 30.0,
-        "volume": 907,
-        "ma5": 33.39,
-        "ma10": 36.74,
-        "k": 16.1,
-        "d": 26.4
-      },
-      {
-        "open": 32.25,
-        "high": 32.25,
-        "low": 32.25,
-        "close": 32.25,
-        "prevClose": 29.35,
-        "volume": 51,
-        "ma5": 32.38,
-        "ma10": 36.21,
-        "k": 20.1,
-        "d": 24.3
-      },
-      {
-        "open": 31.05,
-        "high": 31.75,
-        "low": 29.05,
-        "close": 29.05,
-        "prevClose": 32.25,
-        "volume": 407,
-        "ma5": 30.79,
-        "ma10": 35.0,
-        "k": 16.9,
-        "d": 21.8
-      },
-      {
-        "open": 30.3,
-        "high": 31.95,
-        "low": 28.9,
-        "close": 31.95,
-        "prevClose": 29.05,
-        "volume": 535,
-        "ma5": 30.52,
-        "ma10": 34.09,
-        "k": 20.6,
-        "d": 21.4
-      },
-      {
-        "open": 33.35,
-        "high": 33.35,
-        "low": 30.5,
-        "close": 31.5,
-        "prevClose": 31.95,
-        "volume": 801,
-        "ma5": 30.82,
-        "ma10": 33.02,
-        "k": 24.3,
-        "d": 22.4
-      },
-      {
-        "open": 32.55,
-        "high": 34.65,
-        "low": 32.55,
-        "close": 33.8,
-        "prevClose": 31.5,
-        "volume": 925,
-        "ma5": 31.71,
-        "ma10": 32.55,
-        "k": 34.5,
-        "d": 26.4
-      },
-      {
-        "open": 32.65,
-        "high": 35.1,
-        "low": 31.8,
-        "close": 34.2,
-        "prevClose": 33.8,
-        "volume": 791,
-        "ma5": 32.1,
-        "ma10": 32.24,
-        "k": 46.9,
-        "d": 33.3
-      },
-      {
-        "open": 35.0,
-        "high": 35.3,
-        "low": 31.8,
-        "close": 32.45,
-        "prevClose": 34.2,
-        "volume": 589,
-        "ma5": 32.78,
-        "ma10": 31.79,
-        "k": 52.9,
-        "d": 39.8
-      }
-    ],
-    "k10d": [
-      {
-        "open": 36.9,
-        "high": 36.95,
-        "low": 33.3,
-        "close": 33.3,
-        "prevClose": 37.0,
-        "volume": 473,
-        "ma5": 37.67,
-        "ma10": 37.67,
-        "k": 27.3,
-        "d": 38.2
-      },
-      {
-        "open": 30.0,
-        "high": 30.25,
-        "low": 30.0,
-        "close": 30.0,
-        "prevClose": 33.3,
-        "volume": 205,
-        "ma5": 35.22,
-        "ma10": 37.2,
-        "k": 18.2,
-        "d": 31.5
-      },
-      {
-        "open": 28.5,
-        "high": 30.1,
-        "low": 27.2,
-        "close": 29.35,
-        "prevClose": 30.0,
-        "volume": 907,
-        "ma5": 33.39,
-        "ma10": 36.74,
-        "k": 16.1,
-        "d": 26.4
-      },
-      {
-        "open": 32.25,
-        "high": 32.25,
-        "low": 32.25,
-        "close": 32.25,
-        "prevClose": 29.35,
-        "volume": 51,
-        "ma5": 32.38,
-        "ma10": 36.21,
-        "k": 20.1,
-        "d": 24.3
-      },
-      {
-        "open": 31.05,
-        "high": 31.75,
-        "low": 29.05,
-        "close": 29.05,
-        "prevClose": 32.25,
-        "volume": 407,
-        "ma5": 30.79,
-        "ma10": 35.0,
-        "k": 16.9,
-        "d": 21.8
-      },
-      {
-        "open": 30.3,
-        "high": 31.95,
-        "low": 28.9,
-        "close": 31.95,
-        "prevClose": 29.05,
-        "volume": 535,
-        "ma5": 30.52,
-        "ma10": 34.09,
-        "k": 20.6,
-        "d": 21.4
-      },
-      {
-        "open": 33.35,
-        "high": 33.35,
-        "low": 30.5,
-        "close": 31.5,
-        "prevClose": 31.95,
-        "volume": 801,
-        "ma5": 30.82,
-        "ma10": 33.02,
-        "k": 24.3,
-        "d": 22.4
-      },
-      {
-        "open": 32.55,
-        "high": 34.65,
-        "low": 32.55,
-        "close": 33.8,
-        "prevClose": 31.5,
-        "volume": 925,
-        "ma5": 31.71,
-        "ma10": 32.55,
-        "k": 34.5,
-        "d": 26.4
-      },
-      {
-        "open": 32.65,
-        "high": 35.1,
-        "low": 31.8,
-        "close": 34.2,
-        "prevClose": 33.8,
-        "volume": 791,
-        "ma5": 32.1,
-        "ma10": 32.24,
-        "k": 46.9,
-        "d": 33.3
-      },
-      {
-        "open": 35.0,
-        "high": 35.3,
-        "low": 31.8,
-        "close": 32.45,
-        "prevClose": 34.2,
-        "volume": 589,
-        "ma5": 32.78,
-        "ma10": 31.79,
-        "k": 52.9,
-        "d": 39.8
-      }
-    ],
-    "k5d": [
-      {
-        "open": 30.3,
-        "high": 31.95,
-        "low": 28.9,
-        "close": 31.95,
-        "prevClose": 29.05,
-        "volume": 535,
-        "ma5": 30.52,
-        "ma10": 34.09,
-        "k": 20.6,
-        "d": 21.4
-      },
-      {
-        "open": 33.35,
-        "high": 33.35,
-        "low": 30.5,
-        "close": 31.5,
-        "prevClose": 31.95,
-        "volume": 801,
-        "ma5": 30.82,
-        "ma10": 33.02,
-        "k": 24.3,
-        "d": 22.4
-      },
-      {
-        "open": 32.55,
-        "high": 34.65,
-        "low": 32.55,
-        "close": 33.8,
-        "prevClose": 31.5,
-        "volume": 925,
-        "ma5": 31.71,
-        "ma10": 32.55,
-        "k": 34.5,
-        "d": 26.4
-      },
-      {
-        "open": 32.65,
-        "high": 35.1,
-        "low": 31.8,
-        "close": 34.2,
-        "prevClose": 33.8,
-        "volume": 791,
-        "ma5": 32.1,
-        "ma10": 32.24,
-        "k": 46.9,
-        "d": 33.3
-      },
-      {
-        "open": 35.0,
-        "high": 35.3,
-        "low": 31.8,
-        "close": 32.45,
-        "prevClose": 34.2,
-        "volume": 589,
-        "ma5": 32.78,
-        "ma10": 31.79,
-        "k": 52.9,
-        "d": 39.8
-      }
-    ],
-    "symbol": "3597.TWO",
     "isDisposed": false
   },
   {
@@ -122140,13 +118818,18 @@ const STOCK_DATABASE = [
     "code": "2464",
     "name": "盟立",
     "categories": [
-      "TurnoverRate"
+      "TurnoverRate",
+      "ForeignBuy1D",
+      "MajorBuy1D",
+      "MajorBuy3D",
+      "ForeignBuy",
+      "MajorBuy"
     ],
     "price": 170.5,
     "prevClose": 163.0,
     "open": 173.0,
     "high": 179.0,
-    "low": 169.0,
+    "low": 169.5,
     "volume": 23334,
     "ma5": 151.8,
     "ma10": 140.6,
@@ -122294,7 +118977,7 @@ const STOCK_DATABASE = [
       {
         "open": 173.0,
         "high": 179.0,
-        "low": 169.0,
+        "low": 169.5,
         "close": 170.5,
         "prevClose": 163.0,
         "volume": 23334,
@@ -122416,7 +119099,7 @@ const STOCK_DATABASE = [
       {
         "open": 173.0,
         "high": 179.0,
-        "low": 169.0,
+        "low": 169.5,
         "close": 170.5,
         "prevClose": 163.0,
         "volume": 23334,
@@ -122478,7 +119161,7 @@ const STOCK_DATABASE = [
       {
         "open": 173.0,
         "high": 179.0,
-        "low": 169.0,
+        "low": 169.5,
         "close": 170.5,
         "prevClose": 163.0,
         "volume": 23334,
@@ -122850,7 +119533,10 @@ const STOCK_DATABASE = [
     "code": "6456",
     "name": "GIS-KY",
     "categories": [
-      "TurnoverRate"
+      "TurnoverRate",
+      "MajorBuy1D",
+      "MajorBuy3D",
+      "MajorBuy"
     ],
     "price": 70.0,
     "prevClose": 69.2,
@@ -124625,7 +121311,9 @@ const STOCK_DATABASE = [
     "code": "6609",
     "name": "瀧澤科",
     "categories": [
-      "TurnoverRate"
+      "TurnoverRate",
+      "MajorBuy1D",
+      "MajorBuy"
     ],
     "price": 46.2,
     "prevClose": 42.0,
@@ -124974,6 +121662,6063 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "6609.TWO",
+    "isDisposed": false
+  },
+  {
+    "code": "3086",
+    "name": "華義*",
+    "categories": [
+      "Top100"
+    ],
+    "price": 18.05,
+    "prevClose": 18.1,
+    "open": 18.4,
+    "high": 18.45,
+    "low": 17.5,
+    "volume": 100,
+    "ma5": 17.48,
+    "ma10": 17.42,
+    "ma20": 19.23,
+    "ma60": 24.76,
+    "vMa5": 66,
+    "vMa10": 117,
+    "maxVol10d": 280,
+    "hasVolumeBurst": true,
+    "high5d": 18.45,
+    "high10d": 21.05,
+    "high20d": 23.7,
+    "low5d": 16.8,
+    "low10d": 15.75,
+    "low20d": 15.75,
+    "sparkline": [
+      18.85,
+      17.0,
+      16.25,
+      17.85,
+      16.9,
+      17.3,
+      16.8,
+      17.15,
+      18.1,
+      18.05
+    ],
+    "kd": {
+      "k": 48.5,
+      "d": 32.0,
+      "prevK": 30.2,
+      "prevD": 23.8,
+      "h8": 18.35,
+      "l8": 15.75
+    },
+    "history10d": [
+      {
+        "open": 20.9,
+        "high": 21.05,
+        "low": 18.85,
+        "close": 18.85,
+        "prevClose": 20.9,
+        "volume": 280,
+        "ma5": 19.6,
+        "ma10": 20.59,
+        "k": 18.9,
+        "d": 15.9
+      },
+      {
+        "open": 17.0,
+        "high": 17.2,
+        "low": 17.0,
+        "close": 17.0,
+        "prevClose": 18.85,
+        "volume": 219,
+        "ma5": 18.9,
+        "ma10": 19.99,
+        "k": 12.6,
+        "d": 14.8
+      },
+      {
+        "open": 17.1,
+        "high": 17.1,
+        "low": 15.75,
+        "close": 16.25,
+        "prevClose": 17.0,
+        "volume": 48,
+        "ma5": 18.4,
+        "ma10": 19.38,
+        "k": 11.1,
+        "d": 13.6
+      },
+      {
+        "open": 17.6,
+        "high": 17.85,
+        "low": 17.45,
+        "close": 17.85,
+        "prevClose": 16.25,
+        "volume": 214,
+        "ma5": 18.17,
+        "ma10": 19.0,
+        "k": 18.7,
+        "d": 15.3
+      },
+      {
+        "open": 17.0,
+        "high": 17.6,
+        "low": 16.25,
+        "close": 16.9,
+        "prevClose": 17.85,
+        "volume": 82,
+        "ma5": 17.37,
+        "ma10": 18.64,
+        "k": 18.6,
+        "d": 16.4
+      },
+      {
+        "open": 16.9,
+        "high": 17.6,
+        "low": 16.9,
+        "close": 17.3,
+        "prevClose": 16.9,
+        "volume": 61,
+        "ma5": 17.06,
+        "ma10": 18.33,
+        "k": 22.2,
+        "d": 18.3
+      },
+      {
+        "open": 17.3,
+        "high": 17.3,
+        "low": 16.8,
+        "close": 16.8,
+        "prevClose": 17.3,
+        "volume": 34,
+        "ma5": 17.02,
+        "ma10": 17.96,
+        "k": 21.4,
+        "d": 19.4
+      },
+      {
+        "open": 18.0,
+        "high": 18.0,
+        "low": 17.05,
+        "close": 17.15,
+        "prevClose": 16.8,
+        "volume": 64,
+        "ma5": 17.2,
+        "ma10": 17.8,
+        "k": 23.1,
+        "d": 20.6
+      },
+      {
+        "open": 17.3,
+        "high": 18.35,
+        "low": 17.2,
+        "close": 18.1,
+        "prevClose": 17.15,
+        "volume": 70,
+        "ma5": 17.25,
+        "ma10": 17.71,
+        "k": 30.2,
+        "d": 23.8
+      },
+      {
+        "open": 18.4,
+        "high": 18.45,
+        "low": 17.5,
+        "close": 18.05,
+        "prevClose": 18.1,
+        "volume": 100,
+        "ma5": 17.48,
+        "ma10": 17.42,
+        "k": 48.5,
+        "d": 32.0
+      }
+    ],
+    "k10d": [
+      {
+        "open": 20.9,
+        "high": 21.05,
+        "low": 18.85,
+        "close": 18.85,
+        "prevClose": 20.9,
+        "volume": 280,
+        "ma5": 19.6,
+        "ma10": 20.59,
+        "k": 18.9,
+        "d": 15.9
+      },
+      {
+        "open": 17.0,
+        "high": 17.2,
+        "low": 17.0,
+        "close": 17.0,
+        "prevClose": 18.85,
+        "volume": 219,
+        "ma5": 18.9,
+        "ma10": 19.99,
+        "k": 12.6,
+        "d": 14.8
+      },
+      {
+        "open": 17.1,
+        "high": 17.1,
+        "low": 15.75,
+        "close": 16.25,
+        "prevClose": 17.0,
+        "volume": 48,
+        "ma5": 18.4,
+        "ma10": 19.38,
+        "k": 11.1,
+        "d": 13.6
+      },
+      {
+        "open": 17.6,
+        "high": 17.85,
+        "low": 17.45,
+        "close": 17.85,
+        "prevClose": 16.25,
+        "volume": 214,
+        "ma5": 18.17,
+        "ma10": 19.0,
+        "k": 18.7,
+        "d": 15.3
+      },
+      {
+        "open": 17.0,
+        "high": 17.6,
+        "low": 16.25,
+        "close": 16.9,
+        "prevClose": 17.85,
+        "volume": 82,
+        "ma5": 17.37,
+        "ma10": 18.64,
+        "k": 18.6,
+        "d": 16.4
+      },
+      {
+        "open": 16.9,
+        "high": 17.6,
+        "low": 16.9,
+        "close": 17.3,
+        "prevClose": 16.9,
+        "volume": 61,
+        "ma5": 17.06,
+        "ma10": 18.33,
+        "k": 22.2,
+        "d": 18.3
+      },
+      {
+        "open": 17.3,
+        "high": 17.3,
+        "low": 16.8,
+        "close": 16.8,
+        "prevClose": 17.3,
+        "volume": 34,
+        "ma5": 17.02,
+        "ma10": 17.96,
+        "k": 21.4,
+        "d": 19.4
+      },
+      {
+        "open": 18.0,
+        "high": 18.0,
+        "low": 17.05,
+        "close": 17.15,
+        "prevClose": 16.8,
+        "volume": 64,
+        "ma5": 17.2,
+        "ma10": 17.8,
+        "k": 23.1,
+        "d": 20.6
+      },
+      {
+        "open": 17.3,
+        "high": 18.35,
+        "low": 17.2,
+        "close": 18.1,
+        "prevClose": 17.15,
+        "volume": 70,
+        "ma5": 17.25,
+        "ma10": 17.71,
+        "k": 30.2,
+        "d": 23.8
+      },
+      {
+        "open": 18.4,
+        "high": 18.45,
+        "low": 17.5,
+        "close": 18.05,
+        "prevClose": 18.1,
+        "volume": 100,
+        "ma5": 17.48,
+        "ma10": 17.42,
+        "k": 48.5,
+        "d": 32.0
+      }
+    ],
+    "k5d": [
+      {
+        "open": 16.9,
+        "high": 17.6,
+        "low": 16.9,
+        "close": 17.3,
+        "prevClose": 16.9,
+        "volume": 61,
+        "ma5": 17.06,
+        "ma10": 18.33,
+        "k": 22.2,
+        "d": 18.3
+      },
+      {
+        "open": 17.3,
+        "high": 17.3,
+        "low": 16.8,
+        "close": 16.8,
+        "prevClose": 17.3,
+        "volume": 34,
+        "ma5": 17.02,
+        "ma10": 17.96,
+        "k": 21.4,
+        "d": 19.4
+      },
+      {
+        "open": 18.0,
+        "high": 18.0,
+        "low": 17.05,
+        "close": 17.15,
+        "prevClose": 16.8,
+        "volume": 64,
+        "ma5": 17.2,
+        "ma10": 17.8,
+        "k": 23.1,
+        "d": 20.6
+      },
+      {
+        "open": 17.3,
+        "high": 18.35,
+        "low": 17.2,
+        "close": 18.1,
+        "prevClose": 17.15,
+        "volume": 70,
+        "ma5": 17.25,
+        "ma10": 17.71,
+        "k": 30.2,
+        "d": 23.8
+      },
+      {
+        "open": 18.4,
+        "high": 18.45,
+        "low": 17.5,
+        "close": 18.05,
+        "prevClose": 18.1,
+        "volume": 100,
+        "ma5": 17.48,
+        "ma10": 17.42,
+        "k": 48.5,
+        "d": 32.0
+      }
+    ],
+    "symbol": "3086.TWO",
+    "isDisposed": false
+  },
+  {
+    "code": "1808",
+    "name": "潤隆",
+    "categories": [
+      "ForeignBuy1D",
+      "ForeignBuy3D",
+      "MajorBuy1D",
+      "ForeignBuy",
+      "MajorBuy"
+    ],
+    "price": 43.55,
+    "prevClose": 41.85,
+    "open": 41.5,
+    "high": 43.55,
+    "low": 40.85,
+    "volume": 5325,
+    "ma5": 39.42,
+    "ma10": 37.88,
+    "ma20": 38.43,
+    "ma60": 41.2,
+    "vMa5": 3587,
+    "vMa10": 2218,
+    "maxVol10d": 5325,
+    "hasVolumeBurst": true,
+    "high5d": 43.55,
+    "high10d": 43.55,
+    "high20d": 43.55,
+    "low5d": 33.35,
+    "low10d": 32.5,
+    "low20d": 32.5,
+    "sparkline": [
+      38.75,
+      38.75,
+      34.85,
+      36.05,
+      33.35,
+      35.7,
+      36.5,
+      39.5,
+      41.85,
+      43.55
+    ],
+    "kd": {
+      "k": 83.2,
+      "d": 63.0,
+      "prevK": 74.9,
+      "prevD": 52.9,
+      "h8": 41.85,
+      "l8": 32.5
+    },
+    "history10d": [
+      {
+        "open": 38.75,
+        "high": 38.75,
+        "low": 38.75,
+        "close": 38.75,
+        "prevClose": 38.75,
+        "volume": 0,
+        "ma5": 38.75,
+        "ma10": 38.77,
+        "k": 15.3,
+        "d": 10.2
+      },
+      {
+        "open": 38.75,
+        "high": 38.75,
+        "low": 38.75,
+        "close": 38.75,
+        "prevClose": 38.75,
+        "volume": 0,
+        "ma5": 38.75,
+        "ma10": 38.74,
+        "k": 23.5,
+        "d": 14.6
+      },
+      {
+        "open": 34.95,
+        "high": 35.25,
+        "low": 33.9,
+        "close": 34.85,
+        "prevClose": 38.75,
+        "volume": 1630,
+        "ma5": 37.97,
+        "ma10": 38.35,
+        "k": 21.8,
+        "d": 17.0
+      },
+      {
+        "open": 35.85,
+        "high": 37.8,
+        "low": 35.85,
+        "close": 36.05,
+        "prevClose": 34.85,
+        "volume": 1426,
+        "ma5": 37.43,
+        "ma10": 38.09,
+        "k": 29.3,
+        "d": 21.1
+      },
+      {
+        "open": 34.5,
+        "high": 35.25,
+        "low": 32.5,
+        "close": 33.35,
+        "prevClose": 36.05,
+        "volume": 1188,
+        "ma5": 36.35,
+        "ma10": 37.55,
+        "k": 24.1,
+        "d": 22.1
+      },
+      {
+        "open": 34.85,
+        "high": 35.95,
+        "low": 33.35,
+        "close": 35.7,
+        "prevClose": 33.35,
+        "volume": 1104,
+        "ma5": 35.74,
+        "ma10": 37.24,
+        "k": 33.1,
+        "d": 25.8
+      },
+      {
+        "open": 35.7,
+        "high": 37.25,
+        "low": 35.35,
+        "close": 36.5,
+        "prevClose": 35.7,
+        "volume": 1339,
+        "ma5": 35.29,
+        "ma10": 37.02,
+        "k": 43.4,
+        "d": 31.7
+      },
+      {
+        "open": 36.5,
+        "high": 39.5,
+        "low": 35.5,
+        "close": 39.5,
+        "prevClose": 36.5,
+        "volume": 4905,
+        "ma5": 36.22,
+        "ma10": 37.09,
+        "k": 62.3,
+        "d": 41.9
+      },
+      {
+        "open": 38.3,
+        "high": 41.85,
+        "low": 38.1,
+        "close": 41.85,
+        "prevClose": 39.5,
+        "volume": 5260,
+        "ma5": 37.38,
+        "ma10": 37.4,
+        "k": 74.9,
+        "d": 52.9
+      },
+      {
+        "open": 41.5,
+        "high": 43.55,
+        "low": 40.85,
+        "close": 43.55,
+        "prevClose": 41.85,
+        "volume": 5325,
+        "ma5": 39.42,
+        "ma10": 37.88,
+        "k": 83.2,
+        "d": 63.0
+      }
+    ],
+    "k10d": [
+      {
+        "open": 38.75,
+        "high": 38.75,
+        "low": 38.75,
+        "close": 38.75,
+        "prevClose": 38.75,
+        "volume": 0,
+        "ma5": 38.75,
+        "ma10": 38.77,
+        "k": 15.3,
+        "d": 10.2
+      },
+      {
+        "open": 38.75,
+        "high": 38.75,
+        "low": 38.75,
+        "close": 38.75,
+        "prevClose": 38.75,
+        "volume": 0,
+        "ma5": 38.75,
+        "ma10": 38.74,
+        "k": 23.5,
+        "d": 14.6
+      },
+      {
+        "open": 34.95,
+        "high": 35.25,
+        "low": 33.9,
+        "close": 34.85,
+        "prevClose": 38.75,
+        "volume": 1630,
+        "ma5": 37.97,
+        "ma10": 38.35,
+        "k": 21.8,
+        "d": 17.0
+      },
+      {
+        "open": 35.85,
+        "high": 37.8,
+        "low": 35.85,
+        "close": 36.05,
+        "prevClose": 34.85,
+        "volume": 1426,
+        "ma5": 37.43,
+        "ma10": 38.09,
+        "k": 29.3,
+        "d": 21.1
+      },
+      {
+        "open": 34.5,
+        "high": 35.25,
+        "low": 32.5,
+        "close": 33.35,
+        "prevClose": 36.05,
+        "volume": 1188,
+        "ma5": 36.35,
+        "ma10": 37.55,
+        "k": 24.1,
+        "d": 22.1
+      },
+      {
+        "open": 34.85,
+        "high": 35.95,
+        "low": 33.35,
+        "close": 35.7,
+        "prevClose": 33.35,
+        "volume": 1104,
+        "ma5": 35.74,
+        "ma10": 37.24,
+        "k": 33.1,
+        "d": 25.8
+      },
+      {
+        "open": 35.7,
+        "high": 37.25,
+        "low": 35.35,
+        "close": 36.5,
+        "prevClose": 35.7,
+        "volume": 1339,
+        "ma5": 35.29,
+        "ma10": 37.02,
+        "k": 43.4,
+        "d": 31.7
+      },
+      {
+        "open": 36.5,
+        "high": 39.5,
+        "low": 35.5,
+        "close": 39.5,
+        "prevClose": 36.5,
+        "volume": 4905,
+        "ma5": 36.22,
+        "ma10": 37.09,
+        "k": 62.3,
+        "d": 41.9
+      },
+      {
+        "open": 38.3,
+        "high": 41.85,
+        "low": 38.1,
+        "close": 41.85,
+        "prevClose": 39.5,
+        "volume": 5260,
+        "ma5": 37.38,
+        "ma10": 37.4,
+        "k": 74.9,
+        "d": 52.9
+      },
+      {
+        "open": 41.5,
+        "high": 43.55,
+        "low": 40.85,
+        "close": 43.55,
+        "prevClose": 41.85,
+        "volume": 5325,
+        "ma5": 39.42,
+        "ma10": 37.88,
+        "k": 83.2,
+        "d": 63.0
+      }
+    ],
+    "k5d": [
+      {
+        "open": 34.85,
+        "high": 35.95,
+        "low": 33.35,
+        "close": 35.7,
+        "prevClose": 33.35,
+        "volume": 1104,
+        "ma5": 35.74,
+        "ma10": 37.24,
+        "k": 33.1,
+        "d": 25.8
+      },
+      {
+        "open": 35.7,
+        "high": 37.25,
+        "low": 35.35,
+        "close": 36.5,
+        "prevClose": 35.7,
+        "volume": 1339,
+        "ma5": 35.29,
+        "ma10": 37.02,
+        "k": 43.4,
+        "d": 31.7
+      },
+      {
+        "open": 36.5,
+        "high": 39.5,
+        "low": 35.5,
+        "close": 39.5,
+        "prevClose": 36.5,
+        "volume": 4905,
+        "ma5": 36.22,
+        "ma10": 37.09,
+        "k": 62.3,
+        "d": 41.9
+      },
+      {
+        "open": 38.3,
+        "high": 41.85,
+        "low": 38.1,
+        "close": 41.85,
+        "prevClose": 39.5,
+        "volume": 5260,
+        "ma5": 37.38,
+        "ma10": 37.4,
+        "k": 74.9,
+        "d": 52.9
+      },
+      {
+        "open": 41.5,
+        "high": 43.55,
+        "low": 40.85,
+        "close": 43.55,
+        "prevClose": 41.85,
+        "volume": 5325,
+        "ma5": 39.42,
+        "ma10": 37.88,
+        "k": 83.2,
+        "d": 63.0
+      }
+    ],
+    "symbol": "1808.TW",
+    "isDisposed": false
+  },
+  {
+    "code": "6282",
+    "name": "康舒",
+    "categories": [
+      "MajorBuy1D",
+      "MajorBuy3D",
+      "MajorBuy"
+    ],
+    "price": 38.1,
+    "prevClose": 34.65,
+    "open": 38.1,
+    "high": 38.1,
+    "low": 38.1,
+    "volume": 4759,
+    "ma5": 32.67,
+    "ma10": 30.46,
+    "ma20": 32.01,
+    "ma60": 39.0,
+    "vMa5": 3125,
+    "vMa10": 3969,
+    "maxVol10d": 7149,
+    "hasVolumeBurst": true,
+    "high5d": 38.1,
+    "high10d": 38.1,
+    "high20d": 38.1,
+    "low5d": 28.5,
+    "low10d": 25.05,
+    "low20d": 25.05,
+    "sparkline": [
+      29.0,
+      26.6,
+      27.55,
+      30.3,
+      27.85,
+      29.6,
+      29.5,
+      31.5,
+      34.65,
+      38.1
+    ],
+    "kd": {
+      "k": 81.7,
+      "d": 61.2,
+      "prevK": 72.6,
+      "prevD": 51.0,
+      "h8": 34.65,
+      "l8": 25.05
+    },
+    "history10d": [
+      {
+        "open": 31.1,
+        "high": 31.6,
+        "low": 28.85,
+        "close": 29.0,
+        "prevClose": 31.35,
+        "volume": 6453,
+        "ma5": 31.57,
+        "ma10": 32.98,
+        "k": 14.6,
+        "d": 20.9
+      },
+      {
+        "open": 28.0,
+        "high": 28.0,
+        "low": 26.4,
+        "close": 26.6,
+        "prevClose": 29.0,
+        "volume": 7149,
+        "ma5": 30.0,
+        "ma10": 32.4,
+        "k": 10.3,
+        "d": 17.4
+      },
+      {
+        "open": 25.05,
+        "high": 27.7,
+        "low": 25.05,
+        "close": 27.55,
+        "prevClose": 26.6,
+        "volume": 5502,
+        "ma5": 29.14,
+        "ma10": 31.6,
+        "k": 14.2,
+        "d": 16.3
+      },
+      {
+        "open": 30.3,
+        "high": 30.3,
+        "low": 30.3,
+        "close": 30.3,
+        "prevClose": 27.55,
+        "volume": 1173,
+        "ma5": 28.96,
+        "ma10": 31.11,
+        "k": 24.8,
+        "d": 19.1
+      },
+      {
+        "open": 29.8,
+        "high": 29.8,
+        "low": 27.35,
+        "close": 27.85,
+        "prevClose": 30.3,
+        "volume": 3788,
+        "ma5": 28.26,
+        "ma10": 30.4,
+        "k": 25.9,
+        "d": 21.4
+      },
+      {
+        "open": 28.5,
+        "high": 29.75,
+        "low": 28.5,
+        "close": 29.6,
+        "prevClose": 27.85,
+        "volume": 2927,
+        "ma5": 28.38,
+        "ma10": 29.98,
+        "k": 32.8,
+        "d": 25.2
+      },
+      {
+        "open": 29.8,
+        "high": 30.15,
+        "low": 29.4,
+        "close": 29.5,
+        "prevClose": 29.6,
+        "volume": 2272,
+        "ma5": 28.96,
+        "ma10": 29.48,
+        "k": 41.9,
+        "d": 30.8
+      },
+      {
+        "open": 30.3,
+        "high": 31.5,
+        "low": 30.2,
+        "close": 31.5,
+        "prevClose": 29.5,
+        "volume": 3230,
+        "ma5": 29.75,
+        "ma10": 29.45,
+        "k": 58.9,
+        "d": 40.2
+      },
+      {
+        "open": 34.65,
+        "high": 34.65,
+        "low": 34.65,
+        "close": 34.65,
+        "prevClose": 31.5,
+        "volume": 2435,
+        "ma5": 30.62,
+        "ma10": 29.79,
+        "k": 72.6,
+        "d": 51.0
+      },
+      {
+        "open": 38.1,
+        "high": 38.1,
+        "low": 38.1,
+        "close": 38.1,
+        "prevClose": 34.65,
+        "volume": 4759,
+        "ma5": 32.67,
+        "ma10": 30.46,
+        "k": 81.7,
+        "d": 61.2
+      }
+    ],
+    "k10d": [
+      {
+        "open": 31.1,
+        "high": 31.6,
+        "low": 28.85,
+        "close": 29.0,
+        "prevClose": 31.35,
+        "volume": 6453,
+        "ma5": 31.57,
+        "ma10": 32.98,
+        "k": 14.6,
+        "d": 20.9
+      },
+      {
+        "open": 28.0,
+        "high": 28.0,
+        "low": 26.4,
+        "close": 26.6,
+        "prevClose": 29.0,
+        "volume": 7149,
+        "ma5": 30.0,
+        "ma10": 32.4,
+        "k": 10.3,
+        "d": 17.4
+      },
+      {
+        "open": 25.05,
+        "high": 27.7,
+        "low": 25.05,
+        "close": 27.55,
+        "prevClose": 26.6,
+        "volume": 5502,
+        "ma5": 29.14,
+        "ma10": 31.6,
+        "k": 14.2,
+        "d": 16.3
+      },
+      {
+        "open": 30.3,
+        "high": 30.3,
+        "low": 30.3,
+        "close": 30.3,
+        "prevClose": 27.55,
+        "volume": 1173,
+        "ma5": 28.96,
+        "ma10": 31.11,
+        "k": 24.8,
+        "d": 19.1
+      },
+      {
+        "open": 29.8,
+        "high": 29.8,
+        "low": 27.35,
+        "close": 27.85,
+        "prevClose": 30.3,
+        "volume": 3788,
+        "ma5": 28.26,
+        "ma10": 30.4,
+        "k": 25.9,
+        "d": 21.4
+      },
+      {
+        "open": 28.5,
+        "high": 29.75,
+        "low": 28.5,
+        "close": 29.6,
+        "prevClose": 27.85,
+        "volume": 2927,
+        "ma5": 28.38,
+        "ma10": 29.98,
+        "k": 32.8,
+        "d": 25.2
+      },
+      {
+        "open": 29.8,
+        "high": 30.15,
+        "low": 29.4,
+        "close": 29.5,
+        "prevClose": 29.6,
+        "volume": 2272,
+        "ma5": 28.96,
+        "ma10": 29.48,
+        "k": 41.9,
+        "d": 30.8
+      },
+      {
+        "open": 30.3,
+        "high": 31.5,
+        "low": 30.2,
+        "close": 31.5,
+        "prevClose": 29.5,
+        "volume": 3230,
+        "ma5": 29.75,
+        "ma10": 29.45,
+        "k": 58.9,
+        "d": 40.2
+      },
+      {
+        "open": 34.65,
+        "high": 34.65,
+        "low": 34.65,
+        "close": 34.65,
+        "prevClose": 31.5,
+        "volume": 2435,
+        "ma5": 30.62,
+        "ma10": 29.79,
+        "k": 72.6,
+        "d": 51.0
+      },
+      {
+        "open": 38.1,
+        "high": 38.1,
+        "low": 38.1,
+        "close": 38.1,
+        "prevClose": 34.65,
+        "volume": 4759,
+        "ma5": 32.67,
+        "ma10": 30.46,
+        "k": 81.7,
+        "d": 61.2
+      }
+    ],
+    "k5d": [
+      {
+        "open": 28.5,
+        "high": 29.75,
+        "low": 28.5,
+        "close": 29.6,
+        "prevClose": 27.85,
+        "volume": 2927,
+        "ma5": 28.38,
+        "ma10": 29.98,
+        "k": 32.8,
+        "d": 25.2
+      },
+      {
+        "open": 29.8,
+        "high": 30.15,
+        "low": 29.4,
+        "close": 29.5,
+        "prevClose": 29.6,
+        "volume": 2272,
+        "ma5": 28.96,
+        "ma10": 29.48,
+        "k": 41.9,
+        "d": 30.8
+      },
+      {
+        "open": 30.3,
+        "high": 31.5,
+        "low": 30.2,
+        "close": 31.5,
+        "prevClose": 29.5,
+        "volume": 3230,
+        "ma5": 29.75,
+        "ma10": 29.45,
+        "k": 58.9,
+        "d": 40.2
+      },
+      {
+        "open": 34.65,
+        "high": 34.65,
+        "low": 34.65,
+        "close": 34.65,
+        "prevClose": 31.5,
+        "volume": 2435,
+        "ma5": 30.62,
+        "ma10": 29.79,
+        "k": 72.6,
+        "d": 51.0
+      },
+      {
+        "open": 38.1,
+        "high": 38.1,
+        "low": 38.1,
+        "close": 38.1,
+        "prevClose": 34.65,
+        "volume": 4759,
+        "ma5": 32.67,
+        "ma10": 30.46,
+        "k": 81.7,
+        "d": 61.2
+      }
+    ],
+    "symbol": "6282.TW",
+    "isDisposed": false
+  },
+  {
+    "code": "4576",
+    "name": "大銀微系統",
+    "categories": [
+      "MajorBuy1D",
+      "MajorBuy"
+    ],
+    "price": 223.0,
+    "prevClose": 210.0,
+    "open": 219.0,
+    "high": 231.0,
+    "low": 216.0,
+    "volume": 6633,
+    "ma5": 194.9,
+    "ma10": 178.95,
+    "ma20": 182.38,
+    "ma60": 210.65,
+    "vMa5": 2641,
+    "vMa10": 1956,
+    "maxVol10d": 6633,
+    "hasVolumeBurst": true,
+    "high5d": 231.0,
+    "high10d": 231.0,
+    "high20d": 231.0,
+    "low5d": 169.5,
+    "low10d": 141.0,
+    "low20d": 141.0,
+    "sparkline": [
+      161.0,
+      147.5,
+      162.0,
+      178.0,
+      166.5,
+      176.5,
+      174.0,
+      191.0,
+      210.0,
+      223.0
+    ],
+    "kd": {
+      "k": 82.7,
+      "d": 67.0,
+      "prevK": 78.4,
+      "prevD": 59.2,
+      "h8": 210.0,
+      "l8": 141.0
+    },
+    "history10d": [
+      {
+        "open": 178.5,
+        "high": 178.5,
+        "low": 159.5,
+        "close": 161.0,
+        "prevClose": 177.0,
+        "volume": 1587,
+        "ma5": 180.8,
+        "ma10": 184.15,
+        "k": 30.1,
+        "d": 41.9
+      },
+      {
+        "open": 154.0,
+        "high": 155.0,
+        "low": 145.5,
+        "close": 147.5,
+        "prevClose": 161.0,
+        "volume": 1521,
+        "ma5": 170.0,
+        "ma10": 182.2,
+        "k": 21.0,
+        "d": 35.0
+      },
+      {
+        "open": 147.5,
+        "high": 162.0,
+        "low": 141.0,
+        "close": 162.0,
+        "prevClose": 147.5,
+        "volume": 1806,
+        "ma5": 165.2,
+        "ma10": 180.55,
+        "k": 23.5,
+        "d": 31.2
+      },
+      {
+        "open": 178.0,
+        "high": 178.0,
+        "low": 178.0,
+        "close": 178.0,
+        "prevClose": 162.0,
+        "volume": 153,
+        "ma5": 165.1,
+        "ma10": 179.95,
+        "k": 32.5,
+        "d": 31.6
+      },
+      {
+        "open": 169.5,
+        "high": 176.5,
+        "low": 160.5,
+        "close": 166.5,
+        "prevClose": 178.0,
+        "volume": 1291,
+        "ma5": 163.0,
+        "ma10": 177.15,
+        "k": 33.2,
+        "d": 32.1
+      },
+      {
+        "open": 170.0,
+        "high": 177.0,
+        "low": 169.5,
+        "close": 176.5,
+        "prevClose": 166.5,
+        "volume": 1122,
+        "ma5": 166.1,
+        "ma10": 173.45,
+        "k": 40.9,
+        "d": 35.1
+      },
+      {
+        "open": 176.0,
+        "high": 180.0,
+        "low": 172.5,
+        "close": 174.0,
+        "prevClose": 176.5,
+        "volume": 587,
+        "ma5": 171.4,
+        "ma10": 170.7,
+        "k": 51.5,
+        "d": 40.5
+      },
+      {
+        "open": 176.0,
+        "high": 191.0,
+        "low": 176.0,
+        "close": 191.0,
+        "prevClose": 174.0,
+        "volume": 1554,
+        "ma5": 177.2,
+        "ma10": 171.2,
+        "k": 67.6,
+        "d": 49.6
+      },
+      {
+        "open": 192.5,
+        "high": 210.0,
+        "low": 192.0,
+        "close": 210.0,
+        "prevClose": 191.0,
+        "volume": 3309,
+        "ma5": 183.6,
+        "ma10": 174.35,
+        "k": 78.4,
+        "d": 59.2
+      },
+      {
+        "open": 219.0,
+        "high": 231.0,
+        "low": 216.0,
+        "close": 223.0,
+        "prevClose": 210.0,
+        "volume": 6633,
+        "ma5": 194.9,
+        "ma10": 178.95,
+        "k": 82.7,
+        "d": 67.0
+      }
+    ],
+    "k10d": [
+      {
+        "open": 178.5,
+        "high": 178.5,
+        "low": 159.5,
+        "close": 161.0,
+        "prevClose": 177.0,
+        "volume": 1587,
+        "ma5": 180.8,
+        "ma10": 184.15,
+        "k": 30.1,
+        "d": 41.9
+      },
+      {
+        "open": 154.0,
+        "high": 155.0,
+        "low": 145.5,
+        "close": 147.5,
+        "prevClose": 161.0,
+        "volume": 1521,
+        "ma5": 170.0,
+        "ma10": 182.2,
+        "k": 21.0,
+        "d": 35.0
+      },
+      {
+        "open": 147.5,
+        "high": 162.0,
+        "low": 141.0,
+        "close": 162.0,
+        "prevClose": 147.5,
+        "volume": 1806,
+        "ma5": 165.2,
+        "ma10": 180.55,
+        "k": 23.5,
+        "d": 31.2
+      },
+      {
+        "open": 178.0,
+        "high": 178.0,
+        "low": 178.0,
+        "close": 178.0,
+        "prevClose": 162.0,
+        "volume": 153,
+        "ma5": 165.1,
+        "ma10": 179.95,
+        "k": 32.5,
+        "d": 31.6
+      },
+      {
+        "open": 169.5,
+        "high": 176.5,
+        "low": 160.5,
+        "close": 166.5,
+        "prevClose": 178.0,
+        "volume": 1291,
+        "ma5": 163.0,
+        "ma10": 177.15,
+        "k": 33.2,
+        "d": 32.1
+      },
+      {
+        "open": 170.0,
+        "high": 177.0,
+        "low": 169.5,
+        "close": 176.5,
+        "prevClose": 166.5,
+        "volume": 1122,
+        "ma5": 166.1,
+        "ma10": 173.45,
+        "k": 40.9,
+        "d": 35.1
+      },
+      {
+        "open": 176.0,
+        "high": 180.0,
+        "low": 172.5,
+        "close": 174.0,
+        "prevClose": 176.5,
+        "volume": 587,
+        "ma5": 171.4,
+        "ma10": 170.7,
+        "k": 51.5,
+        "d": 40.5
+      },
+      {
+        "open": 176.0,
+        "high": 191.0,
+        "low": 176.0,
+        "close": 191.0,
+        "prevClose": 174.0,
+        "volume": 1554,
+        "ma5": 177.2,
+        "ma10": 171.2,
+        "k": 67.6,
+        "d": 49.6
+      },
+      {
+        "open": 192.5,
+        "high": 210.0,
+        "low": 192.0,
+        "close": 210.0,
+        "prevClose": 191.0,
+        "volume": 3309,
+        "ma5": 183.6,
+        "ma10": 174.35,
+        "k": 78.4,
+        "d": 59.2
+      },
+      {
+        "open": 219.0,
+        "high": 231.0,
+        "low": 216.0,
+        "close": 223.0,
+        "prevClose": 210.0,
+        "volume": 6633,
+        "ma5": 194.9,
+        "ma10": 178.95,
+        "k": 82.7,
+        "d": 67.0
+      }
+    ],
+    "k5d": [
+      {
+        "open": 170.0,
+        "high": 177.0,
+        "low": 169.5,
+        "close": 176.5,
+        "prevClose": 166.5,
+        "volume": 1122,
+        "ma5": 166.1,
+        "ma10": 173.45,
+        "k": 40.9,
+        "d": 35.1
+      },
+      {
+        "open": 176.0,
+        "high": 180.0,
+        "low": 172.5,
+        "close": 174.0,
+        "prevClose": 176.5,
+        "volume": 587,
+        "ma5": 171.4,
+        "ma10": 170.7,
+        "k": 51.5,
+        "d": 40.5
+      },
+      {
+        "open": 176.0,
+        "high": 191.0,
+        "low": 176.0,
+        "close": 191.0,
+        "prevClose": 174.0,
+        "volume": 1554,
+        "ma5": 177.2,
+        "ma10": 171.2,
+        "k": 67.6,
+        "d": 49.6
+      },
+      {
+        "open": 192.5,
+        "high": 210.0,
+        "low": 192.0,
+        "close": 210.0,
+        "prevClose": 191.0,
+        "volume": 3309,
+        "ma5": 183.6,
+        "ma10": 174.35,
+        "k": 78.4,
+        "d": 59.2
+      },
+      {
+        "open": 219.0,
+        "high": 231.0,
+        "low": 216.0,
+        "close": 223.0,
+        "prevClose": 210.0,
+        "volume": 6633,
+        "ma5": 194.9,
+        "ma10": 178.95,
+        "k": 82.7,
+        "d": 67.0
+      }
+    ],
+    "symbol": "4576.TW",
+    "isDisposed": false
+  },
+  {
+    "code": "1477",
+    "name": "聚陽",
+    "categories": [
+      "MajorBuy1D",
+      "MajorBuy"
+    ],
+    "price": 249.0,
+    "prevClose": 243.5,
+    "open": 243.0,
+    "high": 251.0,
+    "low": 241.0,
+    "volume": 3917,
+    "ma5": 239.4,
+    "ma10": 231.05,
+    "ma20": 224.93,
+    "ma60": 208.37,
+    "vMa5": 3423,
+    "vMa10": 3029,
+    "maxVol10d": 4333,
+    "hasVolumeBurst": false,
+    "high5d": 251.0,
+    "high10d": 251.0,
+    "high20d": 251.0,
+    "low5d": 223.0,
+    "low10d": 216.5,
+    "low20d": 202.5,
+    "sparkline": [
+      224.0,
+      220.0,
+      221.5,
+      225.0,
+      223.0,
+      233.0,
+      235.0,
+      236.5,
+      243.5,
+      249.0
+    ],
+    "kd": {
+      "k": 86.9,
+      "d": 80.4,
+      "prevK": 83.2,
+      "prevD": 77.1,
+      "h8": 244.5,
+      "l8": 216.5
+    },
+    "history10d": [
+      {
+        "open": 224.0,
+        "high": 230.0,
+        "low": 222.0,
+        "close": 224.0,
+        "prevClose": 224.0,
+        "volume": 2904,
+        "ma5": 224.9,
+        "ma10": 219.75,
+        "k": 78.8,
+        "d": 79.3
+      },
+      {
+        "open": 222.5,
+        "high": 226.5,
+        "low": 219.0,
+        "close": 220.0,
+        "prevClose": 224.0,
+        "volume": 4333,
+        "ma5": 223.8,
+        "ma10": 220.45,
+        "k": 67.8,
+        "d": 75.5
+      },
+      {
+        "open": 220.0,
+        "high": 223.0,
+        "low": 216.5,
+        "close": 221.5,
+        "prevClose": 220.0,
+        "volume": 1833,
+        "ma5": 223.2,
+        "ma10": 221.0,
+        "k": 63.2,
+        "d": 71.4
+      },
+      {
+        "open": 229.0,
+        "high": 229.0,
+        "low": 222.5,
+        "close": 225.0,
+        "prevClose": 221.5,
+        "volume": 2966,
+        "ma5": 222.9,
+        "ma10": 221.95,
+        "k": 65.7,
+        "d": 69.5
+      },
+      {
+        "open": 223.0,
+        "high": 225.5,
+        "low": 219.0,
+        "close": 223.0,
+        "prevClose": 225.0,
+        "volume": 1142,
+        "ma5": 222.7,
+        "ma10": 222.95,
+        "k": 62.1,
+        "d": 67.0
+      },
+      {
+        "open": 223.0,
+        "high": 233.0,
+        "low": 223.0,
+        "close": 233.0,
+        "prevClose": 223.0,
+        "volume": 3030,
+        "ma5": 224.5,
+        "ma10": 224.7,
+        "k": 74.7,
+        "d": 69.6
+      },
+      {
+        "open": 233.0,
+        "high": 237.5,
+        "low": 230.0,
+        "close": 235.0,
+        "prevClose": 233.0,
+        "volume": 3763,
+        "ma5": 227.5,
+        "ma10": 225.65,
+        "k": 79.2,
+        "d": 72.8
+      },
+      {
+        "open": 238.0,
+        "high": 244.5,
+        "low": 234.0,
+        "close": 236.5,
+        "prevClose": 235.0,
+        "volume": 3956,
+        "ma5": 230.5,
+        "ma10": 226.85,
+        "k": 76.6,
+        "d": 74.1
+      },
+      {
+        "open": 235.0,
+        "high": 244.0,
+        "low": 232.0,
+        "close": 243.5,
+        "prevClose": 236.5,
+        "volume": 2449,
+        "ma5": 234.2,
+        "ma10": 228.55,
+        "k": 83.2,
+        "d": 77.1
+      },
+      {
+        "open": 243.0,
+        "high": 251.0,
+        "low": 241.0,
+        "close": 249.0,
+        "prevClose": 243.5,
+        "volume": 3917,
+        "ma5": 239.4,
+        "ma10": 231.05,
+        "k": 86.9,
+        "d": 80.4
+      }
+    ],
+    "k10d": [
+      {
+        "open": 224.0,
+        "high": 230.0,
+        "low": 222.0,
+        "close": 224.0,
+        "prevClose": 224.0,
+        "volume": 2904,
+        "ma5": 224.9,
+        "ma10": 219.75,
+        "k": 78.8,
+        "d": 79.3
+      },
+      {
+        "open": 222.5,
+        "high": 226.5,
+        "low": 219.0,
+        "close": 220.0,
+        "prevClose": 224.0,
+        "volume": 4333,
+        "ma5": 223.8,
+        "ma10": 220.45,
+        "k": 67.8,
+        "d": 75.5
+      },
+      {
+        "open": 220.0,
+        "high": 223.0,
+        "low": 216.5,
+        "close": 221.5,
+        "prevClose": 220.0,
+        "volume": 1833,
+        "ma5": 223.2,
+        "ma10": 221.0,
+        "k": 63.2,
+        "d": 71.4
+      },
+      {
+        "open": 229.0,
+        "high": 229.0,
+        "low": 222.5,
+        "close": 225.0,
+        "prevClose": 221.5,
+        "volume": 2966,
+        "ma5": 222.9,
+        "ma10": 221.95,
+        "k": 65.7,
+        "d": 69.5
+      },
+      {
+        "open": 223.0,
+        "high": 225.5,
+        "low": 219.0,
+        "close": 223.0,
+        "prevClose": 225.0,
+        "volume": 1142,
+        "ma5": 222.7,
+        "ma10": 222.95,
+        "k": 62.1,
+        "d": 67.0
+      },
+      {
+        "open": 223.0,
+        "high": 233.0,
+        "low": 223.0,
+        "close": 233.0,
+        "prevClose": 223.0,
+        "volume": 3030,
+        "ma5": 224.5,
+        "ma10": 224.7,
+        "k": 74.7,
+        "d": 69.6
+      },
+      {
+        "open": 233.0,
+        "high": 237.5,
+        "low": 230.0,
+        "close": 235.0,
+        "prevClose": 233.0,
+        "volume": 3763,
+        "ma5": 227.5,
+        "ma10": 225.65,
+        "k": 79.2,
+        "d": 72.8
+      },
+      {
+        "open": 238.0,
+        "high": 244.5,
+        "low": 234.0,
+        "close": 236.5,
+        "prevClose": 235.0,
+        "volume": 3956,
+        "ma5": 230.5,
+        "ma10": 226.85,
+        "k": 76.6,
+        "d": 74.1
+      },
+      {
+        "open": 235.0,
+        "high": 244.0,
+        "low": 232.0,
+        "close": 243.5,
+        "prevClose": 236.5,
+        "volume": 2449,
+        "ma5": 234.2,
+        "ma10": 228.55,
+        "k": 83.2,
+        "d": 77.1
+      },
+      {
+        "open": 243.0,
+        "high": 251.0,
+        "low": 241.0,
+        "close": 249.0,
+        "prevClose": 243.5,
+        "volume": 3917,
+        "ma5": 239.4,
+        "ma10": 231.05,
+        "k": 86.9,
+        "d": 80.4
+      }
+    ],
+    "k5d": [
+      {
+        "open": 223.0,
+        "high": 233.0,
+        "low": 223.0,
+        "close": 233.0,
+        "prevClose": 223.0,
+        "volume": 3030,
+        "ma5": 224.5,
+        "ma10": 224.7,
+        "k": 74.7,
+        "d": 69.6
+      },
+      {
+        "open": 233.0,
+        "high": 237.5,
+        "low": 230.0,
+        "close": 235.0,
+        "prevClose": 233.0,
+        "volume": 3763,
+        "ma5": 227.5,
+        "ma10": 225.65,
+        "k": 79.2,
+        "d": 72.8
+      },
+      {
+        "open": 238.0,
+        "high": 244.5,
+        "low": 234.0,
+        "close": 236.5,
+        "prevClose": 235.0,
+        "volume": 3956,
+        "ma5": 230.5,
+        "ma10": 226.85,
+        "k": 76.6,
+        "d": 74.1
+      },
+      {
+        "open": 235.0,
+        "high": 244.0,
+        "low": 232.0,
+        "close": 243.5,
+        "prevClose": 236.5,
+        "volume": 2449,
+        "ma5": 234.2,
+        "ma10": 228.55,
+        "k": 83.2,
+        "d": 77.1
+      },
+      {
+        "open": 243.0,
+        "high": 251.0,
+        "low": 241.0,
+        "close": 249.0,
+        "prevClose": 243.5,
+        "volume": 3917,
+        "ma5": 239.4,
+        "ma10": 231.05,
+        "k": 86.9,
+        "d": 80.4
+      }
+    ],
+    "symbol": "1477.TW",
+    "isDisposed": false
+  },
+  {
+    "code": "6156",
+    "name": "松上",
+    "categories": [
+      "MajorBuy1D",
+      "MajorBuy"
+    ],
+    "price": 21.05,
+    "prevClose": 20.75,
+    "open": 21.1,
+    "high": 21.55,
+    "low": 20.75,
+    "volume": 724,
+    "ma5": 20.33,
+    "ma10": 19.39,
+    "ma20": 20.07,
+    "ma60": 21.64,
+    "vMa5": 527,
+    "vMa10": 586,
+    "maxVol10d": 1196,
+    "hasVolumeBurst": true,
+    "high5d": 21.55,
+    "high10d": 21.55,
+    "high20d": 22.55,
+    "low5d": 18.5,
+    "low10d": 16.85,
+    "low20d": 16.85,
+    "sparkline": [
+      18.7,
+      17.1,
+      18.2,
+      19.85,
+      18.35,
+      20.1,
+      19.3,
+      20.45,
+      20.75,
+      21.05
+    ],
+    "kd": {
+      "k": 79.3,
+      "d": 65.1,
+      "prevK": 74.2,
+      "prevD": 58.0,
+      "h8": 21.2,
+      "l8": 16.85
+    },
+    "history10d": [
+      {
+        "open": 20.25,
+        "high": 20.25,
+        "low": 18.5,
+        "close": 18.7,
+        "prevClose": 20.15,
+        "volume": 768,
+        "ma5": 20.08,
+        "ma10": 20.59,
+        "k": 33.4,
+        "d": 44.3
+      },
+      {
+        "open": 18.1,
+        "high": 18.2,
+        "low": 17.0,
+        "close": 17.1,
+        "prevClose": 18.7,
+        "volume": 1196,
+        "ma5": 19.19,
+        "ma10": 20.36,
+        "k": 22.9,
+        "d": 37.2
+      },
+      {
+        "open": 16.85,
+        "high": 18.45,
+        "low": 16.85,
+        "close": 18.2,
+        "prevClose": 17.1,
+        "volume": 497,
+        "ma5": 18.82,
+        "ma10": 20.04,
+        "k": 23.2,
+        "d": 32.5
+      },
+      {
+        "open": 19.55,
+        "high": 19.85,
+        "low": 19.55,
+        "close": 19.85,
+        "prevClose": 18.2,
+        "volume": 388,
+        "ma5": 18.8,
+        "ma10": 19.9,
+        "k": 33.0,
+        "d": 32.7
+      },
+      {
+        "open": 19.1,
+        "high": 19.3,
+        "low": 18.2,
+        "close": 18.35,
+        "prevClose": 19.85,
+        "volume": 371,
+        "ma5": 18.44,
+        "ma10": 19.54,
+        "k": 31.7,
+        "d": 32.3
+      },
+      {
+        "open": 18.5,
+        "high": 20.15,
+        "low": 18.5,
+        "close": 20.1,
+        "prevClose": 18.35,
+        "volume": 726,
+        "ma5": 18.72,
+        "ma10": 19.4,
+        "k": 44.9,
+        "d": 36.5
+      },
+      {
+        "open": 20.1,
+        "high": 20.35,
+        "low": 19.25,
+        "close": 19.3,
+        "prevClose": 20.1,
+        "volume": 474,
+        "ma5": 19.16,
+        "ma10": 19.18,
+        "k": 51.7,
+        "d": 41.6
+      },
+      {
+        "open": 19.55,
+        "high": 20.45,
+        "low": 19.5,
+        "close": 20.45,
+        "prevClose": 19.3,
+        "volume": 361,
+        "ma5": 19.61,
+        "ma10": 19.22,
+        "k": 66.5,
+        "d": 49.9
+      },
+      {
+        "open": 20.5,
+        "high": 21.2,
+        "low": 20.4,
+        "close": 20.75,
+        "prevClose": 20.45,
+        "volume": 351,
+        "ma5": 19.79,
+        "ma10": 19.3,
+        "k": 74.2,
+        "d": 58.0
+      },
+      {
+        "open": 21.1,
+        "high": 21.55,
+        "low": 20.75,
+        "close": 21.05,
+        "prevClose": 20.75,
+        "volume": 724,
+        "ma5": 20.33,
+        "ma10": 19.39,
+        "k": 79.3,
+        "d": 65.1
+      }
+    ],
+    "k10d": [
+      {
+        "open": 20.25,
+        "high": 20.25,
+        "low": 18.5,
+        "close": 18.7,
+        "prevClose": 20.15,
+        "volume": 768,
+        "ma5": 20.08,
+        "ma10": 20.59,
+        "k": 33.4,
+        "d": 44.3
+      },
+      {
+        "open": 18.1,
+        "high": 18.2,
+        "low": 17.0,
+        "close": 17.1,
+        "prevClose": 18.7,
+        "volume": 1196,
+        "ma5": 19.19,
+        "ma10": 20.36,
+        "k": 22.9,
+        "d": 37.2
+      },
+      {
+        "open": 16.85,
+        "high": 18.45,
+        "low": 16.85,
+        "close": 18.2,
+        "prevClose": 17.1,
+        "volume": 497,
+        "ma5": 18.82,
+        "ma10": 20.04,
+        "k": 23.2,
+        "d": 32.5
+      },
+      {
+        "open": 19.55,
+        "high": 19.85,
+        "low": 19.55,
+        "close": 19.85,
+        "prevClose": 18.2,
+        "volume": 388,
+        "ma5": 18.8,
+        "ma10": 19.9,
+        "k": 33.0,
+        "d": 32.7
+      },
+      {
+        "open": 19.1,
+        "high": 19.3,
+        "low": 18.2,
+        "close": 18.35,
+        "prevClose": 19.85,
+        "volume": 371,
+        "ma5": 18.44,
+        "ma10": 19.54,
+        "k": 31.7,
+        "d": 32.3
+      },
+      {
+        "open": 18.5,
+        "high": 20.15,
+        "low": 18.5,
+        "close": 20.1,
+        "prevClose": 18.35,
+        "volume": 726,
+        "ma5": 18.72,
+        "ma10": 19.4,
+        "k": 44.9,
+        "d": 36.5
+      },
+      {
+        "open": 20.1,
+        "high": 20.35,
+        "low": 19.25,
+        "close": 19.3,
+        "prevClose": 20.1,
+        "volume": 474,
+        "ma5": 19.16,
+        "ma10": 19.18,
+        "k": 51.7,
+        "d": 41.6
+      },
+      {
+        "open": 19.55,
+        "high": 20.45,
+        "low": 19.5,
+        "close": 20.45,
+        "prevClose": 19.3,
+        "volume": 361,
+        "ma5": 19.61,
+        "ma10": 19.22,
+        "k": 66.5,
+        "d": 49.9
+      },
+      {
+        "open": 20.5,
+        "high": 21.2,
+        "low": 20.4,
+        "close": 20.75,
+        "prevClose": 20.45,
+        "volume": 351,
+        "ma5": 19.79,
+        "ma10": 19.3,
+        "k": 74.2,
+        "d": 58.0
+      },
+      {
+        "open": 21.1,
+        "high": 21.55,
+        "low": 20.75,
+        "close": 21.05,
+        "prevClose": 20.75,
+        "volume": 724,
+        "ma5": 20.33,
+        "ma10": 19.39,
+        "k": 79.3,
+        "d": 65.1
+      }
+    ],
+    "k5d": [
+      {
+        "open": 18.5,
+        "high": 20.15,
+        "low": 18.5,
+        "close": 20.1,
+        "prevClose": 18.35,
+        "volume": 726,
+        "ma5": 18.72,
+        "ma10": 19.4,
+        "k": 44.9,
+        "d": 36.5
+      },
+      {
+        "open": 20.1,
+        "high": 20.35,
+        "low": 19.25,
+        "close": 19.3,
+        "prevClose": 20.1,
+        "volume": 474,
+        "ma5": 19.16,
+        "ma10": 19.18,
+        "k": 51.7,
+        "d": 41.6
+      },
+      {
+        "open": 19.55,
+        "high": 20.45,
+        "low": 19.5,
+        "close": 20.45,
+        "prevClose": 19.3,
+        "volume": 361,
+        "ma5": 19.61,
+        "ma10": 19.22,
+        "k": 66.5,
+        "d": 49.9
+      },
+      {
+        "open": 20.5,
+        "high": 21.2,
+        "low": 20.4,
+        "close": 20.75,
+        "prevClose": 20.45,
+        "volume": 351,
+        "ma5": 19.79,
+        "ma10": 19.3,
+        "k": 74.2,
+        "d": 58.0
+      },
+      {
+        "open": 21.1,
+        "high": 21.55,
+        "low": 20.75,
+        "close": 21.05,
+        "prevClose": 20.75,
+        "volume": 724,
+        "ma5": 20.33,
+        "ma10": 19.39,
+        "k": 79.3,
+        "d": 65.1
+      }
+    ],
+    "symbol": "6156.TWO",
+    "isDisposed": false
+  },
+  {
+    "code": "4744",
+    "name": "皇將",
+    "categories": [
+      "MajorBuy1D",
+      "MajorBuy"
+    ],
+    "price": 30.0,
+    "prevClose": 27.3,
+    "open": 30.0,
+    "high": 30.0,
+    "low": 30.0,
+    "volume": 348,
+    "ma5": 25.59,
+    "ma10": 24.12,
+    "ma20": 25.05,
+    "ma60": 26.55,
+    "vMa5": 104,
+    "vMa10": 112,
+    "maxVol10d": 348,
+    "hasVolumeBurst": true,
+    "high5d": 30.0,
+    "high10d": 30.0,
+    "high20d": 30.0,
+    "low5d": 22.6,
+    "low10d": 19.8,
+    "low20d": 19.8,
+    "sparkline": [
+      23.5,
+      21.35,
+      21.85,
+      23.8,
+      22.8,
+      23.2,
+      22.6,
+      24.85,
+      27.3,
+      30.0
+    ],
+    "kd": {
+      "k": 79.6,
+      "d": 61.8,
+      "prevK": 69.4,
+      "prevD": 52.9,
+      "h8": 27.3,
+      "l8": 19.8
+    },
+    "history10d": [
+      {
+        "open": 25.4,
+        "high": 25.4,
+        "low": 22.9,
+        "close": 23.5,
+        "prevClose": 25.4,
+        "volume": 256,
+        "ma5": 25.68,
+        "ma10": 25.75,
+        "k": 43.8,
+        "d": 59.7
+      },
+      {
+        "open": 22.0,
+        "high": 22.35,
+        "low": 21.15,
+        "close": 21.35,
+        "prevClose": 23.5,
+        "volume": 227,
+        "ma5": 24.54,
+        "ma10": 25.38,
+        "k": 30.2,
+        "d": 49.9
+      },
+      {
+        "open": 21.35,
+        "high": 21.85,
+        "low": 19.8,
+        "close": 21.85,
+        "prevClose": 21.35,
+        "volume": 53,
+        "ma5": 23.53,
+        "ma10": 25.0,
+        "k": 28.6,
+        "d": 42.8
+      },
+      {
+        "open": 23.3,
+        "high": 24.0,
+        "low": 23.05,
+        "close": 23.8,
+        "prevClose": 21.85,
+        "volume": 50,
+        "ma5": 23.18,
+        "ma10": 24.81,
+        "k": 35.6,
+        "d": 40.4
+      },
+      {
+        "open": 23.25,
+        "high": 23.3,
+        "low": 22.65,
+        "close": 22.8,
+        "prevClose": 23.8,
+        "volume": 14,
+        "ma5": 22.66,
+        "ma10": 24.52,
+        "k": 37.4,
+        "d": 39.4
+      },
+      {
+        "open": 23.05,
+        "high": 23.4,
+        "low": 23.05,
+        "close": 23.2,
+        "prevClose": 22.8,
+        "volume": 13,
+        "ma5": 22.6,
+        "ma10": 24.14,
+        "k": 40.5,
+        "d": 39.8
+      },
+      {
+        "open": 23.8,
+        "high": 23.8,
+        "low": 22.6,
+        "close": 22.6,
+        "prevClose": 23.2,
+        "volume": 18,
+        "ma5": 22.85,
+        "ma10": 23.69,
+        "k": 40.4,
+        "d": 40.0
+      },
+      {
+        "open": 23.4,
+        "high": 24.85,
+        "low": 23.4,
+        "close": 24.85,
+        "prevClose": 22.6,
+        "volume": 68,
+        "ma5": 23.45,
+        "ma10": 23.49,
+        "k": 54.1,
+        "d": 44.7
+      },
+      {
+        "open": 26.8,
+        "high": 27.3,
+        "low": 26.8,
+        "close": 27.3,
+        "prevClose": 24.85,
+        "volume": 74,
+        "ma5": 24.15,
+        "ma10": 23.66,
+        "k": 69.4,
+        "d": 52.9
+      },
+      {
+        "open": 30.0,
+        "high": 30.0,
+        "low": 30.0,
+        "close": 30.0,
+        "prevClose": 27.3,
+        "volume": 348,
+        "ma5": 25.59,
+        "ma10": 24.12,
+        "k": 79.6,
+        "d": 61.8
+      }
+    ],
+    "k10d": [
+      {
+        "open": 25.4,
+        "high": 25.4,
+        "low": 22.9,
+        "close": 23.5,
+        "prevClose": 25.4,
+        "volume": 256,
+        "ma5": 25.68,
+        "ma10": 25.75,
+        "k": 43.8,
+        "d": 59.7
+      },
+      {
+        "open": 22.0,
+        "high": 22.35,
+        "low": 21.15,
+        "close": 21.35,
+        "prevClose": 23.5,
+        "volume": 227,
+        "ma5": 24.54,
+        "ma10": 25.38,
+        "k": 30.2,
+        "d": 49.9
+      },
+      {
+        "open": 21.35,
+        "high": 21.85,
+        "low": 19.8,
+        "close": 21.85,
+        "prevClose": 21.35,
+        "volume": 53,
+        "ma5": 23.53,
+        "ma10": 25.0,
+        "k": 28.6,
+        "d": 42.8
+      },
+      {
+        "open": 23.3,
+        "high": 24.0,
+        "low": 23.05,
+        "close": 23.8,
+        "prevClose": 21.85,
+        "volume": 50,
+        "ma5": 23.18,
+        "ma10": 24.81,
+        "k": 35.6,
+        "d": 40.4
+      },
+      {
+        "open": 23.25,
+        "high": 23.3,
+        "low": 22.65,
+        "close": 22.8,
+        "prevClose": 23.8,
+        "volume": 14,
+        "ma5": 22.66,
+        "ma10": 24.52,
+        "k": 37.4,
+        "d": 39.4
+      },
+      {
+        "open": 23.05,
+        "high": 23.4,
+        "low": 23.05,
+        "close": 23.2,
+        "prevClose": 22.8,
+        "volume": 13,
+        "ma5": 22.6,
+        "ma10": 24.14,
+        "k": 40.5,
+        "d": 39.8
+      },
+      {
+        "open": 23.8,
+        "high": 23.8,
+        "low": 22.6,
+        "close": 22.6,
+        "prevClose": 23.2,
+        "volume": 18,
+        "ma5": 22.85,
+        "ma10": 23.69,
+        "k": 40.4,
+        "d": 40.0
+      },
+      {
+        "open": 23.4,
+        "high": 24.85,
+        "low": 23.4,
+        "close": 24.85,
+        "prevClose": 22.6,
+        "volume": 68,
+        "ma5": 23.45,
+        "ma10": 23.49,
+        "k": 54.1,
+        "d": 44.7
+      },
+      {
+        "open": 26.8,
+        "high": 27.3,
+        "low": 26.8,
+        "close": 27.3,
+        "prevClose": 24.85,
+        "volume": 74,
+        "ma5": 24.15,
+        "ma10": 23.66,
+        "k": 69.4,
+        "d": 52.9
+      },
+      {
+        "open": 30.0,
+        "high": 30.0,
+        "low": 30.0,
+        "close": 30.0,
+        "prevClose": 27.3,
+        "volume": 348,
+        "ma5": 25.59,
+        "ma10": 24.12,
+        "k": 79.6,
+        "d": 61.8
+      }
+    ],
+    "k5d": [
+      {
+        "open": 23.05,
+        "high": 23.4,
+        "low": 23.05,
+        "close": 23.2,
+        "prevClose": 22.8,
+        "volume": 13,
+        "ma5": 22.6,
+        "ma10": 24.14,
+        "k": 40.5,
+        "d": 39.8
+      },
+      {
+        "open": 23.8,
+        "high": 23.8,
+        "low": 22.6,
+        "close": 22.6,
+        "prevClose": 23.2,
+        "volume": 18,
+        "ma5": 22.85,
+        "ma10": 23.69,
+        "k": 40.4,
+        "d": 40.0
+      },
+      {
+        "open": 23.4,
+        "high": 24.85,
+        "low": 23.4,
+        "close": 24.85,
+        "prevClose": 22.6,
+        "volume": 68,
+        "ma5": 23.45,
+        "ma10": 23.49,
+        "k": 54.1,
+        "d": 44.7
+      },
+      {
+        "open": 26.8,
+        "high": 27.3,
+        "low": 26.8,
+        "close": 27.3,
+        "prevClose": 24.85,
+        "volume": 74,
+        "ma5": 24.15,
+        "ma10": 23.66,
+        "k": 69.4,
+        "d": 52.9
+      },
+      {
+        "open": 30.0,
+        "high": 30.0,
+        "low": 30.0,
+        "close": 30.0,
+        "prevClose": 27.3,
+        "volume": 348,
+        "ma5": 25.59,
+        "ma10": 24.12,
+        "k": 79.6,
+        "d": 61.8
+      }
+    ],
+    "symbol": "4744.TWO",
+    "isDisposed": false
+  },
+  {
+    "code": "3685",
+    "name": "元創精密",
+    "categories": [
+      "MajorBuy1D",
+      "MajorBuy"
+    ],
+    "price": 30.6,
+    "prevClose": 30.15,
+    "open": 30.25,
+    "high": 31.75,
+    "low": 29.95,
+    "volume": 3294,
+    "ma5": 29.77,
+    "ma10": 27.24,
+    "ma20": 26.84,
+    "ma60": 32.2,
+    "vMa5": 3101,
+    "vMa10": 2557,
+    "maxVol10d": 3764,
+    "hasVolumeBurst": false,
+    "high5d": 32.2,
+    "high10d": 32.2,
+    "high20d": 32.2,
+    "low5d": 25.0,
+    "low10d": 21.0,
+    "low20d": 21.0,
+    "sparkline": [
+      23.1,
+      23.75,
+      25.0,
+      26.4,
+      25.3,
+      26.65,
+      29.3,
+      32.15,
+      30.15,
+      30.6
+    ],
+    "kd": {
+      "k": 85.5,
+      "d": 79.7,
+      "prevK": 85.3,
+      "prevD": 76.9,
+      "h8": 32.2,
+      "l8": 21.0
+    },
+    "history10d": [
+      {
+        "open": 25.0,
+        "high": 25.45,
+        "low": 23.1,
+        "close": 23.1,
+        "prevClose": 25.65,
+        "volume": 1735,
+        "ma5": 25.4,
+        "ma10": 26.14,
+        "k": 32.0,
+        "d": 44.0
+      },
+      {
+        "open": 23.05,
+        "high": 24.0,
+        "low": 21.0,
+        "close": 23.75,
+        "prevClose": 23.1,
+        "volume": 2233,
+        "ma5": 24.74,
+        "ma10": 25.72,
+        "k": 34.1,
+        "d": 40.7
+      },
+      {
+        "open": 23.55,
+        "high": 25.4,
+        "low": 22.6,
+        "close": 25.0,
+        "prevClose": 23.75,
+        "volume": 1962,
+        "ma5": 24.65,
+        "ma10": 25.65,
+        "k": 42.0,
+        "d": 41.1
+      },
+      {
+        "open": 25.9,
+        "high": 27.0,
+        "low": 25.6,
+        "close": 26.4,
+        "prevClose": 25.0,
+        "volume": 2179,
+        "ma5": 24.78,
+        "ma10": 25.47,
+        "k": 56.2,
+        "d": 46.1
+      },
+      {
+        "open": 25.8,
+        "high": 26.15,
+        "low": 25.1,
+        "close": 25.3,
+        "prevClose": 26.4,
+        "volume": 1953,
+        "ma5": 24.71,
+        "ma10": 25.33,
+        "k": 60.0,
+        "d": 50.8
+      },
+      {
+        "open": 25.3,
+        "high": 27.0,
+        "low": 25.0,
+        "close": 26.65,
+        "prevClose": 25.3,
+        "volume": 2142,
+        "ma5": 25.42,
+        "ma10": 25.41,
+        "k": 71.4,
+        "d": 57.6
+      },
+      {
+        "open": 26.85,
+        "high": 29.3,
+        "low": 26.4,
+        "close": 29.3,
+        "prevClose": 26.65,
+        "volume": 2958,
+        "ma5": 26.53,
+        "ma10": 25.63,
+        "k": 80.9,
+        "d": 65.4
+      },
+      {
+        "open": 30.4,
+        "high": 32.2,
+        "low": 28.55,
+        "close": 32.15,
+        "prevClose": 29.3,
+        "volume": 3764,
+        "ma5": 27.96,
+        "ma10": 26.3,
+        "k": 87.1,
+        "d": 72.6
+      },
+      {
+        "open": 31.05,
+        "high": 31.95,
+        "low": 30.0,
+        "close": 30.15,
+        "prevClose": 32.15,
+        "volume": 3347,
+        "ma5": 28.71,
+        "ma10": 26.74,
+        "k": 85.3,
+        "d": 76.9
+      },
+      {
+        "open": 30.25,
+        "high": 31.75,
+        "low": 29.95,
+        "close": 30.6,
+        "prevClose": 30.15,
+        "volume": 3294,
+        "ma5": 29.77,
+        "ma10": 27.24,
+        "k": 85.5,
+        "d": 79.7
+      }
+    ],
+    "k10d": [
+      {
+        "open": 25.0,
+        "high": 25.45,
+        "low": 23.1,
+        "close": 23.1,
+        "prevClose": 25.65,
+        "volume": 1735,
+        "ma5": 25.4,
+        "ma10": 26.14,
+        "k": 32.0,
+        "d": 44.0
+      },
+      {
+        "open": 23.05,
+        "high": 24.0,
+        "low": 21.0,
+        "close": 23.75,
+        "prevClose": 23.1,
+        "volume": 2233,
+        "ma5": 24.74,
+        "ma10": 25.72,
+        "k": 34.1,
+        "d": 40.7
+      },
+      {
+        "open": 23.55,
+        "high": 25.4,
+        "low": 22.6,
+        "close": 25.0,
+        "prevClose": 23.75,
+        "volume": 1962,
+        "ma5": 24.65,
+        "ma10": 25.65,
+        "k": 42.0,
+        "d": 41.1
+      },
+      {
+        "open": 25.9,
+        "high": 27.0,
+        "low": 25.6,
+        "close": 26.4,
+        "prevClose": 25.0,
+        "volume": 2179,
+        "ma5": 24.78,
+        "ma10": 25.47,
+        "k": 56.2,
+        "d": 46.1
+      },
+      {
+        "open": 25.8,
+        "high": 26.15,
+        "low": 25.1,
+        "close": 25.3,
+        "prevClose": 26.4,
+        "volume": 1953,
+        "ma5": 24.71,
+        "ma10": 25.33,
+        "k": 60.0,
+        "d": 50.8
+      },
+      {
+        "open": 25.3,
+        "high": 27.0,
+        "low": 25.0,
+        "close": 26.65,
+        "prevClose": 25.3,
+        "volume": 2142,
+        "ma5": 25.42,
+        "ma10": 25.41,
+        "k": 71.4,
+        "d": 57.6
+      },
+      {
+        "open": 26.85,
+        "high": 29.3,
+        "low": 26.4,
+        "close": 29.3,
+        "prevClose": 26.65,
+        "volume": 2958,
+        "ma5": 26.53,
+        "ma10": 25.63,
+        "k": 80.9,
+        "d": 65.4
+      },
+      {
+        "open": 30.4,
+        "high": 32.2,
+        "low": 28.55,
+        "close": 32.15,
+        "prevClose": 29.3,
+        "volume": 3764,
+        "ma5": 27.96,
+        "ma10": 26.3,
+        "k": 87.1,
+        "d": 72.6
+      },
+      {
+        "open": 31.05,
+        "high": 31.95,
+        "low": 30.0,
+        "close": 30.15,
+        "prevClose": 32.15,
+        "volume": 3347,
+        "ma5": 28.71,
+        "ma10": 26.74,
+        "k": 85.3,
+        "d": 76.9
+      },
+      {
+        "open": 30.25,
+        "high": 31.75,
+        "low": 29.95,
+        "close": 30.6,
+        "prevClose": 30.15,
+        "volume": 3294,
+        "ma5": 29.77,
+        "ma10": 27.24,
+        "k": 85.5,
+        "d": 79.7
+      }
+    ],
+    "k5d": [
+      {
+        "open": 25.3,
+        "high": 27.0,
+        "low": 25.0,
+        "close": 26.65,
+        "prevClose": 25.3,
+        "volume": 2142,
+        "ma5": 25.42,
+        "ma10": 25.41,
+        "k": 71.4,
+        "d": 57.6
+      },
+      {
+        "open": 26.85,
+        "high": 29.3,
+        "low": 26.4,
+        "close": 29.3,
+        "prevClose": 26.65,
+        "volume": 2958,
+        "ma5": 26.53,
+        "ma10": 25.63,
+        "k": 80.9,
+        "d": 65.4
+      },
+      {
+        "open": 30.4,
+        "high": 32.2,
+        "low": 28.55,
+        "close": 32.15,
+        "prevClose": 29.3,
+        "volume": 3764,
+        "ma5": 27.96,
+        "ma10": 26.3,
+        "k": 87.1,
+        "d": 72.6
+      },
+      {
+        "open": 31.05,
+        "high": 31.95,
+        "low": 30.0,
+        "close": 30.15,
+        "prevClose": 32.15,
+        "volume": 3347,
+        "ma5": 28.71,
+        "ma10": 26.74,
+        "k": 85.3,
+        "d": 76.9
+      },
+      {
+        "open": 30.25,
+        "high": 31.75,
+        "low": 29.95,
+        "close": 30.6,
+        "prevClose": 30.15,
+        "volume": 3294,
+        "ma5": 29.77,
+        "ma10": 27.24,
+        "k": 85.5,
+        "d": 79.7
+      }
+    ],
+    "symbol": "3685.TWO",
+    "isDisposed": false
+  },
+  {
+    "code": "6284",
+    "name": "佳邦",
+    "categories": [
+      "MajorBuy1D",
+      "MajorBuy3D",
+      "MajorBuy"
+    ],
+    "price": 62.0,
+    "prevClose": 62.3,
+    "open": 63.4,
+    "high": 65.0,
+    "low": 61.5,
+    "volume": 646,
+    "ma5": 58.36,
+    "ma10": 54.71,
+    "ma20": 57.85,
+    "ma60": 69.79,
+    "vMa5": 650,
+    "vMa10": 633,
+    "maxVol10d": 983,
+    "hasVolumeBurst": false,
+    "high5d": 65.0,
+    "high10d": 65.0,
+    "high20d": 67.8,
+    "low5d": 52.2,
+    "low10d": 45.0,
+    "low20d": 45.0,
+    "sparkline": [
+      52.5,
+      47.35,
+      49.9,
+      54.8,
+      50.8,
+      55.8,
+      53.7,
+      58.0,
+      62.3,
+      62.0
+    ],
+    "kd": {
+      "k": 76.2,
+      "d": 60.2,
+      "prevK": 71.8,
+      "prevD": 52.1,
+      "h8": 63.1,
+      "l8": 45.0
+    },
+    "history10d": [
+      {
+        "open": 57.8,
+        "high": 57.8,
+        "low": 52.5,
+        "close": 52.5,
+        "prevClose": 57.6,
+        "volume": 754,
+        "ma5": 58.22,
+        "ma10": 60.14,
+        "k": 20.3,
+        "d": 29.5
+      },
+      {
+        "open": 50.5,
+        "high": 50.5,
+        "low": 47.25,
+        "close": 47.35,
+        "prevClose": 52.5,
+        "volume": 983,
+        "ma5": 54.89,
+        "ma10": 59.2,
+        "k": 13.7,
+        "d": 24.2
+      },
+      {
+        "open": 45.0,
+        "high": 51.0,
+        "low": 45.0,
+        "close": 49.9,
+        "prevClose": 47.35,
+        "volume": 588,
+        "ma5": 52.99,
+        "ma10": 57.95,
+        "k": 16.4,
+        "d": 21.6
+      },
+      {
+        "open": 54.8,
+        "high": 54.8,
+        "low": 54.8,
+        "close": 54.8,
+        "prevClose": 49.9,
+        "volume": 91,
+        "ma5": 52.43,
+        "ma10": 57.03,
+        "k": 25.5,
+        "d": 22.9
+      },
+      {
+        "open": 53.8,
+        "high": 55.2,
+        "low": 50.0,
+        "close": 50.8,
+        "prevClose": 54.8,
+        "volume": 658,
+        "ma5": 51.07,
+        "ma10": 55.71,
+        "k": 25.7,
+        "d": 23.8
+      },
+      {
+        "open": 52.6,
+        "high": 55.8,
+        "low": 52.2,
+        "close": 55.8,
+        "prevClose": 50.8,
+        "volume": 561,
+        "ma5": 51.73,
+        "ma10": 54.97,
+        "k": 37.1,
+        "d": 28.3
+      },
+      {
+        "open": 53.6,
+        "high": 55.9,
+        "low": 53.5,
+        "close": 53.7,
+        "prevClose": 55.8,
+        "volume": 699,
+        "ma5": 53.0,
+        "ma10": 53.94,
+        "k": 44.1,
+        "d": 33.5
+      },
+      {
+        "open": 57.0,
+        "high": 58.0,
+        "low": 55.6,
+        "close": 58.0,
+        "prevClose": 53.7,
+        "volume": 625,
+        "ma5": 54.62,
+        "ma10": 53.8,
+        "k": 59.9,
+        "d": 42.3
+      },
+      {
+        "open": 58.0,
+        "high": 63.1,
+        "low": 58.0,
+        "close": 62.3,
+        "prevClose": 58.0,
+        "volume": 721,
+        "ma5": 56.12,
+        "ma10": 54.27,
+        "k": 71.8,
+        "d": 52.1
+      },
+      {
+        "open": 63.4,
+        "high": 65.0,
+        "low": 61.5,
+        "close": 62.0,
+        "prevClose": 62.3,
+        "volume": 646,
+        "ma5": 58.36,
+        "ma10": 54.71,
+        "k": 76.2,
+        "d": 60.2
+      }
+    ],
+    "k10d": [
+      {
+        "open": 57.8,
+        "high": 57.8,
+        "low": 52.5,
+        "close": 52.5,
+        "prevClose": 57.6,
+        "volume": 754,
+        "ma5": 58.22,
+        "ma10": 60.14,
+        "k": 20.3,
+        "d": 29.5
+      },
+      {
+        "open": 50.5,
+        "high": 50.5,
+        "low": 47.25,
+        "close": 47.35,
+        "prevClose": 52.5,
+        "volume": 983,
+        "ma5": 54.89,
+        "ma10": 59.2,
+        "k": 13.7,
+        "d": 24.2
+      },
+      {
+        "open": 45.0,
+        "high": 51.0,
+        "low": 45.0,
+        "close": 49.9,
+        "prevClose": 47.35,
+        "volume": 588,
+        "ma5": 52.99,
+        "ma10": 57.95,
+        "k": 16.4,
+        "d": 21.6
+      },
+      {
+        "open": 54.8,
+        "high": 54.8,
+        "low": 54.8,
+        "close": 54.8,
+        "prevClose": 49.9,
+        "volume": 91,
+        "ma5": 52.43,
+        "ma10": 57.03,
+        "k": 25.5,
+        "d": 22.9
+      },
+      {
+        "open": 53.8,
+        "high": 55.2,
+        "low": 50.0,
+        "close": 50.8,
+        "prevClose": 54.8,
+        "volume": 658,
+        "ma5": 51.07,
+        "ma10": 55.71,
+        "k": 25.7,
+        "d": 23.8
+      },
+      {
+        "open": 52.6,
+        "high": 55.8,
+        "low": 52.2,
+        "close": 55.8,
+        "prevClose": 50.8,
+        "volume": 561,
+        "ma5": 51.73,
+        "ma10": 54.97,
+        "k": 37.1,
+        "d": 28.3
+      },
+      {
+        "open": 53.6,
+        "high": 55.9,
+        "low": 53.5,
+        "close": 53.7,
+        "prevClose": 55.8,
+        "volume": 699,
+        "ma5": 53.0,
+        "ma10": 53.94,
+        "k": 44.1,
+        "d": 33.5
+      },
+      {
+        "open": 57.0,
+        "high": 58.0,
+        "low": 55.6,
+        "close": 58.0,
+        "prevClose": 53.7,
+        "volume": 625,
+        "ma5": 54.62,
+        "ma10": 53.8,
+        "k": 59.9,
+        "d": 42.3
+      },
+      {
+        "open": 58.0,
+        "high": 63.1,
+        "low": 58.0,
+        "close": 62.3,
+        "prevClose": 58.0,
+        "volume": 721,
+        "ma5": 56.12,
+        "ma10": 54.27,
+        "k": 71.8,
+        "d": 52.1
+      },
+      {
+        "open": 63.4,
+        "high": 65.0,
+        "low": 61.5,
+        "close": 62.0,
+        "prevClose": 62.3,
+        "volume": 646,
+        "ma5": 58.36,
+        "ma10": 54.71,
+        "k": 76.2,
+        "d": 60.2
+      }
+    ],
+    "k5d": [
+      {
+        "open": 52.6,
+        "high": 55.8,
+        "low": 52.2,
+        "close": 55.8,
+        "prevClose": 50.8,
+        "volume": 561,
+        "ma5": 51.73,
+        "ma10": 54.97,
+        "k": 37.1,
+        "d": 28.3
+      },
+      {
+        "open": 53.6,
+        "high": 55.9,
+        "low": 53.5,
+        "close": 53.7,
+        "prevClose": 55.8,
+        "volume": 699,
+        "ma5": 53.0,
+        "ma10": 53.94,
+        "k": 44.1,
+        "d": 33.5
+      },
+      {
+        "open": 57.0,
+        "high": 58.0,
+        "low": 55.6,
+        "close": 58.0,
+        "prevClose": 53.7,
+        "volume": 625,
+        "ma5": 54.62,
+        "ma10": 53.8,
+        "k": 59.9,
+        "d": 42.3
+      },
+      {
+        "open": 58.0,
+        "high": 63.1,
+        "low": 58.0,
+        "close": 62.3,
+        "prevClose": 58.0,
+        "volume": 721,
+        "ma5": 56.12,
+        "ma10": 54.27,
+        "k": 71.8,
+        "d": 52.1
+      },
+      {
+        "open": 63.4,
+        "high": 65.0,
+        "low": 61.5,
+        "close": 62.0,
+        "prevClose": 62.3,
+        "volume": 646,
+        "ma5": 58.36,
+        "ma10": 54.71,
+        "k": 76.2,
+        "d": 60.2
+      }
+    ],
+    "symbol": "6284.TWO",
+    "isDisposed": false
+  },
+  {
+    "code": "6245",
+    "name": "立端",
+    "categories": [
+      "MajorBuy1D",
+      "MajorBuy"
+    ],
+    "price": 80.6,
+    "prevClose": 80.6,
+    "open": 83.0,
+    "high": 83.8,
+    "low": 80.2,
+    "volume": 834,
+    "ma5": 76.92,
+    "ma10": 76.17,
+    "ma20": 80.81,
+    "ma60": 85.35,
+    "vMa5": 746,
+    "vMa10": 928,
+    "maxVol10d": 1729,
+    "hasVolumeBurst": true,
+    "high5d": 83.8,
+    "high10d": 85.8,
+    "high20d": 93.9,
+    "low5d": 72.0,
+    "low10d": 70.0,
+    "low20d": 70.0,
+    "sparkline": [
+      79.4,
+      72.2,
+      72.0,
+      79.2,
+      74.3,
+      75.7,
+      73.1,
+      74.6,
+      80.6,
+      80.6
+    ],
+    "kd": {
+      "k": 51.0,
+      "d": 36.4,
+      "prevK": 38.1,
+      "prevD": 29.1,
+      "h8": 81.9,
+      "l8": 70.0
+    },
+    "history10d": [
+      {
+        "open": 85.1,
+        "high": 85.8,
+        "low": 78.5,
+        "close": 79.4,
+        "prevClose": 84.5,
+        "volume": 1240,
+        "ma5": 85.12,
+        "ma10": 85.04,
+        "k": 37.7,
+        "d": 46.1
+      },
+      {
+        "open": 77.6,
+        "high": 77.9,
+        "low": 71.5,
+        "close": 72.2,
+        "prevClose": 79.4,
+        "volume": 1729,
+        "ma5": 81.0,
+        "ma10": 84.44,
+        "k": 26.2,
+        "d": 39.5
+      },
+      {
+        "open": 70.0,
+        "high": 73.3,
+        "low": 70.0,
+        "close": 72.0,
+        "prevClose": 72.2,
+        "volume": 1107,
+        "ma5": 78.24,
+        "ma10": 83.06,
+        "k": 20.2,
+        "d": 33.1
+      },
+      {
+        "open": 78.0,
+        "high": 79.2,
+        "low": 77.7,
+        "close": 79.2,
+        "prevClose": 72.0,
+        "volume": 782,
+        "ma5": 77.46,
+        "ma10": 82.32,
+        "k": 26.3,
+        "d": 30.8
+      },
+      {
+        "open": 76.8,
+        "high": 78.6,
+        "low": 71.5,
+        "close": 74.3,
+        "prevClose": 79.2,
+        "volume": 695,
+        "ma5": 75.42,
+        "ma10": 80.9,
+        "k": 23.5,
+        "d": 28.4
+      },
+      {
+        "open": 75.5,
+        "high": 78.4,
+        "low": 75.5,
+        "close": 75.7,
+        "prevClose": 74.3,
+        "volume": 460,
+        "ma5": 74.68,
+        "ma10": 79.9,
+        "k": 23.8,
+        "d": 26.9
+      },
+      {
+        "open": 75.7,
+        "high": 76.1,
+        "low": 72.0,
+        "close": 73.1,
+        "prevClose": 75.7,
+        "volume": 465,
+        "ma5": 74.86,
+        "ma10": 77.93,
+        "k": 21.9,
+        "d": 25.2
+      },
+      {
+        "open": 74.4,
+        "high": 75.1,
+        "low": 72.4,
+        "close": 74.6,
+        "prevClose": 73.1,
+        "volume": 817,
+        "ma5": 75.38,
+        "ma10": 76.81,
+        "k": 23.6,
+        "d": 24.7
+      },
+      {
+        "open": 74.6,
+        "high": 81.9,
+        "low": 74.6,
+        "close": 80.6,
+        "prevClose": 74.6,
+        "volume": 1152,
+        "ma5": 75.66,
+        "ma10": 76.56,
+        "k": 38.1,
+        "d": 29.1
+      },
+      {
+        "open": 83.0,
+        "high": 83.8,
+        "low": 80.2,
+        "close": 80.6,
+        "prevClose": 80.6,
+        "volume": 834,
+        "ma5": 76.92,
+        "ma10": 76.17,
+        "k": 51.0,
+        "d": 36.4
+      }
+    ],
+    "k10d": [
+      {
+        "open": 85.1,
+        "high": 85.8,
+        "low": 78.5,
+        "close": 79.4,
+        "prevClose": 84.5,
+        "volume": 1240,
+        "ma5": 85.12,
+        "ma10": 85.04,
+        "k": 37.7,
+        "d": 46.1
+      },
+      {
+        "open": 77.6,
+        "high": 77.9,
+        "low": 71.5,
+        "close": 72.2,
+        "prevClose": 79.4,
+        "volume": 1729,
+        "ma5": 81.0,
+        "ma10": 84.44,
+        "k": 26.2,
+        "d": 39.5
+      },
+      {
+        "open": 70.0,
+        "high": 73.3,
+        "low": 70.0,
+        "close": 72.0,
+        "prevClose": 72.2,
+        "volume": 1107,
+        "ma5": 78.24,
+        "ma10": 83.06,
+        "k": 20.2,
+        "d": 33.1
+      },
+      {
+        "open": 78.0,
+        "high": 79.2,
+        "low": 77.7,
+        "close": 79.2,
+        "prevClose": 72.0,
+        "volume": 782,
+        "ma5": 77.46,
+        "ma10": 82.32,
+        "k": 26.3,
+        "d": 30.8
+      },
+      {
+        "open": 76.8,
+        "high": 78.6,
+        "low": 71.5,
+        "close": 74.3,
+        "prevClose": 79.2,
+        "volume": 695,
+        "ma5": 75.42,
+        "ma10": 80.9,
+        "k": 23.5,
+        "d": 28.4
+      },
+      {
+        "open": 75.5,
+        "high": 78.4,
+        "low": 75.5,
+        "close": 75.7,
+        "prevClose": 74.3,
+        "volume": 460,
+        "ma5": 74.68,
+        "ma10": 79.9,
+        "k": 23.8,
+        "d": 26.9
+      },
+      {
+        "open": 75.7,
+        "high": 76.1,
+        "low": 72.0,
+        "close": 73.1,
+        "prevClose": 75.7,
+        "volume": 465,
+        "ma5": 74.86,
+        "ma10": 77.93,
+        "k": 21.9,
+        "d": 25.2
+      },
+      {
+        "open": 74.4,
+        "high": 75.1,
+        "low": 72.4,
+        "close": 74.6,
+        "prevClose": 73.1,
+        "volume": 817,
+        "ma5": 75.38,
+        "ma10": 76.81,
+        "k": 23.6,
+        "d": 24.7
+      },
+      {
+        "open": 74.6,
+        "high": 81.9,
+        "low": 74.6,
+        "close": 80.6,
+        "prevClose": 74.6,
+        "volume": 1152,
+        "ma5": 75.66,
+        "ma10": 76.56,
+        "k": 38.1,
+        "d": 29.1
+      },
+      {
+        "open": 83.0,
+        "high": 83.8,
+        "low": 80.2,
+        "close": 80.6,
+        "prevClose": 80.6,
+        "volume": 834,
+        "ma5": 76.92,
+        "ma10": 76.17,
+        "k": 51.0,
+        "d": 36.4
+      }
+    ],
+    "k5d": [
+      {
+        "open": 75.5,
+        "high": 78.4,
+        "low": 75.5,
+        "close": 75.7,
+        "prevClose": 74.3,
+        "volume": 460,
+        "ma5": 74.68,
+        "ma10": 79.9,
+        "k": 23.8,
+        "d": 26.9
+      },
+      {
+        "open": 75.7,
+        "high": 76.1,
+        "low": 72.0,
+        "close": 73.1,
+        "prevClose": 75.7,
+        "volume": 465,
+        "ma5": 74.86,
+        "ma10": 77.93,
+        "k": 21.9,
+        "d": 25.2
+      },
+      {
+        "open": 74.4,
+        "high": 75.1,
+        "low": 72.4,
+        "close": 74.6,
+        "prevClose": 73.1,
+        "volume": 817,
+        "ma5": 75.38,
+        "ma10": 76.81,
+        "k": 23.6,
+        "d": 24.7
+      },
+      {
+        "open": 74.6,
+        "high": 81.9,
+        "low": 74.6,
+        "close": 80.6,
+        "prevClose": 74.6,
+        "volume": 1152,
+        "ma5": 75.66,
+        "ma10": 76.56,
+        "k": 38.1,
+        "d": 29.1
+      },
+      {
+        "open": 83.0,
+        "high": 83.8,
+        "low": 80.2,
+        "close": 80.6,
+        "prevClose": 80.6,
+        "volume": 834,
+        "ma5": 76.92,
+        "ma10": 76.17,
+        "k": 51.0,
+        "d": 36.4
+      }
+    ],
+    "symbol": "6245.TWO",
+    "isDisposed": false
+  },
+  {
+    "code": "6922",
+    "name": "宸曜",
+    "categories": [
+      "MajorBuy1D",
+      "MajorBuy"
+    ],
+    "price": 200.5,
+    "prevClose": 193.0,
+    "open": 196.5,
+    "high": 207.0,
+    "low": 195.0,
+    "volume": 360,
+    "ma5": 188.1,
+    "ma10": 181.6,
+    "ma20": 178.88,
+    "ma60": 191.69,
+    "vMa5": 141,
+    "vMa10": 149,
+    "maxVol10d": 360,
+    "hasVolumeBurst": true,
+    "high5d": 207.0,
+    "high10d": 207.0,
+    "high20d": 207.0,
+    "low5d": 173.5,
+    "low10d": 162.0,
+    "low20d": 154.0,
+    "sparkline": [
+      176.0,
+      166.5,
+      172.0,
+      186.5,
+      174.5,
+      183.0,
+      179.0,
+      185.0,
+      193.0,
+      200.5
+    ],
+    "kd": {
+      "k": 78.0,
+      "d": 67.2,
+      "prevK": 74.2,
+      "prevD": 61.8,
+      "h8": 194.0,
+      "l8": 162.0
+    },
+    "history10d": [
+      {
+        "open": 189.5,
+        "high": 192.0,
+        "low": 172.0,
+        "close": 176.0,
+        "prevClose": 187.5,
+        "volume": 244,
+        "ma5": 178.0,
+        "ma10": 176.7,
+        "k": 54.5,
+        "d": 54.9
+      },
+      {
+        "open": 174.5,
+        "high": 174.5,
+        "low": 164.5,
+        "close": 166.5,
+        "prevClose": 176.0,
+        "volume": 170,
+        "ma5": 174.7,
+        "ma10": 176.95,
+        "k": 38.6,
+        "d": 49.5
+      },
+      {
+        "open": 162.0,
+        "high": 175.0,
+        "low": 162.0,
+        "close": 172.0,
+        "prevClose": 166.5,
+        "volume": 116,
+        "ma5": 174.5,
+        "ma10": 176.6,
+        "k": 36.3,
+        "d": 45.1
+      },
+      {
+        "open": 185.5,
+        "high": 188.5,
+        "low": 184.0,
+        "close": 186.5,
+        "prevClose": 172.0,
+        "volume": 137,
+        "ma5": 177.7,
+        "ma10": 177.55,
+        "k": 51.5,
+        "d": 47.2
+      },
+      {
+        "open": 178.0,
+        "high": 180.0,
+        "low": 169.0,
+        "close": 174.5,
+        "prevClose": 186.5,
+        "volume": 120,
+        "ma5": 175.1,
+        "ma10": 176.6,
+        "k": 48.2,
+        "d": 47.5
+      },
+      {
+        "open": 174.5,
+        "high": 185.0,
+        "low": 174.5,
+        "close": 183.0,
+        "prevClose": 174.5,
+        "volume": 96,
+        "ma5": 176.5,
+        "ma10": 177.25,
+        "k": 55.5,
+        "d": 50.2
+      },
+      {
+        "open": 179.5,
+        "high": 179.5,
+        "low": 173.5,
+        "close": 179.0,
+        "prevClose": 183.0,
+        "volume": 56,
+        "ma5": 179.0,
+        "ma10": 176.85,
+        "k": 55.9,
+        "d": 52.1
+      },
+      {
+        "open": 182.5,
+        "high": 185.0,
+        "low": 179.5,
+        "close": 185.0,
+        "prevClose": 179.0,
+        "volume": 66,
+        "ma5": 181.6,
+        "ma10": 178.05,
+        "k": 62.8,
+        "d": 55.6
+      },
+      {
+        "open": 186.0,
+        "high": 194.0,
+        "low": 186.0,
+        "close": 193.0,
+        "prevClose": 185.0,
+        "volume": 127,
+        "ma5": 182.9,
+        "ma10": 180.3,
+        "k": 74.2,
+        "d": 61.8
+      },
+      {
+        "open": 196.5,
+        "high": 207.0,
+        "low": 195.0,
+        "close": 200.5,
+        "prevClose": 193.0,
+        "volume": 360,
+        "ma5": 188.1,
+        "ma10": 181.6,
+        "k": 78.0,
+        "d": 67.2
+      }
+    ],
+    "k10d": [
+      {
+        "open": 189.5,
+        "high": 192.0,
+        "low": 172.0,
+        "close": 176.0,
+        "prevClose": 187.5,
+        "volume": 244,
+        "ma5": 178.0,
+        "ma10": 176.7,
+        "k": 54.5,
+        "d": 54.9
+      },
+      {
+        "open": 174.5,
+        "high": 174.5,
+        "low": 164.5,
+        "close": 166.5,
+        "prevClose": 176.0,
+        "volume": 170,
+        "ma5": 174.7,
+        "ma10": 176.95,
+        "k": 38.6,
+        "d": 49.5
+      },
+      {
+        "open": 162.0,
+        "high": 175.0,
+        "low": 162.0,
+        "close": 172.0,
+        "prevClose": 166.5,
+        "volume": 116,
+        "ma5": 174.5,
+        "ma10": 176.6,
+        "k": 36.3,
+        "d": 45.1
+      },
+      {
+        "open": 185.5,
+        "high": 188.5,
+        "low": 184.0,
+        "close": 186.5,
+        "prevClose": 172.0,
+        "volume": 137,
+        "ma5": 177.7,
+        "ma10": 177.55,
+        "k": 51.5,
+        "d": 47.2
+      },
+      {
+        "open": 178.0,
+        "high": 180.0,
+        "low": 169.0,
+        "close": 174.5,
+        "prevClose": 186.5,
+        "volume": 120,
+        "ma5": 175.1,
+        "ma10": 176.6,
+        "k": 48.2,
+        "d": 47.5
+      },
+      {
+        "open": 174.5,
+        "high": 185.0,
+        "low": 174.5,
+        "close": 183.0,
+        "prevClose": 174.5,
+        "volume": 96,
+        "ma5": 176.5,
+        "ma10": 177.25,
+        "k": 55.5,
+        "d": 50.2
+      },
+      {
+        "open": 179.5,
+        "high": 179.5,
+        "low": 173.5,
+        "close": 179.0,
+        "prevClose": 183.0,
+        "volume": 56,
+        "ma5": 179.0,
+        "ma10": 176.85,
+        "k": 55.9,
+        "d": 52.1
+      },
+      {
+        "open": 182.5,
+        "high": 185.0,
+        "low": 179.5,
+        "close": 185.0,
+        "prevClose": 179.0,
+        "volume": 66,
+        "ma5": 181.6,
+        "ma10": 178.05,
+        "k": 62.8,
+        "d": 55.6
+      },
+      {
+        "open": 186.0,
+        "high": 194.0,
+        "low": 186.0,
+        "close": 193.0,
+        "prevClose": 185.0,
+        "volume": 127,
+        "ma5": 182.9,
+        "ma10": 180.3,
+        "k": 74.2,
+        "d": 61.8
+      },
+      {
+        "open": 196.5,
+        "high": 207.0,
+        "low": 195.0,
+        "close": 200.5,
+        "prevClose": 193.0,
+        "volume": 360,
+        "ma5": 188.1,
+        "ma10": 181.6,
+        "k": 78.0,
+        "d": 67.2
+      }
+    ],
+    "k5d": [
+      {
+        "open": 174.5,
+        "high": 185.0,
+        "low": 174.5,
+        "close": 183.0,
+        "prevClose": 174.5,
+        "volume": 96,
+        "ma5": 176.5,
+        "ma10": 177.25,
+        "k": 55.5,
+        "d": 50.2
+      },
+      {
+        "open": 179.5,
+        "high": 179.5,
+        "low": 173.5,
+        "close": 179.0,
+        "prevClose": 183.0,
+        "volume": 56,
+        "ma5": 179.0,
+        "ma10": 176.85,
+        "k": 55.9,
+        "d": 52.1
+      },
+      {
+        "open": 182.5,
+        "high": 185.0,
+        "low": 179.5,
+        "close": 185.0,
+        "prevClose": 179.0,
+        "volume": 66,
+        "ma5": 181.6,
+        "ma10": 178.05,
+        "k": 62.8,
+        "d": 55.6
+      },
+      {
+        "open": 186.0,
+        "high": 194.0,
+        "low": 186.0,
+        "close": 193.0,
+        "prevClose": 185.0,
+        "volume": 127,
+        "ma5": 182.9,
+        "ma10": 180.3,
+        "k": 74.2,
+        "d": 61.8
+      },
+      {
+        "open": 196.5,
+        "high": 207.0,
+        "low": 195.0,
+        "close": 200.5,
+        "prevClose": 193.0,
+        "volume": 360,
+        "ma5": 188.1,
+        "ma10": 181.6,
+        "k": 78.0,
+        "d": 67.2
+      }
+    ],
+    "symbol": "6922.TWO",
+    "isDisposed": false
+  },
+  {
+    "code": "7709",
+    "name": "榮田",
+    "categories": [
+      "MajorBuy1D",
+      "MajorBuy"
+    ],
+    "price": 75.2,
+    "prevClose": 68.4,
+    "open": 69.0,
+    "high": 75.2,
+    "low": 69.0,
+    "volume": 207,
+    "ma5": 67.36,
+    "ma10": 64.91,
+    "ma20": 68.52,
+    "ma60": 76.78,
+    "vMa5": 111,
+    "vMa10": 99,
+    "maxVol10d": 207,
+    "hasVolumeBurst": true,
+    "high5d": 75.2,
+    "high10d": 75.2,
+    "high20d": 78.0,
+    "low5d": 60.5,
+    "low10d": 57.6,
+    "low20d": 57.6,
+    "sparkline": [
+      65.9,
+      60.0,
+      60.2,
+      66.2,
+      60.0,
+      62.2,
+      62.4,
+      68.6,
+      68.4,
+      75.2
+    ],
+    "kd": {
+      "k": 67.6,
+      "d": 48.1,
+      "prevK": 51.3,
+      "prevD": 38.4,
+      "h8": 72.1,
+      "l8": 57.6
+    },
+    "history10d": [
+      {
+        "open": 70.9,
+        "high": 71.7,
+        "low": 65.6,
+        "close": 65.9,
+        "prevClose": 72.8,
+        "volume": 140,
+        "ma5": 71.36,
+        "ma10": 71.77,
+        "k": 42.6,
+        "d": 54.8
+      },
+      {
+        "open": 65.0,
+        "high": 65.0,
+        "low": 59.6,
+        "close": 60.0,
+        "prevClose": 65.9,
+        "volume": 109,
+        "ma5": 68.18,
+        "ma10": 71.07,
+        "k": 29.1,
+        "d": 46.3
+      },
+      {
+        "open": 58.0,
+        "high": 61.5,
+        "low": 57.6,
+        "close": 60.2,
+        "prevClose": 60.0,
+        "volume": 109,
+        "ma5": 65.8,
+        "ma10": 69.73,
+        "k": 23.7,
+        "d": 38.7
+      },
+      {
+        "open": 65.0,
+        "high": 66.2,
+        "low": 65.0,
+        "close": 66.2,
+        "prevClose": 60.2,
+        "volume": 14,
+        "ma5": 65.02,
+        "ma10": 69.03,
+        "k": 29.8,
+        "d": 35.8
+      },
+      {
+        "open": 60.1,
+        "high": 62.8,
+        "low": 59.8,
+        "close": 60.0,
+        "prevClose": 66.2,
+        "volume": 57,
+        "ma5": 62.46,
+        "ma10": 67.65,
+        "k": 23.8,
+        "d": 31.8
+      },
+      {
+        "open": 63.0,
+        "high": 65.1,
+        "low": 60.5,
+        "close": 62.2,
+        "prevClose": 60.0,
+        "volume": 53,
+        "ma5": 61.72,
+        "ma10": 66.54,
+        "k": 24.1,
+        "d": 29.2
+      },
+      {
+        "open": 62.2,
+        "high": 67.0,
+        "low": 62.2,
+        "close": 62.4,
+        "prevClose": 62.2,
+        "volume": 73,
+        "ma5": 62.2,
+        "ma10": 65.19,
+        "k": 25.9,
+        "d": 28.1
+      },
+      {
+        "open": 64.0,
+        "high": 68.6,
+        "low": 64.0,
+        "close": 68.6,
+        "prevClose": 62.4,
+        "volume": 43,
+        "ma5": 63.88,
+        "ma10": 64.84,
+        "k": 39.8,
+        "d": 32.0
+      },
+      {
+        "open": 70.0,
+        "high": 72.1,
+        "low": 68.0,
+        "close": 68.4,
+        "prevClose": 68.6,
+        "volume": 181,
+        "ma5": 64.32,
+        "ma10": 64.67,
+        "k": 51.3,
+        "d": 38.4
+      },
+      {
+        "open": 69.0,
+        "high": 75.2,
+        "low": 69.0,
+        "close": 75.2,
+        "prevClose": 68.4,
+        "volume": 207,
+        "ma5": 67.36,
+        "ma10": 64.91,
+        "k": 67.6,
+        "d": 48.1
+      }
+    ],
+    "k10d": [
+      {
+        "open": 70.9,
+        "high": 71.7,
+        "low": 65.6,
+        "close": 65.9,
+        "prevClose": 72.8,
+        "volume": 140,
+        "ma5": 71.36,
+        "ma10": 71.77,
+        "k": 42.6,
+        "d": 54.8
+      },
+      {
+        "open": 65.0,
+        "high": 65.0,
+        "low": 59.6,
+        "close": 60.0,
+        "prevClose": 65.9,
+        "volume": 109,
+        "ma5": 68.18,
+        "ma10": 71.07,
+        "k": 29.1,
+        "d": 46.3
+      },
+      {
+        "open": 58.0,
+        "high": 61.5,
+        "low": 57.6,
+        "close": 60.2,
+        "prevClose": 60.0,
+        "volume": 109,
+        "ma5": 65.8,
+        "ma10": 69.73,
+        "k": 23.7,
+        "d": 38.7
+      },
+      {
+        "open": 65.0,
+        "high": 66.2,
+        "low": 65.0,
+        "close": 66.2,
+        "prevClose": 60.2,
+        "volume": 14,
+        "ma5": 65.02,
+        "ma10": 69.03,
+        "k": 29.8,
+        "d": 35.8
+      },
+      {
+        "open": 60.1,
+        "high": 62.8,
+        "low": 59.8,
+        "close": 60.0,
+        "prevClose": 66.2,
+        "volume": 57,
+        "ma5": 62.46,
+        "ma10": 67.65,
+        "k": 23.8,
+        "d": 31.8
+      },
+      {
+        "open": 63.0,
+        "high": 65.1,
+        "low": 60.5,
+        "close": 62.2,
+        "prevClose": 60.0,
+        "volume": 53,
+        "ma5": 61.72,
+        "ma10": 66.54,
+        "k": 24.1,
+        "d": 29.2
+      },
+      {
+        "open": 62.2,
+        "high": 67.0,
+        "low": 62.2,
+        "close": 62.4,
+        "prevClose": 62.2,
+        "volume": 73,
+        "ma5": 62.2,
+        "ma10": 65.19,
+        "k": 25.9,
+        "d": 28.1
+      },
+      {
+        "open": 64.0,
+        "high": 68.6,
+        "low": 64.0,
+        "close": 68.6,
+        "prevClose": 62.4,
+        "volume": 43,
+        "ma5": 63.88,
+        "ma10": 64.84,
+        "k": 39.8,
+        "d": 32.0
+      },
+      {
+        "open": 70.0,
+        "high": 72.1,
+        "low": 68.0,
+        "close": 68.4,
+        "prevClose": 68.6,
+        "volume": 181,
+        "ma5": 64.32,
+        "ma10": 64.67,
+        "k": 51.3,
+        "d": 38.4
+      },
+      {
+        "open": 69.0,
+        "high": 75.2,
+        "low": 69.0,
+        "close": 75.2,
+        "prevClose": 68.4,
+        "volume": 207,
+        "ma5": 67.36,
+        "ma10": 64.91,
+        "k": 67.6,
+        "d": 48.1
+      }
+    ],
+    "k5d": [
+      {
+        "open": 63.0,
+        "high": 65.1,
+        "low": 60.5,
+        "close": 62.2,
+        "prevClose": 60.0,
+        "volume": 53,
+        "ma5": 61.72,
+        "ma10": 66.54,
+        "k": 24.1,
+        "d": 29.2
+      },
+      {
+        "open": 62.2,
+        "high": 67.0,
+        "low": 62.2,
+        "close": 62.4,
+        "prevClose": 62.2,
+        "volume": 73,
+        "ma5": 62.2,
+        "ma10": 65.19,
+        "k": 25.9,
+        "d": 28.1
+      },
+      {
+        "open": 64.0,
+        "high": 68.6,
+        "low": 64.0,
+        "close": 68.6,
+        "prevClose": 62.4,
+        "volume": 43,
+        "ma5": 63.88,
+        "ma10": 64.84,
+        "k": 39.8,
+        "d": 32.0
+      },
+      {
+        "open": 70.0,
+        "high": 72.1,
+        "low": 68.0,
+        "close": 68.4,
+        "prevClose": 68.6,
+        "volume": 181,
+        "ma5": 64.32,
+        "ma10": 64.67,
+        "k": 51.3,
+        "d": 38.4
+      },
+      {
+        "open": 69.0,
+        "high": 75.2,
+        "low": 69.0,
+        "close": 75.2,
+        "prevClose": 68.4,
+        "volume": 207,
+        "ma5": 67.36,
+        "ma10": 64.91,
+        "k": 67.6,
+        "d": 48.1
+      }
+    ],
+    "symbol": "7709.TWO",
+    "isDisposed": false
+  },
+  {
+    "code": "8027",
+    "name": "鈦昇",
+    "categories": [
+      "MajorBuy1D",
+      "MajorBuy"
+    ],
+    "price": 122.5,
+    "prevClose": 121.5,
+    "open": 125.5,
+    "high": 126.5,
+    "low": 119.0,
+    "volume": 1186,
+    "ma5": 115.2,
+    "ma10": 109.53,
+    "ma20": 122.69,
+    "ma60": 163.22,
+    "vMa5": 1363,
+    "vMa10": 1341,
+    "maxVol10d": 2191,
+    "hasVolumeBurst": true,
+    "high5d": 126.5,
+    "high10d": 126.5,
+    "high20d": 153.5,
+    "low5d": 103.0,
+    "low10d": 91.0,
+    "low20d": 91.0,
+    "sparkline": [
+      110.0,
+      99.0,
+      98.8,
+      108.5,
+      103.0,
+      109.0,
+      107.5,
+      115.5,
+      121.5,
+      122.5
+    ],
+    "kd": {
+      "k": 68.2,
+      "d": 48.9,
+      "prevK": 58.0,
+      "prevD": 39.3,
+      "h8": 125.5,
+      "l8": 91.0
+    },
+    "history10d": [
+      {
+        "open": 122.0,
+        "high": 122.0,
+        "low": 110.0,
+        "close": 110.0,
+        "prevClose": 122.0,
+        "volume": 1374,
+        "ma5": 126.3,
+        "ma10": 133.25,
+        "k": 18.2,
+        "d": 27.0
+      },
+      {
+        "open": 99.9,
+        "high": 101.5,
+        "low": 99.0,
+        "close": 99.0,
+        "prevClose": 110.0,
+        "volume": 961,
+        "ma5": 117.0,
+        "ma10": 130.55,
+        "k": 12.2,
+        "d": 22.0
+      },
+      {
+        "open": 91.0,
+        "high": 101.5,
+        "low": 91.0,
+        "close": 98.8,
+        "prevClose": 99.0,
+        "volume": 1940,
+        "ma5": 110.56,
+        "ma10": 126.58,
+        "k": 12.3,
+        "d": 18.8
+      },
+      {
+        "open": 108.5,
+        "high": 108.5,
+        "low": 108.5,
+        "close": 108.5,
+        "prevClose": 98.8,
+        "volume": 130,
+        "ma5": 107.66,
+        "ma10": 123.03,
+        "k": 17.5,
+        "d": 18.4
+      },
+      {
+        "open": 104.0,
+        "high": 111.5,
+        "low": 97.7,
+        "close": 103.0,
+        "prevClose": 108.5,
+        "volume": 2191,
+        "ma5": 103.86,
+        "ma10": 118.43,
+        "k": 18.5,
+        "d": 18.4
+      },
+      {
+        "open": 103.0,
+        "high": 111.0,
+        "low": 103.0,
+        "close": 109.0,
+        "prevClose": 103.0,
+        "volume": 1611,
+        "ma5": 103.66,
+        "ma10": 114.98,
+        "k": 24.0,
+        "d": 20.2
+      },
+      {
+        "open": 111.0,
+        "high": 112.5,
+        "low": 105.5,
+        "close": 107.5,
+        "prevClose": 109.0,
+        "volume": 1344,
+        "ma5": 105.36,
+        "ma10": 111.18,
+        "k": 30.1,
+        "d": 23.5
+      },
+      {
+        "open": 111.0,
+        "high": 116.5,
+        "low": 111.0,
+        "close": 115.5,
+        "prevClose": 107.5,
+        "volume": 1133,
+        "ma5": 108.7,
+        "ma10": 109.63,
+        "k": 42.7,
+        "d": 29.9
+      },
+      {
+        "open": 116.0,
+        "high": 125.5,
+        "low": 116.0,
+        "close": 121.5,
+        "prevClose": 115.5,
+        "volume": 1539,
+        "ma5": 111.3,
+        "ma10": 109.48,
+        "k": 58.0,
+        "d": 39.3
+      },
+      {
+        "open": 125.5,
+        "high": 126.5,
+        "low": 119.0,
+        "close": 122.5,
+        "prevClose": 121.5,
+        "volume": 1186,
+        "ma5": 115.2,
+        "ma10": 109.53,
+        "k": 68.2,
+        "d": 48.9
+      }
+    ],
+    "k10d": [
+      {
+        "open": 122.0,
+        "high": 122.0,
+        "low": 110.0,
+        "close": 110.0,
+        "prevClose": 122.0,
+        "volume": 1374,
+        "ma5": 126.3,
+        "ma10": 133.25,
+        "k": 18.2,
+        "d": 27.0
+      },
+      {
+        "open": 99.9,
+        "high": 101.5,
+        "low": 99.0,
+        "close": 99.0,
+        "prevClose": 110.0,
+        "volume": 961,
+        "ma5": 117.0,
+        "ma10": 130.55,
+        "k": 12.2,
+        "d": 22.0
+      },
+      {
+        "open": 91.0,
+        "high": 101.5,
+        "low": 91.0,
+        "close": 98.8,
+        "prevClose": 99.0,
+        "volume": 1940,
+        "ma5": 110.56,
+        "ma10": 126.58,
+        "k": 12.3,
+        "d": 18.8
+      },
+      {
+        "open": 108.5,
+        "high": 108.5,
+        "low": 108.5,
+        "close": 108.5,
+        "prevClose": 98.8,
+        "volume": 130,
+        "ma5": 107.66,
+        "ma10": 123.03,
+        "k": 17.5,
+        "d": 18.4
+      },
+      {
+        "open": 104.0,
+        "high": 111.5,
+        "low": 97.7,
+        "close": 103.0,
+        "prevClose": 108.5,
+        "volume": 2191,
+        "ma5": 103.86,
+        "ma10": 118.43,
+        "k": 18.5,
+        "d": 18.4
+      },
+      {
+        "open": 103.0,
+        "high": 111.0,
+        "low": 103.0,
+        "close": 109.0,
+        "prevClose": 103.0,
+        "volume": 1611,
+        "ma5": 103.66,
+        "ma10": 114.98,
+        "k": 24.0,
+        "d": 20.2
+      },
+      {
+        "open": 111.0,
+        "high": 112.5,
+        "low": 105.5,
+        "close": 107.5,
+        "prevClose": 109.0,
+        "volume": 1344,
+        "ma5": 105.36,
+        "ma10": 111.18,
+        "k": 30.1,
+        "d": 23.5
+      },
+      {
+        "open": 111.0,
+        "high": 116.5,
+        "low": 111.0,
+        "close": 115.5,
+        "prevClose": 107.5,
+        "volume": 1133,
+        "ma5": 108.7,
+        "ma10": 109.63,
+        "k": 42.7,
+        "d": 29.9
+      },
+      {
+        "open": 116.0,
+        "high": 125.5,
+        "low": 116.0,
+        "close": 121.5,
+        "prevClose": 115.5,
+        "volume": 1539,
+        "ma5": 111.3,
+        "ma10": 109.48,
+        "k": 58.0,
+        "d": 39.3
+      },
+      {
+        "open": 125.5,
+        "high": 126.5,
+        "low": 119.0,
+        "close": 122.5,
+        "prevClose": 121.5,
+        "volume": 1186,
+        "ma5": 115.2,
+        "ma10": 109.53,
+        "k": 68.2,
+        "d": 48.9
+      }
+    ],
+    "k5d": [
+      {
+        "open": 103.0,
+        "high": 111.0,
+        "low": 103.0,
+        "close": 109.0,
+        "prevClose": 103.0,
+        "volume": 1611,
+        "ma5": 103.66,
+        "ma10": 114.98,
+        "k": 24.0,
+        "d": 20.2
+      },
+      {
+        "open": 111.0,
+        "high": 112.5,
+        "low": 105.5,
+        "close": 107.5,
+        "prevClose": 109.0,
+        "volume": 1344,
+        "ma5": 105.36,
+        "ma10": 111.18,
+        "k": 30.1,
+        "d": 23.5
+      },
+      {
+        "open": 111.0,
+        "high": 116.5,
+        "low": 111.0,
+        "close": 115.5,
+        "prevClose": 107.5,
+        "volume": 1133,
+        "ma5": 108.7,
+        "ma10": 109.63,
+        "k": 42.7,
+        "d": 29.9
+      },
+      {
+        "open": 116.0,
+        "high": 125.5,
+        "low": 116.0,
+        "close": 121.5,
+        "prevClose": 115.5,
+        "volume": 1539,
+        "ma5": 111.3,
+        "ma10": 109.48,
+        "k": 58.0,
+        "d": 39.3
+      },
+      {
+        "open": 125.5,
+        "high": 126.5,
+        "low": 119.0,
+        "close": 122.5,
+        "prevClose": 121.5,
+        "volume": 1186,
+        "ma5": 115.2,
+        "ma10": 109.53,
+        "k": 68.2,
+        "d": 48.9
+      }
+    ],
+    "symbol": "8027.TWO",
+    "isDisposed": false
+  },
+  {
+    "code": "6425",
+    "name": "易發",
+    "categories": [
+      "MajorBuy1D",
+      "MajorBuy3D",
+      "MajorBuy"
+    ],
+    "price": 69.6,
+    "prevClose": 71.6,
+    "open": 73.1,
+    "high": 74.7,
+    "low": 68.6,
+    "volume": 1090,
+    "ma5": 66.54,
+    "ma10": 64.58,
+    "ma20": 68.33,
+    "ma60": 70.65,
+    "vMa5": 881,
+    "vMa10": 1064,
+    "maxVol10d": 1574,
+    "hasVolumeBurst": true,
+    "high5d": 74.7,
+    "high10d": 74.7,
+    "high20d": 86.7,
+    "low5d": 60.6,
+    "low10d": 55.6,
+    "low20d": 55.6,
+    "sparkline": [
+      64.1,
+      57.7,
+      63.4,
+      66.8,
+      61.1,
+      63.2,
+      61.1,
+      67.2,
+      71.6,
+      69.6
+    ],
+    "kd": {
+      "k": 61.4,
+      "d": 46.9,
+      "prevK": 55.4,
+      "prevD": 39.7,
+      "h8": 73.5,
+      "l8": 55.6
+    },
+    "history10d": [
+      {
+        "open": 71.2,
+        "high": 71.2,
+        "low": 64.1,
+        "close": 64.1,
+        "prevClose": 71.2,
+        "volume": 1313,
+        "ma5": 72.18,
+        "ma10": 71.97,
+        "k": 39.3,
+        "d": 49.9
+      },
+      {
+        "open": 60.0,
+        "high": 60.0,
+        "low": 57.7,
+        "close": 57.7,
+        "prevClose": 64.1,
+        "volume": 801,
+        "ma5": 67.72,
+        "ma10": 71.71,
+        "k": 26.2,
+        "d": 42.0
+      },
+      {
+        "open": 57.6,
+        "high": 63.4,
+        "low": 55.6,
+        "close": 63.4,
+        "prevClose": 57.7,
+        "volume": 1164,
+        "ma5": 65.28,
+        "ma10": 71.58,
+        "k": 25.8,
+        "d": 36.6
+      },
+      {
+        "open": 69.7,
+        "high": 69.7,
+        "low": 66.8,
+        "close": 66.8,
+        "prevClose": 63.4,
+        "volume": 1574,
+        "ma5": 64.64,
+        "ma10": 71.19,
+        "k": 29.2,
+        "d": 34.2
+      },
+      {
+        "open": 63.1,
+        "high": 68.5,
+        "low": 60.2,
+        "close": 61.1,
+        "prevClose": 66.8,
+        "volume": 1381,
+        "ma5": 62.62,
+        "ma10": 69.53,
+        "k": 25.4,
+        "d": 31.2
+      },
+      {
+        "open": 63.0,
+        "high": 64.8,
+        "low": 61.5,
+        "close": 63.2,
+        "prevClose": 61.1,
+        "volume": 630,
+        "ma5": 62.44,
+        "ma10": 67.31,
+        "k": 25.6,
+        "d": 29.4
+      },
+      {
+        "open": 63.4,
+        "high": 64.0,
+        "low": 60.6,
+        "close": 61.1,
+        "prevClose": 63.2,
+        "volume": 535,
+        "ma5": 63.12,
+        "ma10": 65.42,
+        "k": 26.8,
+        "d": 28.5
+      },
+      {
+        "open": 62.6,
+        "high": 67.2,
+        "low": 62.6,
+        "close": 67.2,
+        "prevClose": 61.1,
+        "volume": 720,
+        "ma5": 63.88,
+        "ma10": 64.58,
+        "k": 38.4,
+        "d": 31.8
+      },
+      {
+        "open": 68.0,
+        "high": 73.5,
+        "low": 68.0,
+        "close": 71.6,
+        "prevClose": 67.2,
+        "volume": 1430,
+        "ma5": 64.84,
+        "ma10": 64.74,
+        "k": 55.4,
+        "d": 39.7
+      },
+      {
+        "open": 73.1,
+        "high": 74.7,
+        "low": 68.6,
+        "close": 69.6,
+        "prevClose": 71.6,
+        "volume": 1090,
+        "ma5": 66.54,
+        "ma10": 64.58,
+        "k": 61.4,
+        "d": 46.9
+      }
+    ],
+    "k10d": [
+      {
+        "open": 71.2,
+        "high": 71.2,
+        "low": 64.1,
+        "close": 64.1,
+        "prevClose": 71.2,
+        "volume": 1313,
+        "ma5": 72.18,
+        "ma10": 71.97,
+        "k": 39.3,
+        "d": 49.9
+      },
+      {
+        "open": 60.0,
+        "high": 60.0,
+        "low": 57.7,
+        "close": 57.7,
+        "prevClose": 64.1,
+        "volume": 801,
+        "ma5": 67.72,
+        "ma10": 71.71,
+        "k": 26.2,
+        "d": 42.0
+      },
+      {
+        "open": 57.6,
+        "high": 63.4,
+        "low": 55.6,
+        "close": 63.4,
+        "prevClose": 57.7,
+        "volume": 1164,
+        "ma5": 65.28,
+        "ma10": 71.58,
+        "k": 25.8,
+        "d": 36.6
+      },
+      {
+        "open": 69.7,
+        "high": 69.7,
+        "low": 66.8,
+        "close": 66.8,
+        "prevClose": 63.4,
+        "volume": 1574,
+        "ma5": 64.64,
+        "ma10": 71.19,
+        "k": 29.2,
+        "d": 34.2
+      },
+      {
+        "open": 63.1,
+        "high": 68.5,
+        "low": 60.2,
+        "close": 61.1,
+        "prevClose": 66.8,
+        "volume": 1381,
+        "ma5": 62.62,
+        "ma10": 69.53,
+        "k": 25.4,
+        "d": 31.2
+      },
+      {
+        "open": 63.0,
+        "high": 64.8,
+        "low": 61.5,
+        "close": 63.2,
+        "prevClose": 61.1,
+        "volume": 630,
+        "ma5": 62.44,
+        "ma10": 67.31,
+        "k": 25.6,
+        "d": 29.4
+      },
+      {
+        "open": 63.4,
+        "high": 64.0,
+        "low": 60.6,
+        "close": 61.1,
+        "prevClose": 63.2,
+        "volume": 535,
+        "ma5": 63.12,
+        "ma10": 65.42,
+        "k": 26.8,
+        "d": 28.5
+      },
+      {
+        "open": 62.6,
+        "high": 67.2,
+        "low": 62.6,
+        "close": 67.2,
+        "prevClose": 61.1,
+        "volume": 720,
+        "ma5": 63.88,
+        "ma10": 64.58,
+        "k": 38.4,
+        "d": 31.8
+      },
+      {
+        "open": 68.0,
+        "high": 73.5,
+        "low": 68.0,
+        "close": 71.6,
+        "prevClose": 67.2,
+        "volume": 1430,
+        "ma5": 64.84,
+        "ma10": 64.74,
+        "k": 55.4,
+        "d": 39.7
+      },
+      {
+        "open": 73.1,
+        "high": 74.7,
+        "low": 68.6,
+        "close": 69.6,
+        "prevClose": 71.6,
+        "volume": 1090,
+        "ma5": 66.54,
+        "ma10": 64.58,
+        "k": 61.4,
+        "d": 46.9
+      }
+    ],
+    "k5d": [
+      {
+        "open": 63.0,
+        "high": 64.8,
+        "low": 61.5,
+        "close": 63.2,
+        "prevClose": 61.1,
+        "volume": 630,
+        "ma5": 62.44,
+        "ma10": 67.31,
+        "k": 25.6,
+        "d": 29.4
+      },
+      {
+        "open": 63.4,
+        "high": 64.0,
+        "low": 60.6,
+        "close": 61.1,
+        "prevClose": 63.2,
+        "volume": 535,
+        "ma5": 63.12,
+        "ma10": 65.42,
+        "k": 26.8,
+        "d": 28.5
+      },
+      {
+        "open": 62.6,
+        "high": 67.2,
+        "low": 62.6,
+        "close": 67.2,
+        "prevClose": 61.1,
+        "volume": 720,
+        "ma5": 63.88,
+        "ma10": 64.58,
+        "k": 38.4,
+        "d": 31.8
+      },
+      {
+        "open": 68.0,
+        "high": 73.5,
+        "low": 68.0,
+        "close": 71.6,
+        "prevClose": 67.2,
+        "volume": 1430,
+        "ma5": 64.84,
+        "ma10": 64.74,
+        "k": 55.4,
+        "d": 39.7
+      },
+      {
+        "open": 73.1,
+        "high": 74.7,
+        "low": 68.6,
+        "close": 69.6,
+        "prevClose": 71.6,
+        "volume": 1090,
+        "ma5": 66.54,
+        "ma10": 64.58,
+        "k": 61.4,
+        "d": 46.9
+      }
+    ],
+    "symbol": "6425.TWO",
+    "isDisposed": false
+  },
+  {
+    "code": "4760",
+    "name": "勤凱",
+    "categories": [
+      "MajorBuy1D",
+      "MajorBuy"
+    ],
+    "price": 231.5,
+    "prevClose": 237.5,
+    "open": 243.5,
+    "high": 249.0,
+    "low": 229.5,
+    "volume": 662,
+    "ma5": 221.9,
+    "ma10": 213.45,
+    "ma20": 228.4,
+    "ma60": 277.65,
+    "vMa5": 552,
+    "vMa10": 586,
+    "maxVol10d": 1343,
+    "hasVolumeBurst": true,
+    "high5d": 249.0,
+    "high10d": 249.0,
+    "high20d": 272.5,
+    "low5d": 202.5,
+    "low10d": 179.0,
+    "low20d": 179.0,
+    "sparkline": [
+      216.0,
+      194.5,
+      199.0,
+      218.5,
+      197.0,
+      212.5,
+      206.5,
+      221.5,
+      237.5,
+      231.5
+    ],
+    "kd": {
+      "k": 63.7,
+      "d": 49.0,
+      "prevK": 58.0,
+      "prevD": 41.6,
+      "h8": 243.5,
+      "l8": 179.0
+    },
+    "history10d": [
+      {
+        "open": 240.0,
+        "high": 245.0,
+        "low": 216.0,
+        "close": 216.0,
+        "prevClose": 240.0,
+        "volume": 1343,
+        "ma5": 234.1,
+        "ma10": 240.9,
+        "k": 22.4,
+        "d": 28.7
+      },
+      {
+        "open": 201.0,
+        "high": 208.0,
+        "low": 194.5,
+        "close": 194.5,
+        "prevClose": 216.0,
+        "volume": 611,
+        "ma5": 221.7,
+        "ma10": 237.85,
+        "k": 14.9,
+        "d": 24.1
+      },
+      {
+        "open": 179.0,
+        "high": 201.0,
+        "low": 179.0,
+        "close": 199.0,
+        "prevClose": 194.5,
+        "volume": 595,
+        "ma5": 215.2,
+        "ma10": 233.35,
+        "k": 17.1,
+        "d": 21.8
+      },
+      {
+        "open": 218.5,
+        "high": 218.5,
+        "low": 218.5,
+        "close": 218.5,
+        "prevClose": 199.0,
+        "volume": 83,
+        "ma5": 213.6,
+        "ma10": 229.2,
+        "k": 26.2,
+        "d": 23.2
+      },
+      {
+        "open": 211.0,
+        "high": 215.5,
+        "low": 197.0,
+        "close": 197.0,
+        "prevClose": 218.5,
+        "volume": 472,
+        "ma5": 205.0,
+        "ma10": 222.7,
+        "k": 24.5,
+        "d": 23.6
+      },
+      {
+        "open": 202.5,
+        "high": 216.0,
+        "low": 202.5,
+        "close": 212.5,
+        "prevClose": 197.0,
+        "volume": 440,
+        "ma5": 204.3,
+        "ma10": 219.2,
+        "k": 31.0,
+        "d": 26.1
+      },
+      {
+        "open": 214.5,
+        "high": 219.0,
+        "low": 206.5,
+        "close": 206.5,
+        "prevClose": 212.5,
+        "volume": 312,
+        "ma5": 206.7,
+        "ma10": 214.2,
+        "k": 33.8,
+        "d": 28.7
+      },
+      {
+        "open": 211.0,
+        "high": 224.0,
+        "low": 211.0,
+        "close": 221.5,
+        "prevClose": 206.5,
+        "volume": 454,
+        "ma5": 211.2,
+        "ma10": 213.2,
+        "k": 42.7,
+        "d": 33.4
+      },
+      {
+        "open": 226.5,
+        "high": 243.5,
+        "low": 221.5,
+        "close": 237.5,
+        "prevClose": 221.5,
+        "volume": 893,
+        "ma5": 215.0,
+        "ma10": 214.3,
+        "k": 58.0,
+        "d": 41.6
+      },
+      {
+        "open": 243.5,
+        "high": 249.0,
+        "low": 229.5,
+        "close": 231.5,
+        "prevClose": 237.5,
+        "volume": 662,
+        "ma5": 221.9,
+        "ma10": 213.45,
+        "k": 63.7,
+        "d": 49.0
+      }
+    ],
+    "k10d": [
+      {
+        "open": 240.0,
+        "high": 245.0,
+        "low": 216.0,
+        "close": 216.0,
+        "prevClose": 240.0,
+        "volume": 1343,
+        "ma5": 234.1,
+        "ma10": 240.9,
+        "k": 22.4,
+        "d": 28.7
+      },
+      {
+        "open": 201.0,
+        "high": 208.0,
+        "low": 194.5,
+        "close": 194.5,
+        "prevClose": 216.0,
+        "volume": 611,
+        "ma5": 221.7,
+        "ma10": 237.85,
+        "k": 14.9,
+        "d": 24.1
+      },
+      {
+        "open": 179.0,
+        "high": 201.0,
+        "low": 179.0,
+        "close": 199.0,
+        "prevClose": 194.5,
+        "volume": 595,
+        "ma5": 215.2,
+        "ma10": 233.35,
+        "k": 17.1,
+        "d": 21.8
+      },
+      {
+        "open": 218.5,
+        "high": 218.5,
+        "low": 218.5,
+        "close": 218.5,
+        "prevClose": 199.0,
+        "volume": 83,
+        "ma5": 213.6,
+        "ma10": 229.2,
+        "k": 26.2,
+        "d": 23.2
+      },
+      {
+        "open": 211.0,
+        "high": 215.5,
+        "low": 197.0,
+        "close": 197.0,
+        "prevClose": 218.5,
+        "volume": 472,
+        "ma5": 205.0,
+        "ma10": 222.7,
+        "k": 24.5,
+        "d": 23.6
+      },
+      {
+        "open": 202.5,
+        "high": 216.0,
+        "low": 202.5,
+        "close": 212.5,
+        "prevClose": 197.0,
+        "volume": 440,
+        "ma5": 204.3,
+        "ma10": 219.2,
+        "k": 31.0,
+        "d": 26.1
+      },
+      {
+        "open": 214.5,
+        "high": 219.0,
+        "low": 206.5,
+        "close": 206.5,
+        "prevClose": 212.5,
+        "volume": 312,
+        "ma5": 206.7,
+        "ma10": 214.2,
+        "k": 33.8,
+        "d": 28.7
+      },
+      {
+        "open": 211.0,
+        "high": 224.0,
+        "low": 211.0,
+        "close": 221.5,
+        "prevClose": 206.5,
+        "volume": 454,
+        "ma5": 211.2,
+        "ma10": 213.2,
+        "k": 42.7,
+        "d": 33.4
+      },
+      {
+        "open": 226.5,
+        "high": 243.5,
+        "low": 221.5,
+        "close": 237.5,
+        "prevClose": 221.5,
+        "volume": 893,
+        "ma5": 215.0,
+        "ma10": 214.3,
+        "k": 58.0,
+        "d": 41.6
+      },
+      {
+        "open": 243.5,
+        "high": 249.0,
+        "low": 229.5,
+        "close": 231.5,
+        "prevClose": 237.5,
+        "volume": 662,
+        "ma5": 221.9,
+        "ma10": 213.45,
+        "k": 63.7,
+        "d": 49.0
+      }
+    ],
+    "k5d": [
+      {
+        "open": 202.5,
+        "high": 216.0,
+        "low": 202.5,
+        "close": 212.5,
+        "prevClose": 197.0,
+        "volume": 440,
+        "ma5": 204.3,
+        "ma10": 219.2,
+        "k": 31.0,
+        "d": 26.1
+      },
+      {
+        "open": 214.5,
+        "high": 219.0,
+        "low": 206.5,
+        "close": 206.5,
+        "prevClose": 212.5,
+        "volume": 312,
+        "ma5": 206.7,
+        "ma10": 214.2,
+        "k": 33.8,
+        "d": 28.7
+      },
+      {
+        "open": 211.0,
+        "high": 224.0,
+        "low": 211.0,
+        "close": 221.5,
+        "prevClose": 206.5,
+        "volume": 454,
+        "ma5": 211.2,
+        "ma10": 213.2,
+        "k": 42.7,
+        "d": 33.4
+      },
+      {
+        "open": 226.5,
+        "high": 243.5,
+        "low": 221.5,
+        "close": 237.5,
+        "prevClose": 221.5,
+        "volume": 893,
+        "ma5": 215.0,
+        "ma10": 214.3,
+        "k": 58.0,
+        "d": 41.6
+      },
+      {
+        "open": 243.5,
+        "high": 249.0,
+        "low": 229.5,
+        "close": 231.5,
+        "prevClose": 237.5,
+        "volume": 662,
+        "ma5": 221.9,
+        "ma10": 213.45,
+        "k": 63.7,
+        "d": 49.0
+      }
+    ],
+    "symbol": "4760.TWO",
+    "isDisposed": false
+  },
+  {
+    "code": "6186",
+    "name": "新潤",
+    "categories": [
+      "MajorBuy1D",
+      "MajorBuy"
+    ],
+    "price": 28.35,
+    "prevClose": 27.9,
+    "open": 28.1,
+    "high": 28.65,
+    "low": 27.7,
+    "volume": 357,
+    "ma5": 27.67,
+    "ma10": 27.19,
+    "ma20": 27.33,
+    "ma60": 28.66,
+    "vMa5": 249,
+    "vMa10": 392,
+    "maxVol10d": 723,
+    "hasVolumeBurst": false,
+    "high5d": 28.65,
+    "high10d": 28.65,
+    "high20d": 28.65,
+    "low5d": 26.7,
+    "low10d": 25.25,
+    "low20d": 25.25,
+    "sparkline": [
+      27.15,
+      25.75,
+      25.85,
+      27.8,
+      26.95,
+      27.25,
+      27.1,
+      27.75,
+      27.9,
+      28.35
+    ],
+    "kd": {
+      "k": 78.8,
+      "d": 67.5,
+      "prevK": 72.7,
+      "prevD": 61.9,
+      "h8": 28.3,
+      "l8": 25.25
+    },
+    "history10d": [
+      {
+        "open": 28.1,
+        "high": 28.2,
+        "low": 27.1,
+        "close": 27.15,
+        "prevClose": 28.1,
+        "volume": 452,
+        "ma5": 27.59,
+        "ma10": 27.41,
+        "k": 51.4,
+        "d": 51.8
+      },
+      {
+        "open": 27.0,
+        "high": 27.0,
+        "low": 25.6,
+        "close": 25.75,
+        "prevClose": 27.15,
+        "volume": 723,
+        "ma5": 27.22,
+        "ma10": 27.27,
+        "k": 36.1,
+        "d": 46.6
+      },
+      {
+        "open": 25.4,
+        "high": 26.25,
+        "low": 25.25,
+        "close": 25.85,
+        "prevClose": 25.75,
+        "volume": 540,
+        "ma5": 26.88,
+        "ma10": 27.1,
+        "k": 30.6,
+        "d": 41.3
+      },
+      {
+        "open": 26.7,
+        "high": 28.3,
+        "low": 26.5,
+        "close": 27.8,
+        "prevClose": 25.85,
+        "volume": 372,
+        "ma5": 26.93,
+        "ma10": 27.15,
+        "k": 48.3,
+        "d": 43.6
+      },
+      {
+        "open": 27.0,
+        "high": 27.2,
+        "low": 26.3,
+        "close": 26.95,
+        "prevClose": 27.8,
+        "volume": 588,
+        "ma5": 26.7,
+        "ma10": 27.14,
+        "k": 50.8,
+        "d": 46.0
+      },
+      {
+        "open": 26.95,
+        "high": 27.6,
+        "low": 26.95,
+        "close": 27.25,
+        "prevClose": 26.95,
+        "volume": 215,
+        "ma5": 26.72,
+        "ma10": 27.15,
+        "k": 55.7,
+        "d": 49.2
+      },
+      {
+        "open": 27.0,
+        "high": 27.4,
+        "low": 26.7,
+        "close": 27.1,
+        "prevClose": 27.25,
+        "volume": 244,
+        "ma5": 26.99,
+        "ma10": 27.1,
+        "k": 57.4,
+        "d": 51.9
+      },
+      {
+        "open": 27.1,
+        "high": 28.0,
+        "low": 27.1,
+        "close": 27.75,
+        "prevClose": 27.1,
+        "volume": 248,
+        "ma5": 27.37,
+        "ma10": 27.12,
+        "k": 65.6,
+        "d": 56.5
+      },
+      {
+        "open": 27.7,
+        "high": 27.9,
+        "low": 27.35,
+        "close": 27.9,
+        "prevClose": 27.75,
+        "volume": 181,
+        "ma5": 27.39,
+        "ma10": 27.16,
+        "k": 72.7,
+        "d": 61.9
+      },
+      {
+        "open": 28.1,
+        "high": 28.65,
+        "low": 27.7,
+        "close": 28.35,
+        "prevClose": 27.9,
+        "volume": 357,
+        "ma5": 27.67,
+        "ma10": 27.19,
+        "k": 78.8,
+        "d": 67.5
+      }
+    ],
+    "k10d": [
+      {
+        "open": 28.1,
+        "high": 28.2,
+        "low": 27.1,
+        "close": 27.15,
+        "prevClose": 28.1,
+        "volume": 452,
+        "ma5": 27.59,
+        "ma10": 27.41,
+        "k": 51.4,
+        "d": 51.8
+      },
+      {
+        "open": 27.0,
+        "high": 27.0,
+        "low": 25.6,
+        "close": 25.75,
+        "prevClose": 27.15,
+        "volume": 723,
+        "ma5": 27.22,
+        "ma10": 27.27,
+        "k": 36.1,
+        "d": 46.6
+      },
+      {
+        "open": 25.4,
+        "high": 26.25,
+        "low": 25.25,
+        "close": 25.85,
+        "prevClose": 25.75,
+        "volume": 540,
+        "ma5": 26.88,
+        "ma10": 27.1,
+        "k": 30.6,
+        "d": 41.3
+      },
+      {
+        "open": 26.7,
+        "high": 28.3,
+        "low": 26.5,
+        "close": 27.8,
+        "prevClose": 25.85,
+        "volume": 372,
+        "ma5": 26.93,
+        "ma10": 27.15,
+        "k": 48.3,
+        "d": 43.6
+      },
+      {
+        "open": 27.0,
+        "high": 27.2,
+        "low": 26.3,
+        "close": 26.95,
+        "prevClose": 27.8,
+        "volume": 588,
+        "ma5": 26.7,
+        "ma10": 27.14,
+        "k": 50.8,
+        "d": 46.0
+      },
+      {
+        "open": 26.95,
+        "high": 27.6,
+        "low": 26.95,
+        "close": 27.25,
+        "prevClose": 26.95,
+        "volume": 215,
+        "ma5": 26.72,
+        "ma10": 27.15,
+        "k": 55.7,
+        "d": 49.2
+      },
+      {
+        "open": 27.0,
+        "high": 27.4,
+        "low": 26.7,
+        "close": 27.1,
+        "prevClose": 27.25,
+        "volume": 244,
+        "ma5": 26.99,
+        "ma10": 27.1,
+        "k": 57.4,
+        "d": 51.9
+      },
+      {
+        "open": 27.1,
+        "high": 28.0,
+        "low": 27.1,
+        "close": 27.75,
+        "prevClose": 27.1,
+        "volume": 248,
+        "ma5": 27.37,
+        "ma10": 27.12,
+        "k": 65.6,
+        "d": 56.5
+      },
+      {
+        "open": 27.7,
+        "high": 27.9,
+        "low": 27.35,
+        "close": 27.9,
+        "prevClose": 27.75,
+        "volume": 181,
+        "ma5": 27.39,
+        "ma10": 27.16,
+        "k": 72.7,
+        "d": 61.9
+      },
+      {
+        "open": 28.1,
+        "high": 28.65,
+        "low": 27.7,
+        "close": 28.35,
+        "prevClose": 27.9,
+        "volume": 357,
+        "ma5": 27.67,
+        "ma10": 27.19,
+        "k": 78.8,
+        "d": 67.5
+      }
+    ],
+    "k5d": [
+      {
+        "open": 26.95,
+        "high": 27.6,
+        "low": 26.95,
+        "close": 27.25,
+        "prevClose": 26.95,
+        "volume": 215,
+        "ma5": 26.72,
+        "ma10": 27.15,
+        "k": 55.7,
+        "d": 49.2
+      },
+      {
+        "open": 27.0,
+        "high": 27.4,
+        "low": 26.7,
+        "close": 27.1,
+        "prevClose": 27.25,
+        "volume": 244,
+        "ma5": 26.99,
+        "ma10": 27.1,
+        "k": 57.4,
+        "d": 51.9
+      },
+      {
+        "open": 27.1,
+        "high": 28.0,
+        "low": 27.1,
+        "close": 27.75,
+        "prevClose": 27.1,
+        "volume": 248,
+        "ma5": 27.37,
+        "ma10": 27.12,
+        "k": 65.6,
+        "d": 56.5
+      },
+      {
+        "open": 27.7,
+        "high": 27.9,
+        "low": 27.35,
+        "close": 27.9,
+        "prevClose": 27.75,
+        "volume": 181,
+        "ma5": 27.39,
+        "ma10": 27.16,
+        "k": 72.7,
+        "d": 61.9
+      },
+      {
+        "open": 28.1,
+        "high": 28.65,
+        "low": 27.7,
+        "close": 28.35,
+        "prevClose": 27.9,
+        "volume": 357,
+        "ma5": 27.67,
+        "ma10": 27.19,
+        "k": 78.8,
+        "d": 67.5
+      }
+    ],
+    "symbol": "6186.TWO",
+    "isDisposed": false
+  },
+  {
+    "code": "8064",
+    "name": "東捷",
+    "categories": [
+      "MajorBuy3D",
+      "MajorBuy"
+    ],
+    "price": 84.3,
+    "prevClose": 85.0,
+    "open": 88.0,
+    "high": 89.5,
+    "low": 83.4,
+    "volume": 2524,
+    "ma5": 79.28,
+    "ma10": 75.24,
+    "ma20": 83.7,
+    "ma60": 110.98,
+    "vMa5": 1733,
+    "vMa10": 1722,
+    "maxVol10d": 2973,
+    "hasVolumeBurst": true,
+    "high5d": 89.5,
+    "high10d": 89.5,
+    "high20d": 110.0,
+    "low5d": 71.7,
+    "low10d": 60.6,
+    "low20d": 60.6,
+    "sparkline": [
+      74.7,
+      67.3,
+      68.7,
+      75.5,
+      69.8,
+      74.8,
+      73.3,
+      79.0,
+      85.0,
+      84.3
+    ],
+    "kd": {
+      "k": 67.4,
+      "d": 49.5,
+      "prevK": 60.1,
+      "prevD": 40.6,
+      "h8": 86.9,
+      "l8": 60.6
+    },
+    "history10d": [
+      {
+        "open": 83.0,
+        "high": 83.5,
+        "low": 74.7,
+        "close": 74.7,
+        "prevClose": 83.0,
+        "volume": 2620,
+        "ma5": 86.54,
+        "ma10": 90.47,
+        "k": 16.6,
+        "d": 26.4
+      },
+      {
+        "open": 67.6,
+        "high": 68.8,
+        "low": 67.3,
+        "close": 67.3,
+        "prevClose": 74.7,
+        "volume": 1030,
+        "ma5": 79.9,
+        "ma10": 88.81,
+        "k": 11.1,
+        "d": 21.3
+      },
+      {
+        "open": 60.6,
+        "high": 69.1,
+        "low": 60.6,
+        "close": 68.7,
+        "prevClose": 67.3,
+        "volume": 2973,
+        "ma5": 75.54,
+        "ma10": 86.6,
+        "k": 12.9,
+        "d": 18.5
+      },
+      {
+        "open": 75.5,
+        "high": 75.5,
+        "low": 75.5,
+        "close": 75.5,
+        "prevClose": 68.7,
+        "volume": 134,
+        "ma5": 73.84,
+        "ma10": 84.53,
+        "k": 18.6,
+        "d": 18.5
+      },
+      {
+        "open": 72.5,
+        "high": 76.2,
+        "low": 68.0,
+        "close": 69.8,
+        "prevClose": 75.5,
+        "volume": 1796,
+        "ma5": 71.2,
+        "ma10": 81.31,
+        "k": 19.4,
+        "d": 18.8
+      },
+      {
+        "open": 72.0,
+        "high": 75.7,
+        "low": 71.7,
+        "close": 74.8,
+        "prevClose": 69.8,
+        "volume": 1342,
+        "ma5": 71.22,
+        "ma10": 78.88,
+        "k": 24.8,
+        "d": 20.8
+      },
+      {
+        "open": 74.2,
+        "high": 76.4,
+        "low": 72.7,
+        "close": 73.3,
+        "prevClose": 74.8,
+        "volume": 829,
+        "ma5": 72.42,
+        "ma10": 76.16,
+        "k": 31.5,
+        "d": 24.4
+      },
+      {
+        "open": 75.5,
+        "high": 79.5,
+        "low": 75.2,
+        "close": 79.0,
+        "prevClose": 73.3,
+        "volume": 1037,
+        "ma5": 74.48,
+        "ma10": 75.01,
+        "k": 43.8,
+        "d": 30.8
+      },
+      {
+        "open": 80.2,
+        "high": 86.9,
+        "low": 80.2,
+        "close": 85.0,
+        "prevClose": 79.0,
+        "volume": 2930,
+        "ma5": 76.38,
+        "ma10": 75.11,
+        "k": 60.1,
+        "d": 40.6
+      },
+      {
+        "open": 88.0,
+        "high": 89.5,
+        "low": 83.4,
+        "close": 84.3,
+        "prevClose": 85.0,
+        "volume": 2524,
+        "ma5": 79.28,
+        "ma10": 75.24,
+        "k": 67.4,
+        "d": 49.5
+      }
+    ],
+    "k10d": [
+      {
+        "open": 83.0,
+        "high": 83.5,
+        "low": 74.7,
+        "close": 74.7,
+        "prevClose": 83.0,
+        "volume": 2620,
+        "ma5": 86.54,
+        "ma10": 90.47,
+        "k": 16.6,
+        "d": 26.4
+      },
+      {
+        "open": 67.6,
+        "high": 68.8,
+        "low": 67.3,
+        "close": 67.3,
+        "prevClose": 74.7,
+        "volume": 1030,
+        "ma5": 79.9,
+        "ma10": 88.81,
+        "k": 11.1,
+        "d": 21.3
+      },
+      {
+        "open": 60.6,
+        "high": 69.1,
+        "low": 60.6,
+        "close": 68.7,
+        "prevClose": 67.3,
+        "volume": 2973,
+        "ma5": 75.54,
+        "ma10": 86.6,
+        "k": 12.9,
+        "d": 18.5
+      },
+      {
+        "open": 75.5,
+        "high": 75.5,
+        "low": 75.5,
+        "close": 75.5,
+        "prevClose": 68.7,
+        "volume": 134,
+        "ma5": 73.84,
+        "ma10": 84.53,
+        "k": 18.6,
+        "d": 18.5
+      },
+      {
+        "open": 72.5,
+        "high": 76.2,
+        "low": 68.0,
+        "close": 69.8,
+        "prevClose": 75.5,
+        "volume": 1796,
+        "ma5": 71.2,
+        "ma10": 81.31,
+        "k": 19.4,
+        "d": 18.8
+      },
+      {
+        "open": 72.0,
+        "high": 75.7,
+        "low": 71.7,
+        "close": 74.8,
+        "prevClose": 69.8,
+        "volume": 1342,
+        "ma5": 71.22,
+        "ma10": 78.88,
+        "k": 24.8,
+        "d": 20.8
+      },
+      {
+        "open": 74.2,
+        "high": 76.4,
+        "low": 72.7,
+        "close": 73.3,
+        "prevClose": 74.8,
+        "volume": 829,
+        "ma5": 72.42,
+        "ma10": 76.16,
+        "k": 31.5,
+        "d": 24.4
+      },
+      {
+        "open": 75.5,
+        "high": 79.5,
+        "low": 75.2,
+        "close": 79.0,
+        "prevClose": 73.3,
+        "volume": 1037,
+        "ma5": 74.48,
+        "ma10": 75.01,
+        "k": 43.8,
+        "d": 30.8
+      },
+      {
+        "open": 80.2,
+        "high": 86.9,
+        "low": 80.2,
+        "close": 85.0,
+        "prevClose": 79.0,
+        "volume": 2930,
+        "ma5": 76.38,
+        "ma10": 75.11,
+        "k": 60.1,
+        "d": 40.6
+      },
+      {
+        "open": 88.0,
+        "high": 89.5,
+        "low": 83.4,
+        "close": 84.3,
+        "prevClose": 85.0,
+        "volume": 2524,
+        "ma5": 79.28,
+        "ma10": 75.24,
+        "k": 67.4,
+        "d": 49.5
+      }
+    ],
+    "k5d": [
+      {
+        "open": 72.0,
+        "high": 75.7,
+        "low": 71.7,
+        "close": 74.8,
+        "prevClose": 69.8,
+        "volume": 1342,
+        "ma5": 71.22,
+        "ma10": 78.88,
+        "k": 24.8,
+        "d": 20.8
+      },
+      {
+        "open": 74.2,
+        "high": 76.4,
+        "low": 72.7,
+        "close": 73.3,
+        "prevClose": 74.8,
+        "volume": 829,
+        "ma5": 72.42,
+        "ma10": 76.16,
+        "k": 31.5,
+        "d": 24.4
+      },
+      {
+        "open": 75.5,
+        "high": 79.5,
+        "low": 75.2,
+        "close": 79.0,
+        "prevClose": 73.3,
+        "volume": 1037,
+        "ma5": 74.48,
+        "ma10": 75.01,
+        "k": 43.8,
+        "d": 30.8
+      },
+      {
+        "open": 80.2,
+        "high": 86.9,
+        "low": 80.2,
+        "close": 85.0,
+        "prevClose": 79.0,
+        "volume": 2930,
+        "ma5": 76.38,
+        "ma10": 75.11,
+        "k": 60.1,
+        "d": 40.6
+      },
+      {
+        "open": 88.0,
+        "high": 89.5,
+        "low": 83.4,
+        "close": 84.3,
+        "prevClose": 85.0,
+        "volume": 2524,
+        "ma5": 79.28,
+        "ma10": 75.24,
+        "k": 67.4,
+        "d": 49.5
+      }
+    ],
+    "symbol": "8064.TWO",
     "isDisposed": false
   }
 ];
