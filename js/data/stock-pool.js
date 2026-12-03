@@ -1033,7 +1033,7 @@ const TOP100_VOLUME = {
     {
       "code": "1303",
       "name": "南亞",
-      "volume": 91532,
+      "volume": 91686,
       "market": "上市"
     },
     {
@@ -1121,6 +1121,12 @@ const TOP100_VOLUME = {
       "market": "上市"
     },
     {
+      "code": "2615",
+      "name": "萬海",
+      "volume": 44095,
+      "market": "上市"
+    },
+    {
       "code": "2468",
       "name": "華經",
       "volume": 43641,
@@ -1171,7 +1177,7 @@ const TOP100_VOLUME = {
     {
       "code": "2408",
       "name": "南亞科",
-      "volume": 36652,
+      "volume": 36656,
       "market": "上市"
     },
     {
@@ -1193,6 +1199,12 @@ const TOP100_VOLUME = {
       "market": "上市"
     },
     {
+      "code": "2883",
+      "name": "凱基金",
+      "volume": 35618,
+      "market": "上市"
+    },
+    {
       "code": "00407A",
       "name": "主動凱基台灣",
       "volume": 34815,
@@ -1207,13 +1219,7 @@ const TOP100_VOLUME = {
     {
       "code": "3189",
       "name": "景碩",
-      "volume": 31878,
-      "market": "上市"
-    },
-    {
-      "code": "2883",
-      "name": "凱基金",
-      "volume": 31152,
+      "volume": 32056,
       "market": "上市"
     },
     {
@@ -1225,19 +1231,13 @@ const TOP100_VOLUME = {
     {
       "code": "2884",
       "name": "玉山金",
-      "volume": 30481,
+      "volume": 30631,
       "market": "上市"
     },
     {
       "code": "00953B",
       "name": "群益優選非投等債",
       "volume": 29861,
-      "market": "上市"
-    },
-    {
-      "code": "4916",
-      "name": "事欣科",
-      "volume": 28517,
       "market": "上市"
     },
     {
@@ -1267,7 +1267,7 @@ const TOP100_VOLUME = {
     {
       "code": "5457",
       "name": "宣德",
-      "volume": 21045,
+      "volume": 22545,
       "market": "上櫃"
     },
     {
@@ -1381,7 +1381,7 @@ const TOP100_VOLUME = {
     {
       "code": "6488",
       "name": "環球晶",
-      "volume": 8360,
+      "volume": 8401,
       "market": "上櫃"
     },
     {
@@ -1551,13 +1551,13 @@ const VALUE_TOP = {
     {
       "code": "2330",
       "name": "台積電",
-      "amount": 57417712,
+      "amount": 58085426,
       "market": "上市"
     },
     {
       "code": "2454",
       "name": "聯發科",
-      "amount": 35335172,
+      "amount": 35456847,
       "market": "上市"
     },
     {
@@ -1569,25 +1569,25 @@ const VALUE_TOP = {
     {
       "code": "2383",
       "name": "台光電",
-      "amount": 26184510,
+      "amount": 26212080,
       "market": "上市"
     },
     {
       "code": "2308",
       "name": "台達電",
-      "amount": 25592081,
+      "amount": 25682741,
       "market": "上市"
     },
     {
       "code": "1303",
       "name": "南亞",
-      "amount": 24340959,
+      "amount": 24379975,
       "market": "上市"
     },
     {
       "code": "3189",
       "name": "景碩",
-      "amount": 19578250,
+      "amount": 19681490,
       "market": "上市"
     },
     {
@@ -1599,7 +1599,7 @@ const VALUE_TOP = {
     {
       "code": "3443",
       "name": "創意",
-      "amount": 17199275,
+      "amount": 17365155,
       "market": "上市"
     },
     {
@@ -1623,7 +1623,7 @@ const VALUE_TOP = {
     {
       "code": "2408",
       "name": "南亞科",
-      "amount": 13273210,
+      "amount": 13274498,
       "market": "上市"
     },
     {
@@ -1641,7 +1641,7 @@ const VALUE_TOP = {
     {
       "code": "3661",
       "name": "世芯-KY",
-      "amount": 11346740,
+      "amount": 11367670,
       "market": "上市"
     },
     {
@@ -1651,15 +1651,15 @@ const VALUE_TOP = {
       "market": "上市"
     },
     {
-      "code": "00631L",
-      "name": "元大台灣50正2",
-      "amount": 10341863,
+      "code": "3017",
+      "name": "奇鋐",
+      "amount": 10357535,
       "market": "上市"
     },
     {
-      "code": "3017",
-      "name": "奇鋐",
-      "amount": 10336325,
+      "code": "00631L",
+      "name": "元大台灣50正2",
+      "amount": 10341863,
       "market": "上市"
     },
     {
@@ -1695,7 +1695,7 @@ const VALUE_TOP = {
     {
       "code": "2345",
       "name": "智邦",
-      "amount": 6580291,
+      "amount": 6658446,
       "market": "上市"
     },
     {
@@ -1783,6 +1783,12 @@ const VALUE_TOP = {
       "market": "上市"
     },
     {
+      "code": "2615",
+      "name": "萬海",
+      "amount": 4659466,
+      "market": "上市"
+    },
+    {
       "code": "3406",
       "name": "玉晶光",
       "amount": 4627660,
@@ -1843,12 +1849,6 @@ const VALUE_TOP = {
       "market": "上市"
     },
     {
-      "code": "7769",
-      "name": "鴻勁",
-      "amount": 3370097,
-      "market": "上市"
-    },
-    {
       "code": "3105",
       "name": "穩懋",
       "amount": 32187307,
@@ -1899,7 +1899,7 @@ const VALUE_TOP = {
     {
       "code": "6488",
       "name": "環球晶",
-      "amount": 4974250,
+      "amount": 4997415,
       "market": "上櫃"
     },
     {
@@ -2083,15 +2083,15 @@ const VALUE_TOP = {
       "market": "上櫃"
     },
     {
-      "code": "3624",
-      "name": "光頡",
-      "amount": 713601,
+      "code": "5457",
+      "name": "宣德",
+      "amount": 735751,
       "market": "上櫃"
     },
     {
-      "code": "5457",
-      "name": "宣德",
-      "amount": 690751,
+      "code": "3624",
+      "name": "光頡",
+      "amount": 713601,
       "market": "上櫃"
     },
     {
@@ -2225,7 +2225,7 @@ const SITCA_BUY_3D = {
     {
       "code": "2301",
       "name": "光寶科",
-      "buyVol": 10030,
+      "buyVol": 10029,
       "market": "上市"
     },
     {
@@ -2291,13 +2291,7 @@ const SITCA_BUY_3D = {
     {
       "code": "3045",
       "name": "台灣大",
-      "buyVol": 4420,
-      "market": "上市"
-    },
-    {
-      "code": "1303",
-      "name": "南亞",
-      "buyVol": 4278,
+      "buyVol": 4413,
       "market": "上市"
     },
     {
@@ -2310,6 +2304,12 @@ const SITCA_BUY_3D = {
       "code": "2455",
       "name": "全新",
       "buyVol": 3995,
+      "market": "上市"
+    },
+    {
+      "code": "1303",
+      "name": "南亞",
+      "buyVol": 3804,
       "market": "上市"
     },
     {
@@ -2403,15 +2403,15 @@ const SITCA_BUY_3D = {
       "market": "上市"
     },
     {
-      "code": "2344",
-      "name": "華邦電",
-      "buyVol": 1938,
-      "market": "上市"
-    },
-    {
       "code": "1319",
       "name": "東陽",
       "buyVol": 1895,
+      "market": "上市"
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "buyVol": 1873,
       "market": "上市"
     },
     {
@@ -2459,7 +2459,7 @@ const SITCA_BUY_3D = {
     {
       "code": "3105",
       "name": "穩懋",
-      "buyVol": 9029,
+      "buyVol": 8657,
       "market": "上櫃"
     },
     {
@@ -2511,12 +2511,6 @@ const SITCA_BUY_3D = {
       "market": "上櫃"
     },
     {
-      "code": "3491",
-      "name": "昇達科",
-      "buyVol": 617,
-      "market": "上櫃"
-    },
-    {
       "code": "3260",
       "name": "威剛",
       "buyVol": 571,
@@ -2526,6 +2520,12 @@ const SITCA_BUY_3D = {
       "code": "6187",
       "name": "萬潤",
       "buyVol": 563,
+      "market": "上櫃"
+    },
+    {
+      "code": "3491",
+      "name": "昇達科",
+      "buyVol": 508,
       "market": "上櫃"
     },
     {
@@ -2543,7 +2543,7 @@ const SITCA_BUY_3D = {
     {
       "code": "3529",
       "name": "力旺",
-      "buyVol": 326,
+      "buyVol": 378,
       "market": "上櫃"
     },
     {
@@ -2579,7 +2579,7 @@ const SITCA_BUY_3D = {
     {
       "code": "5274",
       "name": "信驊",
-      "buyVol": 138,
+      "buyVol": 126,
       "market": "上櫃"
     },
     {
@@ -2825,7 +2825,7 @@ const SITCA_BUY_3D = {
     {
       "code": "2301",
       "name": "光寶科",
-      "buyVol": 20993,
+      "buyVol": 20992,
       "market": "上市"
     },
     {
@@ -2873,19 +2873,13 @@ const SITCA_BUY_3D = {
     {
       "code": "3045",
       "name": "台灣大",
-      "buyVol": 8225,
+      "buyVol": 8218,
       "market": "上市"
     },
     {
       "code": "2347",
       "name": "聯強",
       "buyVol": 7938,
-      "market": "上市"
-    },
-    {
-      "code": "1303",
-      "name": "南亞",
-      "buyVol": 6510,
       "market": "上市"
     },
     {
@@ -2898,6 +2892,12 @@ const SITCA_BUY_3D = {
       "code": "3481",
       "name": "群創",
       "buyVol": 6098,
+      "market": "上市"
+    },
+    {
+      "code": "1303",
+      "name": "南亞",
+      "buyVol": 6036,
       "market": "上市"
     },
     {
@@ -3005,13 +3005,13 @@ const SITCA_BUY_3D = {
     {
       "code": "2344",
       "name": "華邦電",
-      "buyVol": 3050,
+      "buyVol": 2985,
       "market": "上市"
     },
     {
       "code": "2345",
       "name": "智邦",
-      "buyVol": 2892,
+      "buyVol": 2973,
       "market": "上市"
     },
     {
@@ -3059,7 +3059,7 @@ const SITCA_BUY_3D = {
     {
       "code": "3105",
       "name": "穩懋",
-      "buyVol": 11954,
+      "buyVol": 11582,
       "market": "上櫃"
     },
     {
@@ -3101,7 +3101,7 @@ const SITCA_BUY_3D = {
     {
       "code": "3491",
       "name": "昇達科",
-      "buyVol": 1173,
+      "buyVol": 1064,
       "market": "上櫃"
     },
     {
@@ -3123,15 +3123,15 @@ const SITCA_BUY_3D = {
       "market": "上櫃"
     },
     {
-      "code": "3264",
-      "name": "欣銓",
-      "buyVol": 377,
+      "code": "3529",
+      "name": "力旺",
+      "buyVol": 378,
       "market": "上櫃"
     },
     {
-      "code": "3529",
-      "name": "力旺",
-      "buyVol": 326,
+      "code": "3264",
+      "name": "欣銓",
+      "buyVol": 377,
       "market": "上櫃"
     },
     {
@@ -3167,7 +3167,7 @@ const SITCA_BUY_3D = {
     {
       "code": "5274",
       "name": "信驊",
-      "buyVol": 183,
+      "buyVol": 171,
       "market": "上櫃"
     },
     {
@@ -4181,12 +4181,6 @@ const FOREIGN_BUY_1D = {
       "market": "上市"
     },
     {
-      "code": "2615",
-      "name": "萬海",
-      "buyVol": 6615,
-      "market": "上市"
-    },
-    {
       "code": "3006",
       "name": "晶豪科",
       "buyVol": 6494,
@@ -4262,6 +4256,12 @@ const FOREIGN_BUY_1D = {
       "code": "00940",
       "name": "元大台灣價值高息",
       "buyVol": 4657,
+      "market": "上市"
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "buyVol": 4507,
       "market": "上市"
     },
     {
@@ -5969,7 +5969,7 @@ const TURNOVER_RATE = {
     {
       "code": "3189",
       "name": "景碩",
-      "turnoverRate": 6.05,
+      "turnoverRate": 6.08,
       "market": "上市"
     },
     {
@@ -6135,15 +6135,15 @@ const TURNOVER_RATE = {
       "market": "上櫃"
     },
     {
-      "code": "4533",
-      "name": "協易機",
-      "turnoverRate": 10.98,
+      "code": "5457",
+      "name": "宣德",
+      "turnoverRate": 11.49,
       "market": "上櫃"
     },
     {
-      "code": "5457",
-      "name": "宣德",
-      "turnoverRate": 10.72,
+      "code": "4533",
+      "name": "協易機",
+      "turnoverRate": 10.98,
       "market": "上櫃"
     },
     {
@@ -6384,39 +6384,39 @@ const TURNOVER_RATE = {
 };
 
 const HOLDINGS_0051 = {
-  "date": "2026/12/02",
+  "date": "2026/12/03",
   "sourceName": "0051 官方成分股 (元大中型100)",
   "sourceUrl": "https://www.moneydj.com/ETF/X/Basic/Basic0007B.xdjhtm?etfid=0051.TW",
   "stocks": [
     {
       "code": "2379",
       "name": "瑞昱",
-      "weight": "3.66%"
+      "weight": "3.46%"
     },
     {
       "code": "3661",
       "name": "世芯-KY",
-      "weight": "3.34%"
+      "weight": "3.46%"
     },
     {
       "code": "3481",
       "name": "群創",
-      "weight": "2.69%"
+      "weight": "2.71%"
     },
     {
       "code": "3034",
       "name": "聯詠",
-      "weight": "2.66%"
+      "weight": "2.60%"
     },
     {
       "code": "1301",
       "name": "台塑",
-      "weight": "2.61%"
+      "weight": "2.60%"
     },
     {
       "code": "2313",
       "name": "華通",
-      "weight": "2.42%"
+      "weight": "2.45%"
     },
     {
       "code": "3044",
@@ -6426,32 +6426,37 @@ const HOLDINGS_0051 = {
     {
       "code": "1326",
       "name": "台化",
-      "weight": "2.22%"
-    },
-    {
-      "code": "2801",
-      "name": "彰銀",
-      "weight": "2.05%"
-    },
-    {
-      "code": "5876",
-      "name": "上海商銀",
-      "weight": "2.03%"
-    },
-    {
-      "code": "2002",
-      "name": "中鋼",
-      "weight": "1.97%"
+      "weight": "2.21%"
     },
     {
       "code": "3189",
       "name": "景碩",
-      "weight": "1.96%"
+      "weight": "2.04%"
+    },
+    {
+      "code": "2801",
+      "name": "彰銀",
+      "weight": "2.01%"
+    },
+    {
+      "code": "5876",
+      "name": "上海商銀",
+      "weight": "1.97%"
     },
     {
       "code": "6770",
       "name": "力積電",
-      "weight": "1.95%"
+      "weight": "1.97%"
+    },
+    {
+      "code": "2002",
+      "name": "中鋼",
+      "weight": "1.94%"
+    },
+    {
+      "code": "2404",
+      "name": "漢唐",
+      "weight": "1.74%"
     },
     {
       "code": "4938",
@@ -6459,44 +6464,34 @@ const HOLDINGS_0051 = {
       "weight": "1.72%"
     },
     {
-      "code": "2404",
-      "name": "漢唐",
-      "weight": "1.72%"
-    },
-    {
       "code": "1101",
       "name": "台泥",
-      "weight": "1.70%"
+      "weight": "1.65%"
     },
     {
       "code": "2409",
       "name": "友達",
-      "weight": "1.61%"
-    },
-    {
-      "code": "2207",
-      "name": "和泰車",
-      "weight": "1.55%"
-    },
-    {
-      "code": "2615",
-      "name": "萬海",
-      "weight": "1.52%"
+      "weight": "1.62%"
     },
     {
       "code": "6239",
       "name": "力成",
-      "weight": "1.51%"
+      "weight": "1.53%"
+    },
+    {
+      "code": "2615",
+      "name": "萬海",
+      "weight": "1.50%"
+    },
+    {
+      "code": "2207",
+      "name": "和泰車",
+      "weight": "1.48%"
     },
     {
       "code": "2376",
       "name": "技嘉",
-      "weight": "1.46%"
-    },
-    {
-      "code": "1590",
-      "name": "亞德客-KY",
-      "weight": "1.46%"
+      "weight": "1.45%"
     },
     {
       "code": "3533",
@@ -6506,47 +6501,47 @@ const HOLDINGS_0051 = {
     {
       "code": "2337",
       "name": "旺宏",
-      "weight": "1.38%"
+      "weight": "1.40%"
+    },
+    {
+      "code": "1590",
+      "name": "亞德客-KY",
+      "weight": "1.36%"
     },
     {
       "code": "3036",
       "name": "文曄",
-      "weight": "1.31%"
-    },
-    {
-      "code": "2618",
-      "name": "長榮航",
-      "weight": "1.31%"
+      "weight": "1.30%"
     },
     {
       "code": "5871",
       "name": "中租-KY",
-      "weight": "1.29%"
+      "weight": "1.28%"
     },
     {
-      "code": "2834",
-      "name": "臺企銀",
-      "weight": "1.26%"
-    },
-    {
-      "code": "3702",
-      "name": "大聯大",
-      "weight": "1.24%"
+      "code": "2618",
+      "name": "長榮航",
+      "weight": "1.27%"
     },
     {
       "code": "6213",
       "name": "聯茂",
-      "weight": "1.18%"
+      "weight": "1.26%"
+    },
+    {
+      "code": "2834",
+      "name": "臺企銀",
+      "weight": "1.24%"
+    },
+    {
+      "code": "3702",
+      "name": "大聯大",
+      "weight": "1.21%"
     },
     {
       "code": "6415",
       "name": "矽力*-KY",
-      "weight": "1.17%"
-    },
-    {
-      "code": "2912",
-      "name": "統一超",
-      "weight": "1.10%"
+      "weight": "1.21%"
     },
     {
       "code": "2324",
@@ -6554,9 +6549,24 @@ const HOLDINGS_0051 = {
       "weight": "1.10%"
     },
     {
+      "code": "2912",
+      "name": "統一超",
+      "weight": "1.07%"
+    },
+    {
+      "code": "8996",
+      "name": "高力",
+      "weight": "1.06%"
+    },
+    {
+      "code": "6805",
+      "name": "富世達",
+      "weight": "1.04%"
+    },
+    {
       "code": "2609",
       "name": "陽明",
-      "weight": "1.03%"
+      "weight": "1.02%"
     },
     {
       "code": "2356",
@@ -6564,14 +6574,9 @@ const HOLDINGS_0051 = {
       "weight": "1.00%"
     },
     {
-      "code": "6805",
-      "name": "富世達",
+      "code": "6515",
+      "name": "穎崴",
       "weight": "1.00%"
-    },
-    {
-      "code": "8996",
-      "name": "高力",
-      "weight": "0.99%"
     },
     {
       "code": "6139",
@@ -6579,104 +6584,99 @@ const HOLDINGS_0051 = {
       "weight": "0.97%"
     },
     {
-      "code": "6515",
-      "name": "穎崴",
-      "weight": "0.94%"
-    },
-    {
       "code": "2347",
       "name": "聯強",
-      "weight": "0.93%"
-    },
-    {
-      "code": "2049",
-      "name": "上銀",
-      "weight": "0.90%"
-    },
-    {
-      "code": "1605",
-      "name": "華新",
-      "weight": "0.89%"
+      "weight": "0.92%"
     },
     {
       "code": "2377",
       "name": "微星",
+      "weight": "0.89%"
+    },
+    {
+      "code": "2049",
+      "name": "上銀",
+      "weight": "0.89%"
+    },
+    {
+      "code": "1605",
+      "name": "華新",
       "weight": "0.88%"
     },
     {
       "code": "2474",
       "name": "可成",
-      "weight": "0.88%"
-    },
-    {
-      "code": "2027",
-      "name": "大成鋼",
       "weight": "0.86%"
-    },
-    {
-      "code": "1402",
-      "name": "遠東新",
-      "weight": "0.83%"
     },
     {
       "code": "1519",
       "name": "華城",
-      "weight": "0.82%"
+      "weight": "0.85%"
+    },
+    {
+      "code": "2027",
+      "name": "大成鋼",
+      "weight": "0.83%"
     },
     {
       "code": "1560",
       "name": "中砂",
-      "weight": "0.81%"
+      "weight": "0.82%"
+    },
+    {
+      "code": "1402",
+      "name": "遠東新",
+      "weight": "0.82%"
     },
     {
       "code": "2353",
       "name": "宏碁",
-      "weight": "0.81%"
-    },
-    {
-      "code": "1102",
-      "name": "亞泥",
-      "weight": "0.79%"
+      "weight": "0.82%"
     },
     {
       "code": "6285",
       "name": "啟碁",
-      "weight": "0.78%"
+      "weight": "0.80%"
     },
     {
-      "code": "1476",
-      "name": "儒鴻",
-      "weight": "0.75%"
-    },
-    {
-      "code": "1504",
-      "name": "東元",
-      "weight": "0.74%"
-    },
-    {
-      "code": "5434",
-      "name": "崇越",
-      "weight": "0.74%"
-    },
-    {
-      "code": "6257",
-      "name": "矽格",
-      "weight": "0.73%"
+      "code": "1102",
+      "name": "亞泥",
+      "weight": "0.77%"
     },
     {
       "code": "2492",
       "name": "華新科",
-      "weight": "0.71%"
+      "weight": "0.76%"
     },
     {
-      "code": "2610",
-      "name": "華航",
-      "weight": "0.69%"
+      "code": "5434",
+      "name": "崇越",
+      "weight": "0.76%"
     },
     {
-      "code": "2812",
-      "name": "台中銀",
-      "weight": "0.67%"
+      "code": "1504",
+      "name": "東元",
+      "weight": "0.75%"
+    },
+    {
+      "code": "6257",
+      "name": "矽格",
+      "weight": "0.74%"
+    },
+    {
+      "code": "6442",
+      "name": "光聖",
+      "weight": "0.72%"
+    },
+    {
+      "code": "1476",
+      "name": "儒鴻",
+      "weight": "0.72%"
+    },
+    {
+      "code": "6919",
+      "name": "康霈*",
+      "weight": "0.70%"
     },
     {
       "code": "1802",
@@ -6684,14 +6684,19 @@ const HOLDINGS_0051 = {
       "weight": "0.67%"
     },
     {
-      "code": "6442",
-      "name": "光聖",
-      "weight": "0.67%"
+      "code": "2455",
+      "name": "全新",
+      "weight": "0.66%"
     },
     {
-      "code": "6919",
-      "name": "康霈*",
-      "weight": "0.67%"
+      "code": "2610",
+      "name": "華航",
+      "weight": "0.66%"
+    },
+    {
+      "code": "2812",
+      "name": "台中銀",
+      "weight": "0.66%"
     },
     {
       "code": "3023",
@@ -6699,49 +6704,39 @@ const HOLDINGS_0051 = {
       "weight": "0.64%"
     },
     {
-      "code": "2455",
-      "name": "全新",
-      "weight": "0.63%"
-    },
-    {
       "code": "8464",
       "name": "億豐",
       "weight": "0.63%"
     },
     {
+      "code": "6531",
+      "name": "愛普*",
+      "weight": "0.61%"
+    },
+    {
       "code": "2385",
       "name": "群光",
-      "weight": "0.62%"
+      "weight": "0.61%"
     },
     {
       "code": "3706",
       "name": "神達",
-      "weight": "0.59%"
+      "weight": "0.60%"
     },
     {
-      "code": "6531",
-      "name": "愛普*",
+      "code": "3026",
+      "name": "禾伸堂",
       "weight": "0.59%"
     },
     {
       "code": "9904",
       "name": "寶成",
-      "weight": "0.58%"
-    },
-    {
-      "code": "3026",
-      "name": "禾伸堂",
-      "weight": "0.55%"
+      "weight": "0.56%"
     },
     {
       "code": "1513",
       "name": "中興電",
       "weight": "0.55%"
-    },
-    {
-      "code": "2542",
-      "name": "興富發",
-      "weight": "0.53%"
     },
     {
       "code": "7750",
@@ -6751,12 +6746,22 @@ const HOLDINGS_0051 = {
     {
       "code": "6409",
       "name": "旭隼",
+      "weight": "0.53%"
+    },
+    {
+      "code": "3006",
+      "name": "晶豪科",
+      "weight": "0.52%"
+    },
+    {
+      "code": "2542",
+      "name": "興富發",
       "weight": "0.52%"
     },
     {
       "code": "2105",
       "name": "正新",
-      "weight": "0.51%"
+      "weight": "0.50%"
     },
     {
       "code": "2354",
@@ -6766,21 +6771,16 @@ const HOLDINGS_0051 = {
     {
       "code": "2633",
       "name": "台灣高鐵",
-      "weight": "0.50%"
-    },
-    {
-      "code": "3006",
-      "name": "晶豪科",
-      "weight": "0.50%"
-    },
-    {
-      "code": "2451",
-      "name": "創見",
-      "weight": "0.46%"
+      "weight": "0.49%"
     },
     {
       "code": "1717",
       "name": "長興",
+      "weight": "0.47%"
+    },
+    {
+      "code": "2451",
+      "name": "創見",
       "weight": "0.46%"
     },
     {
@@ -6789,19 +6789,19 @@ const HOLDINGS_0051 = {
       "weight": "0.45%"
     },
     {
+      "code": "3167",
+      "name": "大量",
+      "weight": "0.45%"
+    },
+    {
       "code": "5269",
       "name": "祥碩",
       "weight": "0.44%"
     },
     {
-      "code": "3167",
-      "name": "大量",
-      "weight": "0.42%"
-    },
-    {
       "code": "1229",
       "name": "聯華",
-      "weight": "0.42%"
+      "weight": "0.41%"
     },
     {
       "code": "9945",
@@ -6821,12 +6821,12 @@ const HOLDINGS_0051 = {
     {
       "code": "6196",
       "name": "帆宣",
-      "weight": "0.37%"
+      "weight": "0.38%"
     },
     {
       "code": "6789",
       "name": "采鈺",
-      "weight": "0.36%"
+      "weight": "0.38%"
     },
     {
       "code": "3030",
@@ -6836,32 +6836,27 @@ const HOLDINGS_0051 = {
     {
       "code": "7610",
       "name": "聯友金屬-創",
-      "weight": "0.32%"
+      "weight": "0.33%"
     },
     {
       "code": "8210",
       "name": "勤誠",
-      "weight": "0.32%"
+      "weight": "0.33%"
     },
     {
       "code": "6526",
       "name": "達發",
-      "weight": "0.29%"
+      "weight": "0.30%"
     },
     {
       "code": "6949",
       "name": "沛爾*-創",
-      "weight": "0.28%"
+      "weight": "0.29%"
     },
     {
       "code": "2467",
       "name": "志聖",
-      "weight": "0.25%"
-    },
-    {
-      "code": "2646",
-      "name": "星宇航空",
-      "weight": "0.24%"
+      "weight": "0.26%"
     },
     {
       "code": "9910",
@@ -6871,7 +6866,12 @@ const HOLDINGS_0051 = {
     {
       "code": "6781",
       "name": "AES-KY",
-      "weight": "0.22%"
+      "weight": "0.23%"
+    },
+    {
+      "code": "2646",
+      "name": "星宇航空",
+      "weight": "0.23%"
     },
     {
       "code": "2838",
@@ -6906,6 +6906,12 @@ const FOREIGN_SELL_TOP = {
       "code": "2890",
       "name": "永豐金",
       "buyVol": -34385,
+      "market": "上市"
+    },
+    {
+      "code": "2615",
+      "name": "萬海",
+      "buyVol": -22803,
       "market": "上市"
     },
     {
@@ -6990,12 +6996,6 @@ const FOREIGN_SELL_TOP = {
       "code": "2313",
       "name": "華通",
       "buyVol": -4760,
-      "market": "上市"
-    },
-    {
-      "code": "2615",
-      "name": "萬海",
-      "buyVol": -4553,
       "market": "上市"
     },
     {
@@ -7485,14 +7485,14 @@ const FOREIGN_SELL_TOP = {
       "market": "上櫃"
     },
     {
-      "code": "6829",
-      "name": "千附精密",
+      "code": "00887",
+      "name": "永豐中國科技50大",
       "buyVol": -132,
       "market": "上櫃"
     },
     {
-      "code": "00887",
-      "name": "永豐中國科技50大",
+      "code": "6829",
+      "name": "千附精密",
       "buyVol": -132,
       "market": "上櫃"
     },
@@ -7572,6 +7572,12 @@ const FOREIGN_SELL_TOP = {
       "code": "1402",
       "name": "遠東新",
       "buyVol": -13353,
+      "market": "上市"
+    },
+    {
+      "code": "2615",
+      "name": "萬海",
+      "buyVol": -11635,
       "market": "上市"
     },
     {
@@ -7788,12 +7794,6 @@ const FOREIGN_SELL_TOP = {
       "code": "3605",
       "name": "宏致",
       "buyVol": -3658,
-      "market": "上市"
-    },
-    {
-      "code": "1409",
-      "name": "新纖",
-      "buyVol": -3522,
       "market": "上市"
     },
     {
@@ -9369,7 +9369,7 @@ const SITCA_SELL_TOP = {
     {
       "code": "8046",
       "name": "南電",
-      "buyVol": -8570,
+      "buyVol": -8848,
       "market": "上市"
     },
     {
@@ -9453,7 +9453,7 @@ const SITCA_SELL_TOP = {
     {
       "code": "2379",
       "name": "瑞昱",
-      "buyVol": -1684,
+      "buyVol": -1685,
       "market": "上市"
     },
     {
@@ -9477,19 +9477,13 @@ const SITCA_SELL_TOP = {
     {
       "code": "2330",
       "name": "台積電",
-      "buyVol": -1356,
+      "buyVol": -1282,
       "market": "上市"
     },
     {
       "code": "3036",
       "name": "文曄",
       "buyVol": -1234,
-      "market": "上市"
-    },
-    {
-      "code": "3231",
-      "name": "緯創",
-      "buyVol": -1190,
       "market": "上市"
     },
     {
@@ -9610,6 +9604,12 @@ const SITCA_SELL_TOP = {
       "code": "6197",
       "name": "佳必琪",
       "buyVol": -289,
+      "market": "上市"
+    },
+    {
+      "code": "6446",
+      "name": "藥華藥",
+      "buyVol": -262,
       "market": "上市"
     },
     {
@@ -9745,6 +9745,12 @@ const SITCA_SELL_TOP = {
       "market": "上櫃"
     },
     {
+      "code": "6510",
+      "name": "精測",
+      "buyVol": -75,
+      "market": "上櫃"
+    },
+    {
       "code": "3227",
       "name": "原相",
       "buyVol": -73,
@@ -9766,12 +9772,6 @@ const SITCA_SELL_TOP = {
       "code": "7734",
       "name": "印能科技",
       "buyVol": -40,
-      "market": "上櫃"
-    },
-    {
-      "code": "6510",
-      "name": "精測",
-      "buyVol": -39,
       "market": "上櫃"
     },
     {
@@ -12716,7 +12716,9 @@ const STOCK_DATABASE = [
       "0050",
       "半導體-載板",
       "ValueTop",
-      "Top100"
+      "Top100",
+      "ForeignBuy3D",
+      "ForeignBuy"
     ],
     "sparkline": [
       537.0,
@@ -20435,9 +20437,9 @@ const STOCK_DATABASE = [
     "categories": [
       "0051",
       "MajorBuy",
-      "ForeignBuy",
-      "ForeignBuy3D",
-      "MajorBuy3D"
+      "MajorBuy3D",
+      "Top100",
+      "ValueTop"
     ],
     "sparkline": [
       95.0,
@@ -33880,8 +33882,7 @@ const STOCK_DATABASE = [
     "code": "7769",
     "name": "鴻勁",
     "categories": [
-      "0050",
-      "ValueTop"
+      "0050"
     ],
     "price": 3590.0,
     "prevClose": 3380.0,
@@ -51434,7 +51435,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "2313.TW",
-    "isDisposed": false,
+    "isDisposed": true,
     "low5d": 180.0,
     "low10d": 139.5,
     "low20d": 139.5
@@ -83908,8 +83909,7 @@ const STOCK_DATABASE = [
     "code": "4916",
     "name": "事欣科",
     "categories": [
-      "TurnoverRate",
-      "Top100"
+      "TurnoverRate"
     ],
     "price": 112.5,
     "prevClose": 109.0,
@@ -94991,7 +94991,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "7717.TWO",
-    "isDisposed": false
+    "isDisposed": true
   },
   {
     "code": "9933",
@@ -106418,7 +106418,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "2485.TW",
-    "isDisposed": false
+    "isDisposed": true
   },
   {
     "code": "8099",
