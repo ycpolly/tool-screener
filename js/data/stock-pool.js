@@ -30005,7 +30005,7 @@ const STOCK_DATABASE = [
     "prevClose": 46.75,
     "open": 46.85,
     "high": 46.95,
-    "low": 44.65,
+    "low": 44.8,
     "volume": 26592,
     "ma5": 47.38,
     "ma10": 46.61,
@@ -42687,7 +42687,7 @@ const STOCK_DATABASE = [
     "prevClose": 1635.0,
     "open": 1750.0,
     "high": 1750.0,
-    "low": 1620.0,
+    "low": 1625.0,
     "volume": 3217,
     "ma5": 1651.0,
     "ma10": 1476.0,
@@ -89896,7 +89896,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "3441.TWO",
-    "isDisposed": true
+    "isDisposed": false
   },
   {
     "code": "2465",
@@ -92756,7 +92756,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "7717.TWO",
-    "isDisposed": true
+    "isDisposed": false
   },
   {
     "code": "9933",
@@ -103105,7 +103105,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "6870.TWO",
-    "isDisposed": true
+    "isDisposed": false
   },
   {
     "code": "6271",
@@ -103475,7 +103475,7 @@ const STOCK_DATABASE = [
     "prevClose": 68.5,
     "open": 68.5,
     "high": 68.6,
-    "low": 67.3,
+    "low": 67.4,
     "volume": 1031,
     "ma5": 67.52,
     "ma10": 66.75,
@@ -127417,7 +127417,7 @@ const STOCK_DATABASE = [
     "prevClose": 9.33,
     "open": 9.55,
     "high": 9.6,
-    "low": 9.26,
+    "low": 9.27,
     "volume": 531,
     "ma5": 9.4,
     "ma10": 9.15,
@@ -127430,7 +127430,7 @@ const STOCK_DATABASE = [
     "high5d": 9.79,
     "high10d": 9.79,
     "high20d": 11.5,
-    "low5d": 9.04,
+    "low5d": 9.26,
     "low10d": 8.46,
     "low20d": 8.46,
     "sparkline": [
@@ -130627,7 +130627,7 @@ const STOCK_DATABASE = [
     "price": 98.1,
     "prevClose": 96.1,
     "open": 96.6,
-    "high": 98.5,
+    "high": 98.6,
     "low": 96.1,
     "volume": 3174,
     "ma5": 94.84,
@@ -130638,9 +130638,9 @@ const STOCK_DATABASE = [
     "vMa10": 1392,
     "maxVol10d": 2442,
     "hasVolumeBurst": false,
-    "high5d": 98.5,
-    "high10d": 98.5,
-    "high20d": 98.5,
+    "high5d": 98.6,
+    "high10d": 98.6,
+    "high20d": 98.6,
     "low5d": 93.6,
     "low10d": 87.5,
     "low20d": 87.5,
