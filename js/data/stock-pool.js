@@ -2,15 +2,15 @@ const MARKET_DATA = {
   "taiex": {
     "name": "加權指數",
     "symbol": "^TWII",
-    "price": 38976.81,
-    "prevClose": 38886.28,
-    "changePrice": 90.53,
-    "changePct": 0.23,
+    "price": 38859.26,
+    "prevClose": 38976.81,
+    "changePrice": -117.55,
+    "changePct": -0.3,
     "ma5": 40936.98,
     "ma10": 40258.21,
     "ma20": 40445.87,
-    "bias20": -3.63,
-    "statusDesc": "月線下方弱勢反彈 (+0.23%)",
+    "bias20": -3.92,
+    "statusDesc": "破月線空頭下殺 (-0.30%)",
     "historyCloses": [
       45120.72,
       45518.07,
@@ -508,15 +508,15 @@ const MARKET_DATA = {
   "otc": {
     "name": "櫃買指數",
     "symbol": "^TWOII",
-    "price": 304.39,
-    "prevClose": 300.13,
-    "changePrice": 4.26,
-    "changePct": 1.42,
+    "price": 304.51,
+    "prevClose": 304.39,
+    "changePrice": 0.12,
+    "changePct": 0.04,
     "ma5": 311.65,
     "ma10": 312.62,
     "ma20": 312.62,
-    "bias20": -2.63,
-    "statusDesc": "月線下方弱勢反彈 (+1.42%)",
+    "bias20": -2.59,
+    "statusDesc": "月線下方弱勢反彈 (+0.04%)",
     "historyCloses": [
       317.46,
       310.92,
@@ -9825,11 +9825,11 @@ const STOCK_DATABASE = [
   {
     "code": "2330",
     "name": "台積電",
-    "price": 2130.0,
+    "price": 2120.0,
     "open": 2125.0,
     "high": 2150.0,
     "low": 2105.0,
-    "prevClose": 2140.0,
+    "prevClose": 2130.0,
     "volume": 36600,
     "ma5": 2231.0,
     "ma10": 2219.0,
@@ -9852,7 +9852,7 @@ const STOCK_DATABASE = [
       2315.0,
       2260.0,
       2140.0,
-      2130.0
+      2120.0
     ],
     "ma60": 2350.75,
     "high20d": 2395.0,
@@ -10209,11 +10209,11 @@ const STOCK_DATABASE = [
   {
     "code": "2454",
     "name": "聯發科",
-    "price": 3775.0,
+    "price": 3770.0,
     "open": 3705.0,
     "high": 3865.0,
     "low": 3660.0,
-    "prevClose": 3725.0,
+    "prevClose": 3775.0,
     "volume": 7672,
     "ma5": 3854.0,
     "ma10": 3845.5,
@@ -10235,7 +10235,7 @@ const STOCK_DATABASE = [
       3995.0,
       3850.0,
       3725.0,
-      3775.0
+      3770.0
     ],
     "ma60": 4222.25,
     "high20d": 4300.0,
@@ -10592,11 +10592,11 @@ const STOCK_DATABASE = [
   {
     "code": "2317",
     "name": "鴻海",
-    "price": 217.0,
+    "price": 215.0,
     "open": 212.0,
     "high": 218.0,
     "low": 211.0,
-    "prevClose": 214.0,
+    "prevClose": 217.0,
     "volume": 30527,
     "ma5": 221.2,
     "ma10": 220.2,
@@ -10622,7 +10622,7 @@ const STOCK_DATABASE = [
       228.0,
       223.0,
       214.0,
-      217.0
+      215.0
     ],
     "ma60": 238.63,
     "high20d": 245.0,
@@ -10983,7 +10983,7 @@ const STOCK_DATABASE = [
     "open": 1050.0,
     "high": 1080.0,
     "low": 1030.0,
-    "prevClose": 1080.0,
+    "prevClose": 1075.0,
     "volume": 15100,
     "ma5": 1143.0,
     "ma10": 1134.5,
@@ -11361,11 +11361,11 @@ const STOCK_DATABASE = [
   {
     "code": "2303",
     "name": "聯電",
-    "price": 88.9,
+    "price": 88.1,
     "open": 85.9,
     "high": 89.2,
     "low": 85.5,
-    "prevClose": 87.1,
+    "prevClose": 88.9,
     "volume": 75868,
     "ma5": 91.02,
     "ma10": 90.52,
@@ -11395,7 +11395,7 @@ const STOCK_DATABASE = [
       94.7,
       91.5,
       87.1,
-      88.9
+      88.1
     ],
     "ma60": 120.51,
     "high20d": 107.5,
@@ -11752,11 +11752,11 @@ const STOCK_DATABASE = [
   {
     "code": "3711",
     "name": "日月光投控",
-    "price": 538.0,
+    "price": 532.0,
     "open": 524.0,
     "high": 541.0,
     "low": 520.0,
-    "prevClose": 542.0,
+    "prevClose": 538.0,
     "volume": 16338,
     "ma5": 562.2,
     "ma10": 545.8,
@@ -11781,7 +11781,7 @@ const STOCK_DATABASE = [
       588.0,
       579.0,
       542.0,
-      538.0
+      532.0
     ],
     "ma60": 624.93,
     "high20d": 630.0,
@@ -12142,7 +12142,7 @@ const STOCK_DATABASE = [
     "open": 170.0,
     "high": 179.5,
     "low": 169.5,
-    "prevClose": 181.0,
+    "prevClose": 176.5,
     "volume": 27175,
     "ma5": 192.4,
     "ma10": 190.15,
@@ -12524,11 +12524,11 @@ const STOCK_DATABASE = [
   {
     "code": "3037",
     "name": "欣興",
-    "price": 677.0,
+    "price": 702.0,
     "open": 661.0,
     "high": 695.0,
     "low": 648.0,
-    "prevClose": 710.0,
+    "prevClose": 677.0,
     "volume": 31511,
     "ma5": 752.0,
     "ma10": 712.5,
@@ -12551,7 +12551,7 @@ const STOCK_DATABASE = [
       826.0,
       788.0,
       710.0,
-      677.0
+      702.0
     ],
     "ma60": 942.05,
     "high20d": 894.0,
@@ -12908,11 +12908,11 @@ const STOCK_DATABASE = [
   {
     "code": "8046",
     "name": "南電",
-    "price": 663.0,
+    "price": 669.0,
     "open": 641.0,
     "high": 681.0,
     "low": 626.0,
-    "prevClose": 675.0,
+    "prevClose": 663.0,
     "volume": 11546,
     "ma5": 721.6,
     "ma10": 725.6,
@@ -12937,7 +12937,7 @@ const STOCK_DATABASE = [
       787.0,
       750.0,
       675.0,
-      663.0
+      669.0
     ],
     "ma60": 1080.43,
     "high20d": 1080.0,
@@ -13294,11 +13294,11 @@ const STOCK_DATABASE = [
   {
     "code": "3189",
     "name": "景碩",
-    "price": 500.0,
+    "price": 504.0,
     "open": 485.0,
     "high": 514.0,
     "low": 472.5,
-    "prevClose": 520.0,
+    "prevClose": 500.0,
     "volume": 22672,
     "ma5": 559.4,
     "ma10": 553.6,
@@ -13323,7 +13323,7 @@ const STOCK_DATABASE = [
       620.0,
       577.0,
       520.0,
-      500.0
+      504.0
     ],
     "ma60": 803.98,
     "high20d": 750.0,
@@ -13680,11 +13680,11 @@ const STOCK_DATABASE = [
   {
     "code": "6239",
     "name": "力成",
-    "price": 205.5,
+    "price": 206.0,
     "open": 201.5,
     "high": 209.5,
     "low": 197.0,
-    "prevClose": 199.5,
+    "prevClose": 205.5,
     "volume": 6321,
     "ma5": 212.6,
     "ma10": 210.4,
@@ -13708,7 +13708,7 @@ const STOCK_DATABASE = [
       225.5,
       217.0,
       199.5,
-      205.5
+      206.0
     ],
     "ma60": 252.6,
     "high20d": 262.0,
@@ -14069,7 +14069,7 @@ const STOCK_DATABASE = [
     "open": 48.55,
     "high": 51.2,
     "low": 48.2,
-    "prevClose": 49.55,
+    "prevClose": 51.2,
     "volume": 43458,
     "ma5": 52.25,
     "ma10": 52.0,
@@ -15603,11 +15603,11 @@ const STOCK_DATABASE = [
   {
     "code": "2327",
     "name": "國巨*",
-    "price": 358.0,
+    "price": 366.0,
     "open": 355.0,
     "high": 373.0,
     "low": 350.5,
-    "prevClose": 360.5,
+    "prevClose": 358.0,
     "volume": 38570,
     "ma5": 375.2,
     "ma10": 362.85,
@@ -15630,7 +15630,7 @@ const STOCK_DATABASE = [
       399.5,
       384.0,
       360.5,
-      358.0
+      366.0
     ],
     "ma60": 481.88,
     "high20d": 441.0,
@@ -15987,11 +15987,11 @@ const STOCK_DATABASE = [
   {
     "code": "2492",
     "name": "華新科",
-    "price": 231.0,
+    "price": 235.5,
     "open": 229.5,
     "high": 241.5,
     "low": 224.0,
-    "prevClose": 235.0,
+    "prevClose": 231.0,
     "volume": 22576,
     "ma5": 248.7,
     "ma10": 233.35,
@@ -16014,7 +16014,7 @@ const STOCK_DATABASE = [
       270.5,
       261.0,
       235.0,
-      231.0
+      235.5
     ],
     "ma60": 309.78,
     "high20d": 307.0,
@@ -16371,11 +16371,11 @@ const STOCK_DATABASE = [
   {
     "code": "3026",
     "name": "禾伸堂",
-    "price": 394.0,
+    "price": 402.0,
     "open": 396.0,
     "high": 412.5,
     "low": 382.5,
-    "prevClose": 419.5,
+    "prevClose": 394.0,
     "volume": 13042,
     "ma5": 431.4,
     "ma10": 401.95,
@@ -16398,7 +16398,7 @@ const STOCK_DATABASE = [
       459.5,
       466.0,
       419.5,
-      394.0
+      402.0
     ],
     "ma60": 634.14,
     "high20d": 571.0,
@@ -16755,11 +16755,11 @@ const STOCK_DATABASE = [
   {
     "code": "2408",
     "name": "南亞科",
-    "price": 328.5,
+    "price": 327.5,
     "open": 323.0,
     "high": 336.5,
     "low": 314.5,
-    "prevClose": 334.0,
+    "prevClose": 328.5,
     "volume": 34436,
     "ma5": 349.5,
     "ma10": 334.75,
@@ -16782,7 +16782,7 @@ const STOCK_DATABASE = [
       369.0,
       358.5,
       334.0,
-      328.5
+      327.5
     ],
     "ma60": 422.87,
     "high20d": 417.0,
@@ -17139,11 +17139,11 @@ const STOCK_DATABASE = [
   {
     "code": "2344",
     "name": "華邦電",
-    "price": 111.0,
+    "price": 110.5,
     "open": 111.0,
     "high": 113.5,
     "low": 107.0,
-    "prevClose": 116.0,
+    "prevClose": 111.0,
     "volume": 67788,
     "ma5": 115.8,
     "ma10": 111.7,
@@ -17166,7 +17166,7 @@ const STOCK_DATABASE = [
       120.0,
       118.0,
       116.0,
-      111.0
+      110.5
     ],
     "ma60": 145.99,
     "high20d": 141.0,
@@ -18299,11 +18299,11 @@ const STOCK_DATABASE = [
   {
     "code": "3034",
     "name": "聯詠",
-    "price": 450.5,
+    "price": 449.0,
     "open": 438.0,
     "high": 455.0,
     "low": 435.0,
-    "prevClose": 438.5,
+    "prevClose": 450.5,
     "volume": 1728,
     "ma5": 449.7,
     "ma10": 447.15,
@@ -18324,7 +18324,7 @@ const STOCK_DATABASE = [
       456.0,
       449.0,
       438.5,
-      450.5
+      449.0
     ],
     "ma60": 516.64,
     "high20d": 487.0,
@@ -18681,11 +18681,11 @@ const STOCK_DATABASE = [
   {
     "code": "2379",
     "name": "瑞昱",
-    "price": 724.0,
+    "price": 720.0,
     "open": 684.0,
     "high": 731.0,
     "low": 680.0,
-    "prevClose": 692.0,
+    "prevClose": 724.0,
     "volume": 3465,
     "ma5": 710.0,
     "ma10": 720.0,
@@ -18707,7 +18707,7 @@ const STOCK_DATABASE = [
       709.0,
       696.0,
       692.0,
-      724.0
+      720.0
     ],
     "ma60": 741.65,
     "high20d": 775.0,
@@ -19064,11 +19064,11 @@ const STOCK_DATABASE = [
   {
     "code": "2382",
     "name": "廣達",
-    "price": 266.5,
+    "price": 270.5,
     "open": 263.5,
     "high": 270.5,
     "low": 262.5,
-    "prevClose": 262.0,
+    "prevClose": 266.5,
     "volume": 6684,
     "ma5": 270.0,
     "ma10": 272.4,
@@ -19093,7 +19093,7 @@ const STOCK_DATABASE = [
       278.0,
       270.0,
       262.0,
-      266.5
+      270.5
     ],
     "ma60": 307.35,
     "high20d": 299.5,
@@ -19450,11 +19450,11 @@ const STOCK_DATABASE = [
   {
     "code": "3231",
     "name": "緯創",
-    "price": 159.0,
+    "price": 157.5,
     "open": 157.0,
     "high": 161.0,
     "low": 154.0,
-    "prevClose": 157.0,
+    "prevClose": 159.0,
     "volume": 15196,
     "ma5": 162.4,
     "ma10": 162.7,
@@ -19480,7 +19480,7 @@ const STOCK_DATABASE = [
       167.0,
       164.0,
       157.0,
-      159.0
+      157.5
     ],
     "ma60": 176.35,
     "high20d": 181.0,
@@ -19837,11 +19837,11 @@ const STOCK_DATABASE = [
   {
     "code": "2603",
     "name": "長榮",
-    "price": 259.5,
+    "price": 262.0,
     "open": 261.0,
     "high": 263.5,
     "low": 256.0,
-    "prevClose": 260.0,
+    "prevClose": 259.5,
     "volume": 7767,
     "ma5": 262.3,
     "ma10": 257.55,
@@ -19863,7 +19863,7 @@ const STOCK_DATABASE = [
       269.5,
       266.5,
       260.0,
-      259.5
+      262.0
     ],
     "ma60": 251.35,
     "high20d": 271.0,
@@ -20220,11 +20220,11 @@ const STOCK_DATABASE = [
   {
     "code": "2615",
     "name": "萬海",
-    "price": 102.5,
+    "price": 103.5,
     "open": 102.0,
     "high": 104.5,
     "low": 100.0,
-    "prevClose": 100.5,
+    "prevClose": 102.5,
     "volume": 12988,
     "ma5": 103.7,
     "ma10": 101.6,
@@ -20244,7 +20244,7 @@ const STOCK_DATABASE = [
       106.5,
       104.0,
       100.5,
-      102.5
+      103.5
     ],
     "ma60": 111.35,
     "high20d": 117.0,
@@ -20601,11 +20601,11 @@ const STOCK_DATABASE = [
   {
     "code": "3481",
     "name": "群創",
-    "price": 34.05,
+    "price": 34.2,
     "open": 33.0,
     "high": 34.7,
     "low": 32.5,
-    "prevClose": 32.9,
+    "prevClose": 34.05,
     "volume": 79093,
     "ma5": 35.06,
     "ma10": 34.26,
@@ -20631,7 +20631,7 @@ const STOCK_DATABASE = [
       37.0,
       35.75,
       32.9,
-      34.05
+      34.2
     ],
     "ma60": 43.29,
     "high20d": 43.3,
@@ -20988,11 +20988,11 @@ const STOCK_DATABASE = [
   {
     "code": "2409",
     "name": "友達",
-    "price": 24.75,
+    "price": 24.8,
     "open": 24.35,
     "high": 25.3,
     "low": 24.15,
-    "prevClose": 24.55,
+    "prevClose": 24.75,
     "volume": 77420,
     "ma5": 25.6,
     "ma10": 25.54,
@@ -21013,7 +21013,7 @@ const STOCK_DATABASE = [
       26.8,
       26.0,
       24.55,
-      24.75
+      24.8
     ],
     "ma60": 31.08,
     "high20d": 31.5,
@@ -21370,7 +21370,7 @@ const STOCK_DATABASE = [
   {
     "code": "2881",
     "name": "富邦金",
-    "price": 125.5,
+    "price": 123.5,
     "open": 127.0,
     "high": 127.0,
     "low": 124.5,
@@ -21397,7 +21397,7 @@ const STOCK_DATABASE = [
       136.0,
       130.5,
       125.5,
-      125.5
+      123.5
     ],
     "ma60": 150.62,
     "high20d": 163.5,
@@ -21754,11 +21754,11 @@ const STOCK_DATABASE = [
   {
     "code": "2882",
     "name": "國泰金",
-    "price": 95.3,
+    "price": 92.8,
     "open": 94.5,
     "high": 96.0,
     "low": 92.9,
-    "prevClose": 93.9,
+    "prevClose": 95.3,
     "volume": 14585,
     "ma5": 97.66,
     "ma10": 100.38,
@@ -21780,7 +21780,7 @@ const STOCK_DATABASE = [
       100.5,
       96.6,
       93.9,
-      95.3
+      92.8
     ],
     "ma60": 109.47,
     "high20d": 115.5,
@@ -22137,11 +22137,11 @@ const STOCK_DATABASE = [
   {
     "code": "2891",
     "name": "中信金",
-    "price": 61.7,
+    "price": 61.2,
     "open": 61.3,
     "high": 62.0,
     "low": 60.8,
-    "prevClose": 61.5,
+    "prevClose": 61.7,
     "volume": 38132,
     "ma5": 63.7,
     "ma10": 65.87,
@@ -22164,7 +22164,7 @@ const STOCK_DATABASE = [
       65.2,
       63.6,
       61.5,
-      61.7
+      61.2
     ],
     "ma60": 70.75,
     "high20d": 80.6,
@@ -22521,11 +22521,11 @@ const STOCK_DATABASE = [
   {
     "code": "2886",
     "name": "兆豐金",
-    "price": 45.5,
+    "price": 44.7,
     "open": 46.65,
     "high": 46.65,
     "low": 45.35,
-    "prevClose": 46.4,
+    "prevClose": 45.5,
     "volume": 23561,
     "ma5": 47.27,
     "ma10": 47.91,
@@ -22549,7 +22549,7 @@ const STOCK_DATABASE = [
       48.0,
       47.45,
       46.4,
-      45.5
+      44.7
     ],
     "ma60": 51.52,
     "high20d": 56.5,
@@ -22906,11 +22906,11 @@ const STOCK_DATABASE = [
   {
     "code": "2884",
     "name": "玉山金",
-    "price": 38.5,
+    "price": 38.25,
     "open": 38.2,
     "high": 38.85,
     "low": 38.0,
-    "prevClose": 38.35,
+    "prevClose": 38.5,
     "volume": 19687,
     "ma5": 38.97,
     "ma10": 39.3,
@@ -22934,7 +22934,7 @@ const STOCK_DATABASE = [
       39.1,
       39.8,
       38.35,
-      38.5
+      38.25
     ],
     "ma60": 45.24,
     "high20d": 49.3,
@@ -23291,11 +23291,11 @@ const STOCK_DATABASE = [
   {
     "code": "2892",
     "name": "第一金",
-    "price": 36.15,
+    "price": 35.35,
     "open": 36.35,
     "high": 36.5,
     "low": 35.45,
-    "prevClose": 36.4,
+    "prevClose": 36.15,
     "volume": 52725,
     "ma5": 37.27,
     "ma10": 36.93,
@@ -23319,7 +23319,7 @@ const STOCK_DATABASE = [
       37.9,
       38.0,
       36.4,
-      36.15
+      35.35
     ],
     "ma60": 40.06,
     "high20d": 43.95,
@@ -23676,11 +23676,11 @@ const STOCK_DATABASE = [
   {
     "code": "2885",
     "name": "元大金",
-    "price": 61.8,
+    "price": 61.4,
     "open": 60.1,
     "high": 62.7,
     "low": 60.1,
-    "prevClose": 61.3,
+    "prevClose": 61.8,
     "volume": 18809,
     "ma5": 63.72,
     "ma10": 63.64,
@@ -23702,7 +23702,7 @@ const STOCK_DATABASE = [
       66.0,
       63.7,
       61.3,
-      61.8
+      61.4
     ],
     "ma60": 68.44,
     "high20d": 73.4,
@@ -24059,11 +24059,11 @@ const STOCK_DATABASE = [
   {
     "code": "5880",
     "name": "合庫金",
-    "price": 26.0,
+    "price": 25.75,
     "open": 26.45,
     "high": 26.45,
     "low": 25.95,
-    "prevClose": 26.05,
+    "prevClose": 26.0,
     "volume": 8268,
     "ma5": 26.24,
     "ma10": 26.35,
@@ -24085,7 +24085,7 @@ const STOCK_DATABASE = [
       26.5,
       26.25,
       26.05,
-      26.0
+      25.75
     ],
     "ma60": 27.28,
     "high20d": 29.25,
@@ -24442,11 +24442,11 @@ const STOCK_DATABASE = [
   {
     "code": "2890",
     "name": "永豐金",
-    "price": 37.35,
+    "price": 36.15,
     "open": 38.8,
     "high": 38.8,
     "low": 37.2,
-    "prevClose": 38.95,
+    "prevClose": 37.35,
     "volume": 36874,
     "ma5": 38.66,
     "ma10": 37.24,
@@ -24472,7 +24472,7 @@ const STOCK_DATABASE = [
       39.0,
       40.0,
       38.95,
-      37.35
+      36.15
     ],
     "ma60": 42.76,
     "high20d": 44.45,
@@ -24829,11 +24829,11 @@ const STOCK_DATABASE = [
   {
     "code": "2880",
     "name": "華南金",
-    "price": 42.2,
+    "price": 41.25,
     "open": 41.15,
     "high": 42.3,
     "low": 40.35,
-    "prevClose": 40.75,
+    "prevClose": 42.2,
     "volume": 15066,
     "ma5": 41.67,
     "ma10": 42.48,
@@ -24861,7 +24861,7 @@ const STOCK_DATABASE = [
       41.6,
       41.95,
       40.75,
-      42.2
+      41.25
     ],
     "ma60": 47.12,
     "high20d": 52.5,
@@ -25218,11 +25218,11 @@ const STOCK_DATABASE = [
   {
     "code": "2883",
     "name": "凱基金",
-    "price": 29.25,
+    "price": 28.65,
     "open": 29.05,
     "high": 29.55,
     "low": 28.55,
-    "prevClose": 29.05,
+    "prevClose": 29.25,
     "volume": 23735,
     "ma5": 29.8,
     "ma10": 30.14,
@@ -25248,7 +25248,7 @@ const STOCK_DATABASE = [
       30.3,
       29.65,
       29.05,
-      29.25
+      28.65
     ],
     "ma60": 35.79,
     "high20d": 36.4,
@@ -25605,11 +25605,11 @@ const STOCK_DATABASE = [
   {
     "code": "2887",
     "name": "台新新光金",
-    "price": 32.0,
+    "price": 31.6,
     "open": 31.95,
     "high": 32.35,
     "low": 31.3,
-    "prevClose": 31.85,
+    "prevClose": 32.0,
     "volume": 31504,
     "ma5": 33.01,
     "ma10": 33.81,
@@ -25633,7 +25633,7 @@ const STOCK_DATABASE = [
       33.85,
       33.45,
       31.85,
-      32.0
+      31.6
     ],
     "ma60": 39.88,
     "high20d": 41.35,
@@ -25994,8 +25994,8 @@ const STOCK_DATABASE = [
       "0050",
       "ValueTop"
     ],
-    "price": 4230.0,
-    "prevClose": 4105.0,
+    "price": 4245.0,
+    "prevClose": 4230.0,
     "open": 4090.0,
     "high": 4335.0,
     "low": 3990.0,
@@ -26017,7 +26017,7 @@ const STOCK_DATABASE = [
       4650.0,
       4425.0,
       4105.0,
-      4230.0
+      4245.0
     ],
     "high5d": 4870.0,
     "high10d": 4930.0,
@@ -26378,7 +26378,7 @@ const STOCK_DATABASE = [
       "SitcaBuy"
     ],
     "price": 768.0,
-    "prevClose": 750.0,
+    "prevClose": 768.0,
     "open": 740.0,
     "high": 781.0,
     "low": 735.0,
@@ -26761,8 +26761,8 @@ const STOCK_DATABASE = [
       "SitcaBuy5D",
       "SitcaBuy"
     ],
-    "price": 654.0,
-    "prevClose": 605.0,
+    "price": 661.0,
+    "prevClose": 654.0,
     "open": 610.0,
     "high": 665.0,
     "low": 598.0,
@@ -26784,7 +26784,7 @@ const STOCK_DATABASE = [
       638.0,
       616.0,
       605.0,
-      654.0
+      661.0
     ],
     "high5d": 665.0,
     "high10d": 665.0,
@@ -27145,8 +27145,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D"
     ],
-    "price": 210.0,
-    "prevClose": 206.0,
+    "price": 210.5,
+    "prevClose": 210.0,
     "open": 205.0,
     "high": 213.0,
     "low": 203.0,
@@ -27168,7 +27168,7 @@ const STOCK_DATABASE = [
       230.0,
       218.0,
       206.0,
-      210.0
+      210.5
     ],
     "high5d": 233.5,
     "high10d": 233.5,
@@ -27529,8 +27529,8 @@ const STOCK_DATABASE = [
       "ForeignBuy",
       "ForeignBuy3D"
     ],
-    "price": 1505.0,
-    "prevClose": 1440.0,
+    "price": 1500.0,
+    "prevClose": 1505.0,
     "open": 1435.0,
     "high": 1525.0,
     "low": 1405.0,
@@ -27552,7 +27552,7 @@ const STOCK_DATABASE = [
       1640.0,
       1550.0,
       1440.0,
-      1505.0
+      1500.0
     ],
     "high5d": 1710.0,
     "high10d": 1785.0,
@@ -27914,8 +27914,8 @@ const STOCK_DATABASE = [
       "SitcaBuy3D",
       "SitcaBuy"
     ],
-    "price": 4150.0,
-    "prevClose": 4085.0,
+    "price": 4160.0,
+    "prevClose": 4150.0,
     "open": 4005.0,
     "high": 4250.0,
     "low": 3910.0,
@@ -27937,7 +27937,7 @@ const STOCK_DATABASE = [
       4200.0,
       4220.0,
       4085.0,
-      4150.0
+      4160.0
     ],
     "high5d": 4570.0,
     "high10d": 4570.0,
@@ -28298,8 +28298,8 @@ const STOCK_DATABASE = [
       "SitcaBuy3D",
       "SitcaBuy"
     ],
-    "price": 6390.0,
-    "prevClose": 6460.0,
+    "price": 6545.0,
+    "prevClose": 6390.0,
     "open": 6375.0,
     "high": 6680.0,
     "low": 6155.0,
@@ -28321,7 +28321,7 @@ const STOCK_DATABASE = [
       6620.0,
       6730.0,
       6460.0,
-      6390.0
+      6545.0
     ],
     "high5d": 7225.0,
     "high10d": 7225.0,
@@ -28684,8 +28684,8 @@ const STOCK_DATABASE = [
       "MajorBuy1D",
       "MajorBuy"
     ],
-    "price": 77.8,
-    "prevClose": 75.7,
+    "price": 76.9,
+    "prevClose": 77.8,
     "open": 76.0,
     "high": 77.8,
     "low": 75.7,
@@ -28707,7 +28707,7 @@ const STOCK_DATABASE = [
       76.7,
       75.7,
       75.7,
-      77.8
+      76.9
     ],
     "high5d": 78.3,
     "high10d": 80.0,
@@ -29067,8 +29067,8 @@ const STOCK_DATABASE = [
       "ValueTop",
       "Top100"
     ],
-    "price": 233.5,
-    "prevClose": 237.0,
+    "price": 238.5,
+    "prevClose": 233.5,
     "open": 229.5,
     "high": 243.5,
     "low": 228.0,
@@ -29090,7 +29090,7 @@ const STOCK_DATABASE = [
       274.5,
       263.0,
       237.0,
-      233.5
+      238.5
     ],
     "high5d": 279.5,
     "high10d": 283.0,
@@ -29448,7 +29448,7 @@ const STOCK_DATABASE = [
     "categories": [
       "0050"
     ],
-    "price": 85.2,
+    "price": 84.2,
     "prevClose": 85.2,
     "open": 85.6,
     "high": 87.7,
@@ -29471,7 +29471,7 @@ const STOCK_DATABASE = [
       90.1,
       85.9,
       85.2,
-      85.2
+      84.2
     ],
     "high5d": 93.3,
     "high10d": 93.3,
@@ -29833,8 +29833,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "Top100"
     ],
-    "price": 44.25,
-    "prevClose": 44.75,
+    "price": 43.85,
+    "prevClose": 44.25,
     "open": 44.9,
     "high": 44.95,
     "low": 43.85,
@@ -29856,7 +29856,7 @@ const STOCK_DATABASE = [
       46.75,
       44.85,
       44.75,
-      44.25
+      43.85
     ],
     "high5d": 48.0,
     "high10d": 49.95,
@@ -30217,7 +30217,7 @@ const STOCK_DATABASE = [
       "SitcaBuy5D",
       "SitcaBuy"
     ],
-    "price": 21.15,
+    "price": 21.0,
     "prevClose": 21.15,
     "open": 21.15,
     "high": 21.2,
@@ -30240,7 +30240,7 @@ const STOCK_DATABASE = [
       21.65,
       21.15,
       21.15,
-      21.15
+      21.0
     ],
     "high5d": 22.1,
     "high10d": 23.15,
@@ -30602,8 +30602,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D"
     ],
-    "price": 3980.0,
-    "prevClose": 4025.0,
+    "price": 3960.0,
+    "prevClose": 3980.0,
     "open": 3835.0,
     "high": 4145.0,
     "low": 3825.0,
@@ -30625,7 +30625,7 @@ const STOCK_DATABASE = [
       4595.0,
       4470.0,
       4025.0,
-      3980.0
+      3960.0
     ],
     "high5d": 4815.0,
     "high10d": 4815.0,
@@ -30984,8 +30984,8 @@ const STOCK_DATABASE = [
       "0050",
       "ValueTop"
     ],
-    "price": 1510.0,
-    "prevClose": 1455.0,
+    "price": 1480.0,
+    "prevClose": 1510.0,
     "open": 1450.0,
     "high": 1525.0,
     "low": 1425.0,
@@ -31007,7 +31007,7 @@ const STOCK_DATABASE = [
       1713.37,
       1565.0,
       1455.0,
-      1510.0
+      1480.0
     ],
     "high5d": 1770.0,
     "high10d": 1770.0,
@@ -31366,8 +31366,8 @@ const STOCK_DATABASE = [
       "0050",
       "ValueTop"
     ],
-    "price": 2615.0,
-    "prevClose": 2570.0,
+    "price": 2560.0,
+    "prevClose": 2615.0,
     "open": 2450.0,
     "high": 2650.0,
     "low": 2440.0,
@@ -31389,7 +31389,7 @@ const STOCK_DATABASE = [
       3045.0,
       2855.0,
       2570.0,
-      2615.0
+      2560.0
     ],
     "high5d": 3080.0,
     "high10d": 3080.0,
@@ -31748,8 +31748,8 @@ const STOCK_DATABASE = [
       "0050",
       "ValueTop"
     ],
-    "price": 1145.0,
-    "prevClose": 1160.0,
+    "price": 1150.0,
+    "prevClose": 1145.0,
     "open": 1080.0,
     "high": 1155.0,
     "low": 1080.0,
@@ -31771,7 +31771,7 @@ const STOCK_DATABASE = [
       1350.0,
       1285.0,
       1160.0,
-      1145.0
+      1150.0
     ],
     "high5d": 1415.0,
     "high10d": 1415.0,
@@ -32130,8 +32130,8 @@ const STOCK_DATABASE = [
       "0050",
       "ValueTop"
     ],
-    "price": 6545.0,
-    "prevClose": 6555.0,
+    "price": 6460.0,
+    "prevClose": 6545.0,
     "open": 6210.0,
     "high": 6600.0,
     "low": 6210.0,
@@ -32153,7 +32153,7 @@ const STOCK_DATABASE = [
       7690.0,
       7210.0,
       6555.0,
-      6545.0
+      6460.0
     ],
     "high5d": 8075.0,
     "high10d": 8075.0,
@@ -32520,8 +32520,8 @@ const STOCK_DATABASE = [
       "MajorBuy3D",
       "ValueTop"
     ],
-    "price": 164.5,
-    "prevClose": 166.0,
+    "price": 165.5,
+    "prevClose": 164.5,
     "open": 167.5,
     "high": 168.0,
     "low": 164.5,
@@ -32543,7 +32543,7 @@ const STOCK_DATABASE = [
       159.5,
       161.0,
       166.0,
-      164.5
+      165.5
     ],
     "high5d": 168.0,
     "high10d": 170.5,
@@ -32904,8 +32904,8 @@ const STOCK_DATABASE = [
       "ForeignBuy3D",
       "ForeignBuy"
     ],
-    "price": 1440.0,
-    "prevClose": 1500.0,
+    "price": 1445.0,
+    "prevClose": 1440.0,
     "open": 1475.0,
     "high": 1490.0,
     "low": 1395.0,
@@ -32927,7 +32927,7 @@ const STOCK_DATABASE = [
       1790.0,
       1665.0,
       1500.0,
-      1440.0
+      1445.0
     ],
     "high5d": 1875.0,
     "high10d": 1875.0,
@@ -33288,7 +33288,7 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D"
     ],
-    "price": 366.0,
+    "price": 366.5,
     "prevClose": 366.0,
     "open": 351.0,
     "high": 371.0,
@@ -33311,7 +33311,7 @@ const STOCK_DATABASE = [
       425.0,
       406.5,
       366.0,
-      366.0
+      366.5
     ],
     "high5d": 432.0,
     "high10d": 432.0,
@@ -33669,8 +33669,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0050"
     ],
-    "price": 3020.0,
-    "prevClose": 3040.0,
+    "price": 2955.0,
+    "prevClose": 3020.0,
     "open": 2925.0,
     "high": 3060.0,
     "low": 2850.0,
@@ -33692,7 +33692,7 @@ const STOCK_DATABASE = [
       3590.0,
       3375.0,
       3040.0,
-      3020.0
+      2955.0
     ],
     "high5d": 3720.0,
     "high10d": 3720.0,
@@ -34051,8 +34051,8 @@ const STOCK_DATABASE = [
       "0050",
       "ValueTop"
     ],
-    "price": 4880.0,
-    "prevClose": 4590.0,
+    "price": 4780.0,
+    "prevClose": 4880.0,
     "open": 4315.0,
     "high": 4900.0,
     "low": 4250.0,
@@ -34074,7 +34074,7 @@ const STOCK_DATABASE = [
       5415.0,
       5100.0,
       4590.0,
-      4880.0
+      4780.0
     ],
     "high5d": 5660.0,
     "high10d": 5660.0,
@@ -34435,8 +34435,8 @@ const STOCK_DATABASE = [
       "ForeignBuy3D",
       "ForeignBuy"
     ],
-    "price": 787.0,
-    "prevClose": 782.0,
+    "price": 766.0,
+    "prevClose": 787.0,
     "open": 763.0,
     "high": 802.0,
     "low": 747.0,
@@ -34458,7 +34458,7 @@ const STOCK_DATABASE = [
       958.0,
       868.0,
       782.0,
-      787.0
+      766.0
     ],
     "high5d": 1030.0,
     "high10d": 1050.0,
@@ -34822,7 +34822,7 @@ const STOCK_DATABASE = [
       "MajorBuy3D"
     ],
     "price": 104.5,
-    "prevClose": 105.0,
+    "prevClose": 104.5,
     "open": 106.0,
     "high": 106.5,
     "low": 104.5,
@@ -35208,8 +35208,8 @@ const STOCK_DATABASE = [
       "ForeignBuy3D",
       "ForeignBuy1D"
     ],
-    "price": 123.5,
-    "prevClose": 125.5,
+    "price": 124.5,
+    "prevClose": 123.5,
     "open": 127.0,
     "high": 127.5,
     "low": 123.5,
@@ -35231,7 +35231,7 @@ const STOCK_DATABASE = [
       121.0,
       122.0,
       125.5,
-      123.5
+      124.5
     ],
     "high5d": 127.5,
     "high10d": 130.5,
@@ -35594,8 +35594,8 @@ const STOCK_DATABASE = [
       "ForeignBuy",
       "MajorBuy"
     ],
-    "price": 25.55,
-    "prevClose": 24.65,
+    "price": 25.4,
+    "prevClose": 25.55,
     "open": 24.5,
     "high": 25.65,
     "low": 24.5,
@@ -35617,7 +35617,7 @@ const STOCK_DATABASE = [
       26.85,
       26.3,
       24.65,
-      25.55
+      25.4
     ],
     "high5d": 27.65,
     "high10d": 27.65,
@@ -35978,8 +35978,8 @@ const STOCK_DATABASE = [
       "Top100",
       "MajorBuy1D"
     ],
-    "price": 67.3,
-    "prevClose": 66.9,
+    "price": 67.7,
+    "prevClose": 67.3,
     "open": 65.0,
     "high": 68.3,
     "low": 64.2,
@@ -36001,7 +36001,7 @@ const STOCK_DATABASE = [
       74.3,
       71.8,
       66.9,
-      67.3
+      67.7
     ],
     "high5d": 77.2,
     "high10d": 77.2,
@@ -39458,8 +39458,8 @@ const STOCK_DATABASE = [
       "MajorBuy3D",
       "MajorBuy"
     ],
-    "price": 84.3,
-    "prevClose": 81.2,
+    "price": 83.9,
+    "prevClose": 84.3,
     "open": 81.2,
     "high": 84.8,
     "low": 80.5,
@@ -39483,7 +39483,7 @@ const STOCK_DATABASE = [
       86.6,
       84.2,
       81.2,
-      84.3
+      83.9
     ],
     "k3d": [
       {
@@ -39840,8 +39840,8 @@ const STOCK_DATABASE = [
       "0051",
       "ValueTop"
     ],
-    "price": 1620.0,
-    "prevClose": 1710.0,
+    "price": 1580.0,
+    "prevClose": 1620.0,
     "open": 1690.0,
     "high": 1690.0,
     "low": 1545.0,
@@ -39865,7 +39865,7 @@ const STOCK_DATABASE = [
       1950.0,
       1900.0,
       1710.0,
-      1620.0
+      1580.0
     ],
     "k3d": [
       {
@@ -40227,8 +40227,8 @@ const STOCK_DATABASE = [
       "MajorBuy3D",
       "MajorBuy1D"
     ],
-    "price": 38.7,
-    "prevClose": 37.95,
+    "price": 38.4,
+    "prevClose": 38.7,
     "open": 38.3,
     "high": 38.75,
     "low": 37.75,
@@ -40252,7 +40252,7 @@ const STOCK_DATABASE = [
       38.95,
       38.7,
       37.95,
-      38.7
+      38.4
     ],
     "k3d": [
       {
@@ -40608,8 +40608,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 24.75,
-    "prevClose": 24.85,
+    "price": 24.9,
+    "prevClose": 24.75,
     "open": 24.85,
     "high": 24.95,
     "low": 24.75,
@@ -40633,7 +40633,7 @@ const STOCK_DATABASE = [
       25.35,
       24.9,
       24.85,
-      24.75
+      24.9
     ],
     "k3d": [
       {
@@ -40990,7 +40990,7 @@ const STOCK_DATABASE = [
       "0051"
     ],
     "price": 485.5,
-    "prevClose": 477.0,
+    "prevClose": 485.5,
     "open": 476.0,
     "high": 492.5,
     "low": 461.0,
@@ -41373,8 +41373,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D"
     ],
-    "price": 1205.0,
-    "prevClose": 1190.0,
+    "price": 1210.0,
+    "prevClose": 1205.0,
     "open": 1175.0,
     "high": 1250.0,
     "low": 1140.0,
@@ -41398,7 +41398,7 @@ const STOCK_DATABASE = [
       1340.0,
       1305.0,
       1190.0,
-      1205.0
+      1210.0
     ],
     "k3d": [
       {
@@ -41757,8 +41757,8 @@ const STOCK_DATABASE = [
       "SitcaBuy5D",
       "SitcaBuy"
     ],
-    "price": 70.9,
-    "prevClose": 71.5,
+    "price": 71.2,
+    "prevClose": 70.9,
     "open": 70.6,
     "high": 71.7,
     "low": 70.5,
@@ -41782,7 +41782,7 @@ const STOCK_DATABASE = [
       73.7,
       72.8,
       71.5,
-      70.9
+      71.2
     ],
     "k3d": [
       {
@@ -43304,8 +43304,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D"
     ],
-    "price": 25.7,
-    "prevClose": 25.65,
+    "price": 25.65,
+    "prevClose": 25.7,
     "open": 25.65,
     "high": 25.9,
     "low": 25.5,
@@ -43329,7 +43329,7 @@ const STOCK_DATABASE = [
       26.45,
       26.0,
       25.65,
-      25.7
+      25.65
     ],
     "k3d": [
       {
@@ -43687,8 +43687,8 @@ const STOCK_DATABASE = [
       "MajorBuy1D",
       "MajorBuy"
     ],
-    "price": 58.6,
-    "prevClose": 57.0,
+    "price": 58.9,
+    "prevClose": 58.6,
     "open": 57.0,
     "high": 59.5,
     "low": 56.5,
@@ -43712,7 +43712,7 @@ const STOCK_DATABASE = [
       61.7,
       59.7,
       57.0,
-      58.6
+      58.9
     ],
     "k3d": [
       {
@@ -44068,8 +44068,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 24.35,
-    "prevClose": 24.25,
+    "price": 24.45,
+    "prevClose": 24.35,
     "open": 24.25,
     "high": 24.6,
     "low": 24.1,
@@ -44095,7 +44095,7 @@ const STOCK_DATABASE = [
       24.95,
       24.55,
       24.25,
-      24.35
+      24.45
     ],
     "k5d": [
       {
@@ -44423,7 +44423,7 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 184.5,
+    "price": 185.0,
     "prevClose": 184.5,
     "open": 178.0,
     "high": 188.5,
@@ -44450,7 +44450,7 @@ const STOCK_DATABASE = [
       223.0,
       205.0,
       184.5,
-      184.5
+      185.0
     ],
     "k5d": [
       {
@@ -44779,8 +44779,8 @@ const STOCK_DATABASE = [
       "0051",
       "Top100"
     ],
-    "price": 25.45,
-    "prevClose": 25.15,
+    "price": 25.35,
+    "prevClose": 25.45,
     "open": 25.2,
     "high": 25.7,
     "low": 25.0,
@@ -44806,7 +44806,7 @@ const STOCK_DATABASE = [
       25.8,
       25.4,
       25.15,
-      25.45
+      25.35
     ],
     "k5d": [
       {
@@ -45134,8 +45134,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 31.95,
-    "prevClose": 32.1,
+    "price": 31.9,
+    "prevClose": 31.95,
     "open": 32.1,
     "high": 32.3,
     "low": 31.95,
@@ -45161,7 +45161,7 @@ const STOCK_DATABASE = [
       32.55,
       32.4,
       32.1,
-      31.95
+      31.9
     ],
     "k5d": [
       {
@@ -45497,8 +45497,8 @@ const STOCK_DATABASE = [
       "ForeignBuy3D",
       "MajorBuy1D"
     ],
-    "price": 58.1,
-    "prevClose": 56.7,
+    "price": 58.3,
+    "prevClose": 58.1,
     "open": 56.7,
     "high": 58.2,
     "low": 56.3,
@@ -45524,7 +45524,7 @@ const STOCK_DATABASE = [
       58.3,
       57.7,
       56.7,
-      58.1
+      58.3
     ],
     "k5d": [
       {
@@ -45852,8 +45852,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 248.0,
-    "prevClose": 240.0,
+    "price": 246.5,
+    "prevClose": 248.0,
     "open": 240.0,
     "high": 249.5,
     "low": 237.0,
@@ -45879,7 +45879,7 @@ const STOCK_DATABASE = [
       270.5,
       258.5,
       240.0,
-      248.0
+      246.5
     ],
     "k5d": [
       {
@@ -46212,8 +46212,8 @@ const STOCK_DATABASE = [
       "SitcaBuy3D",
       "TurnoverRate"
     ],
-    "price": 332.5,
-    "prevClose": 313.5,
+    "price": 327.5,
+    "prevClose": 332.5,
     "open": 298.5,
     "high": 340.0,
     "low": 298.5,
@@ -46239,7 +46239,7 @@ const STOCK_DATABASE = [
       361.0,
       348.0,
       313.5,
-      332.5
+      327.5
     ],
     "k5d": [
       {
@@ -47289,8 +47289,8 @@ const STOCK_DATABASE = [
       "ForeignBuy",
       "MajorBuy"
     ],
-    "price": 60.5,
-    "prevClose": 56.8,
+    "price": 60.9,
+    "prevClose": 60.5,
     "open": 57.1,
     "high": 61.5,
     "low": 56.7,
@@ -47316,7 +47316,7 @@ const STOCK_DATABASE = [
       61.1,
       59.4,
       56.8,
-      60.5
+      60.9
     ],
     "kd": {
       "k": 69.0,
@@ -47647,7 +47647,7 @@ const STOCK_DATABASE = [
       "TurnoverRate"
     ],
     "price": 632.0,
-    "prevClose": 640.0,
+    "prevClose": 632.0,
     "open": 615.0,
     "high": 654.0,
     "low": 595.0,
@@ -48006,8 +48006,8 @@ const STOCK_DATABASE = [
       "MajorBuy1D",
       "MajorBuy"
     ],
-    "price": 15.9,
-    "prevClose": 15.7,
+    "price": 15.8,
+    "prevClose": 15.9,
     "open": 15.75,
     "high": 15.95,
     "low": 15.65,
@@ -48033,7 +48033,7 @@ const STOCK_DATABASE = [
       16.05,
       16.0,
       15.7,
-      15.9
+      15.8
     ],
     "kd": {
       "k": 23.7,
@@ -48364,8 +48364,8 @@ const STOCK_DATABASE = [
       "SitcaBuy5D",
       "SitcaBuy"
     ],
-    "price": 25.3,
-    "prevClose": 25.2,
+    "price": 25.05,
+    "prevClose": 25.3,
     "open": 25.3,
     "high": 25.35,
     "low": 25.0,
@@ -48391,7 +48391,7 @@ const STOCK_DATABASE = [
       26.0,
       25.7,
       25.2,
-      25.3
+      25.05
     ],
     "kd": {
       "k": 31.2,
@@ -48726,7 +48726,7 @@ const STOCK_DATABASE = [
       "MajorBuy3D"
     ],
     "price": 17.5,
-    "prevClose": 17.25,
+    "prevClose": 17.5,
     "open": 17.35,
     "high": 17.55,
     "low": 17.25,
@@ -49084,8 +49084,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "MajorBuy"
     ],
-    "price": 311.5,
-    "prevClose": 302.5,
+    "price": 313.0,
+    "prevClose": 311.5,
     "open": 303.0,
     "high": 319.5,
     "low": 294.0,
@@ -49111,7 +49111,7 @@ const STOCK_DATABASE = [
       303.0,
       309.0,
       302.5,
-      311.5
+      313.0
     ],
     "kd": {
       "k": 70.9,
@@ -49444,8 +49444,8 @@ const STOCK_DATABASE = [
       "MajorBuy1D",
       "SitcaBuy"
     ],
-    "price": 28.15,
-    "prevClose": 27.8,
+    "price": 28.35,
+    "prevClose": 28.15,
     "open": 27.65,
     "high": 28.15,
     "low": 27.5,
@@ -49471,7 +49471,7 @@ const STOCK_DATABASE = [
       29.05,
       28.3,
       27.8,
-      28.15
+      28.35
     ],
     "kd": {
       "k": 51.6,
@@ -49803,8 +49803,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D"
     ],
-    "price": 58.4,
-    "prevClose": 59.6,
+    "price": 58.5,
+    "prevClose": 58.4,
     "open": 57.2,
     "high": 60.1,
     "low": 55.7,
@@ -49830,7 +49830,7 @@ const STOCK_DATABASE = [
       68.7,
       66.2,
       59.6,
-      58.4
+      58.5
     ],
     "kd": {
       "k": 40.5,
@@ -50164,8 +50164,8 @@ const STOCK_DATABASE = [
       "MajorBuy3D",
       "MajorBuy"
     ],
-    "price": 46.95,
-    "prevClose": 46.25,
+    "price": 46.1,
+    "prevClose": 46.95,
     "open": 46.3,
     "high": 47.45,
     "low": 46.1,
@@ -50191,7 +50191,7 @@ const STOCK_DATABASE = [
       45.8,
       46.35,
       46.25,
-      46.95
+      46.1
     ],
     "kd": {
       "k": 70.4,
@@ -50519,8 +50519,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 24.4,
-    "prevClose": 24.35,
+    "price": 24.3,
+    "prevClose": 24.4,
     "open": 24.35,
     "high": 24.55,
     "low": 24.2,
@@ -50546,7 +50546,7 @@ const STOCK_DATABASE = [
       25.0,
       24.7,
       24.35,
-      24.4
+      24.3
     ],
     "kd": {
       "k": 27.3,
@@ -50877,8 +50877,8 @@ const STOCK_DATABASE = [
       "SitcaBuy5D",
       "ValueTop"
     ],
-    "price": 224.0,
-    "prevClose": 217.0,
+    "price": 221.0,
+    "prevClose": 224.0,
     "open": 213.5,
     "high": 225.0,
     "low": 211.0,
@@ -50904,7 +50904,7 @@ const STOCK_DATABASE = [
       235.5,
       217.0,
       217.0,
-      224.0
+      221.0
     ],
     "kd": {
       "k": 78.4,
@@ -51233,7 +51233,7 @@ const STOCK_DATABASE = [
       "0051"
     ],
     "price": 503.0,
-    "prevClose": 504.0,
+    "prevClose": 503.0,
     "open": 495.5,
     "high": 510.0,
     "low": 483.0,
@@ -51587,8 +51587,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 50.6,
-    "prevClose": 50.9,
+    "price": 49.8,
+    "prevClose": 50.6,
     "open": 51.4,
     "high": 51.4,
     "low": 50.3,
@@ -51614,7 +51614,7 @@ const STOCK_DATABASE = [
       51.4,
       51.4,
       50.9,
-      50.6
+      49.8
     ],
     "kd": {
       "k": 50.8,
@@ -51945,8 +51945,8 @@ const STOCK_DATABASE = [
       "MajorBuy1D",
       "MajorBuy"
     ],
-    "price": 1315.0,
-    "prevClose": 1240.0,
+    "price": 1290.0,
+    "prevClose": 1315.0,
     "open": 1245.0,
     "high": 1330.0,
     "low": 1245.0,
@@ -51972,7 +51972,7 @@ const STOCK_DATABASE = [
       1290.0,
       1250.0,
       1240.0,
-      1315.0
+      1290.0
     ],
     "kd": {
       "k": 82.7,
@@ -52305,7 +52305,7 @@ const STOCK_DATABASE = [
       "MajorBuy"
     ],
     "price": 60.5,
-    "prevClose": 59.8,
+    "prevClose": 60.5,
     "open": 60.0,
     "high": 61.8,
     "low": 59.2,
@@ -52659,8 +52659,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 975.0,
-    "prevClose": 944.0,
+    "price": 984.0,
+    "prevClose": 975.0,
     "open": 938.0,
     "high": 981.0,
     "low": 935.0,
@@ -52686,7 +52686,7 @@ const STOCK_DATABASE = [
       970.0,
       977.0,
       944.0,
-      975.0
+      984.0
     ],
     "kd": {
       "k": 42.5,
@@ -53014,8 +53014,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 61.8,
-    "prevClose": 61.6,
+    "price": 61.5,
+    "prevClose": 61.8,
     "open": 61.6,
     "high": 62.9,
     "low": 60.6,
@@ -53041,7 +53041,7 @@ const STOCK_DATABASE = [
       65.9,
       64.3,
       61.6,
-      61.8
+      61.5
     ],
     "kd": {
       "k": 37.4,
@@ -53369,8 +53369,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 977.0,
-    "prevClose": 945.0,
+    "price": 981.0,
+    "prevClose": 977.0,
     "open": 940.0,
     "high": 977.0,
     "low": 923.0,
@@ -53396,7 +53396,7 @@ const STOCK_DATABASE = [
       1010.0,
       975.0,
       945.0,
-      977.0
+      981.0
     ],
     "kd": {
       "k": 64.2,
@@ -53728,8 +53728,8 @@ const STOCK_DATABASE = [
       "MajorBuy",
       "ForeignBuy1D"
     ],
-    "price": 41.1,
-    "prevClose": 39.45,
+    "price": 40.9,
+    "prevClose": 41.1,
     "open": 39.45,
     "high": 41.65,
     "low": 39.3,
@@ -53755,7 +53755,7 @@ const STOCK_DATABASE = [
       43.0,
       41.85,
       39.45,
-      41.1
+      40.9
     ],
     "kd": {
       "k": 52.5,
@@ -54085,8 +54085,8 @@ const STOCK_DATABASE = [
       "ForeignBuy3D",
       "ForeignBuy"
     ],
-    "price": 163.0,
-    "prevClose": 162.5,
+    "price": 162.0,
+    "prevClose": 163.0,
     "open": 162.5,
     "high": 164.0,
     "low": 160.5,
@@ -54112,7 +54112,7 @@ const STOCK_DATABASE = [
       173.5,
       169.0,
       162.5,
-      163.0
+      162.0
     ],
     "kd": {
       "k": 41.0,
@@ -54440,8 +54440,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 3485.0,
-    "prevClose": 3515.0,
+    "price": 3490.0,
+    "prevClose": 3485.0,
     "open": 3315.0,
     "high": 3515.0,
     "low": 3220.0,
@@ -54467,7 +54467,7 @@ const STOCK_DATABASE = [
       4005.0,
       3905.0,
       3515.0,
-      3485.0
+      3490.0
     ],
     "kd": {
       "k": 54.6,
@@ -54798,7 +54798,7 @@ const STOCK_DATABASE = [
       "ForeignBuy3D"
     ],
     "price": 78.5,
-    "prevClose": 77.2,
+    "prevClose": 78.5,
     "open": 76.9,
     "high": 79.4,
     "low": 76.5,
@@ -55152,8 +55152,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 312.0,
-    "prevClose": 310.5,
+    "price": 321.0,
+    "prevClose": 312.0,
     "open": 310.5,
     "high": 317.0,
     "low": 301.0,
@@ -55179,7 +55179,7 @@ const STOCK_DATABASE = [
       363.0,
       337.0,
       310.5,
-      312.0
+      321.0
     ],
     "kd": {
       "k": 39.0,
@@ -55507,8 +55507,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 517.0,
-    "prevClose": 508.0,
+    "price": 511.0,
+    "prevClose": 517.0,
     "open": 514.0,
     "high": 522.0,
     "low": 509.0,
@@ -55534,7 +55534,7 @@ const STOCK_DATABASE = [
       517.0,
       515.0,
       508.0,
-      517.0
+      511.0
     ],
     "kd": {
       "k": 20.5,
@@ -55862,8 +55862,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 94.1,
-    "prevClose": 94.0,
+    "price": 93.9,
+    "prevClose": 94.1,
     "open": 94.3,
     "high": 95.2,
     "low": 93.4,
@@ -55889,7 +55889,7 @@ const STOCK_DATABASE = [
       98.1,
       96.5,
       94.0,
-      94.1
+      93.9
     ],
     "kd": {
       "k": 16.5,
@@ -56217,8 +56217,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 1530.0,
-    "prevClose": 1535.0,
+    "price": 1540.0,
+    "prevClose": 1530.0,
     "open": 1505.0,
     "high": 1555.0,
     "low": 1485.0,
@@ -56244,7 +56244,7 @@ const STOCK_DATABASE = [
       1740.0,
       1640.0,
       1535.0,
-      1530.0
+      1540.0
     ],
     "kd": {
       "k": 42.0,
@@ -56573,7 +56573,7 @@ const STOCK_DATABASE = [
       "0051"
     ],
     "price": 16.15,
-    "prevClose": 16.2,
+    "prevClose": 16.15,
     "open": 16.2,
     "high": 16.3,
     "low": 16.1,
@@ -56928,7 +56928,7 @@ const STOCK_DATABASE = [
       "0051"
     ],
     "price": 579.0,
-    "prevClose": 558.0,
+    "prevClose": 579.0,
     "open": 561.0,
     "high": 586.0,
     "low": 546.0,
@@ -57282,8 +57282,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 204.5,
-    "prevClose": 202.5,
+    "price": 203.0,
+    "prevClose": 204.5,
     "open": 203.0,
     "high": 204.5,
     "low": 201.5,
@@ -57309,7 +57309,7 @@ const STOCK_DATABASE = [
       204.5,
       201.0,
       202.5,
-      204.5
+      203.0
     ],
     "kd": {
       "k": 36.7,
@@ -57641,8 +57641,8 @@ const STOCK_DATABASE = [
       "ForeignBuy",
       "MajorBuy"
     ],
-    "price": 29.3,
-    "prevClose": 28.35,
+    "price": 29.15,
+    "prevClose": 29.3,
     "open": 28.25,
     "high": 29.3,
     "low": 28.1,
@@ -57668,7 +57668,7 @@ const STOCK_DATABASE = [
       30.3,
       29.65,
       28.35,
-      29.3
+      29.15
     ],
     "kd": {
       "k": 41.8,
@@ -58001,8 +58001,8 @@ const STOCK_DATABASE = [
       "SitcaBuy5D",
       "ForeignBuy3D"
     ],
-    "price": 514.0,
-    "prevClose": 528.0,
+    "price": 512.0,
+    "prevClose": 514.0,
     "open": 517.0,
     "high": 535.0,
     "low": 500.0,
@@ -58028,7 +58028,7 @@ const STOCK_DATABASE = [
       567.0,
       586.0,
       528.0,
-      514.0
+      512.0
     ],
     "kd": {
       "k": 68.3,
@@ -58356,8 +58356,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 509.0,
-    "prevClose": 512.0,
+    "price": 508.0,
+    "prevClose": 509.0,
     "open": 512.0,
     "high": 520.0,
     "low": 507.0,
@@ -58383,7 +58383,7 @@ const STOCK_DATABASE = [
       560.0,
       550.0,
       512.0,
-      509.0
+      508.0
     ],
     "kd": {
       "k": 62.7,
@@ -58714,8 +58714,8 @@ const STOCK_DATABASE = [
       "MajorBuy",
       "MajorBuy1D"
     ],
-    "price": 75.9,
-    "prevClose": 69.0,
+    "price": 80.7,
+    "prevClose": 75.9,
     "open": 68.0,
     "high": 75.9,
     "low": 67.1,
@@ -58741,7 +58741,7 @@ const STOCK_DATABASE = [
       69.0,
       75.9,
       69.0,
-      75.9
+      80.7
     ],
     "kd": {
       "k": 80.5,
@@ -59075,8 +59075,8 @@ const STOCK_DATABASE = [
       "ForeignBuy",
       "MajorBuy"
     ],
-    "price": 130.5,
-    "prevClose": 122.5,
+    "price": 130.0,
+    "prevClose": 130.5,
     "open": 122.0,
     "high": 131.5,
     "low": 120.0,
@@ -59102,7 +59102,7 @@ const STOCK_DATABASE = [
       131.5,
       125.5,
       122.5,
-      130.5
+      130.0
     ],
     "kd": {
       "k": 64.0,
@@ -59430,8 +59430,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 1225.0,
-    "prevClose": 1190.0,
+    "price": 1220.0,
+    "prevClose": 1225.0,
     "open": 1180.0,
     "high": 1245.0,
     "low": 1115.0,
@@ -59457,7 +59457,7 @@ const STOCK_DATABASE = [
       1400.0,
       1315.0,
       1190.0,
-      1225.0
+      1220.0
     ],
     "kd": {
       "k": 47.3,
@@ -59788,7 +59788,7 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D"
     ],
-    "price": 198.5,
+    "price": 197.5,
     "prevClose": 198.5,
     "open": 198.5,
     "high": 198.5,
@@ -59815,7 +59815,7 @@ const STOCK_DATABASE = [
       199.5,
       199.0,
       198.5,
-      198.5
+      197.5
     ],
     "kd": {
       "k": 49.2,
@@ -60143,8 +60143,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 438.0,
-    "prevClose": 407.5,
+    "price": 434.0,
+    "prevClose": 438.0,
     "open": 414.5,
     "high": 448.0,
     "low": 404.5,
@@ -60170,7 +60170,7 @@ const STOCK_DATABASE = [
       459.0,
       438.0,
       407.5,
-      438.0
+      434.0
     ],
     "kd": {
       "k": 52.9,
@@ -60499,7 +60499,7 @@ const STOCK_DATABASE = [
       "0051"
     ],
     "price": 151.0,
-    "prevClose": 145.5,
+    "prevClose": 151.0,
     "open": 143.0,
     "high": 152.5,
     "low": 142.5,
@@ -60856,8 +60856,8 @@ const STOCK_DATABASE = [
       "ValueTop",
       "SitcaBuy3D"
     ],
-    "price": 202.0,
-    "prevClose": 198.0,
+    "price": 201.0,
+    "prevClose": 202.0,
     "open": 196.5,
     "high": 204.0,
     "low": 191.5,
@@ -60883,7 +60883,7 @@ const STOCK_DATABASE = [
       220.5,
       207.0,
       198.0,
-      202.0
+      201.0
     ],
     "kd": {
       "k": 54.7,
@@ -61211,8 +61211,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 990.0,
-    "prevClose": 1005.0,
+    "price": 1000.0,
+    "prevClose": 990.0,
     "open": 961.0,
     "high": 1020.0,
     "low": 948.0,
@@ -61238,7 +61238,7 @@ const STOCK_DATABASE = [
       1200.0,
       1115.0,
       1005.0,
-      990.0
+      1000.0
     ],
     "kd": {
       "k": 47.6,
@@ -61566,8 +61566,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 700.0,
-    "prevClose": 715.0,
+    "price": 715.0,
+    "prevClose": 700.0,
     "open": 711.0,
     "high": 731.0,
     "low": 691.0,
@@ -61593,7 +61593,7 @@ const STOCK_DATABASE = [
       762.0,
       739.0,
       715.0,
-      700.0
+      715.0
     ],
     "kd": {
       "k": 69.4,
@@ -61924,8 +61924,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D"
     ],
-    "price": 284.0,
-    "prevClose": 286.0,
+    "price": 282.5,
+    "prevClose": 284.0,
     "open": 287.5,
     "high": 289.5,
     "low": 280.5,
@@ -61951,7 +61951,7 @@ const STOCK_DATABASE = [
       285.5,
       284.5,
       286.0,
-      284.0
+      282.5
     ],
     "kd": {
       "k": 62.4,
@@ -62279,8 +62279,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 736.0,
-    "prevClose": 741.0,
+    "price": 769.0,
+    "prevClose": 736.0,
     "open": 740.0,
     "high": 740.0,
     "low": 715.0,
@@ -62306,7 +62306,7 @@ const STOCK_DATABASE = [
       763.0,
       730.0,
       741.0,
-      736.0
+      769.0
     ],
     "kd": {
       "k": 48.7,
@@ -62634,8 +62634,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 138.5,
-    "prevClose": 135.0,
+    "price": 138.0,
+    "prevClose": 138.5,
     "open": 135.0,
     "high": 138.5,
     "low": 133.5,
@@ -62661,7 +62661,7 @@ const STOCK_DATABASE = [
       141.5,
       139.0,
       135.0,
-      138.5
+      138.0
     ],
     "kd": {
       "k": 54.9,
@@ -62989,8 +62989,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 365.0,
-    "prevClose": 356.5,
+    "price": 364.5,
+    "prevClose": 365.0,
     "open": 356.5,
     "high": 367.0,
     "low": 356.5,
@@ -63016,7 +63016,7 @@ const STOCK_DATABASE = [
       369.0,
       365.0,
       356.5,
-      365.0
+      364.5
     ],
     "kd": {
       "k": 69.3,
@@ -63345,7 +63345,7 @@ const STOCK_DATABASE = [
       "0051"
     ],
     "price": 445.0,
-    "prevClose": 447.0,
+    "prevClose": 445.0,
     "open": 447.0,
     "high": 449.5,
     "low": 432.0,
@@ -63700,7 +63700,7 @@ const STOCK_DATABASE = [
       "0051"
     ],
     "price": 94.5,
-    "prevClose": 93.0,
+    "prevClose": 94.5,
     "open": 93.0,
     "high": 95.2,
     "low": 92.3,
@@ -64054,8 +64054,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 46.6,
-    "prevClose": 46.05,
+    "price": 46.5,
+    "prevClose": 46.6,
     "open": 46.4,
     "high": 46.9,
     "low": 45.7,
@@ -64081,7 +64081,7 @@ const STOCK_DATABASE = [
       49.55,
       48.1,
       46.05,
-      46.6
+      46.5
     ],
     "kd": {
       "k": 41.6,
@@ -64414,8 +64414,8 @@ const STOCK_DATABASE = [
       "ForeignBuy",
       "MajorBuy"
     ],
-    "price": 401.5,
-    "prevClose": 365.0,
+    "price": 392.5,
+    "prevClose": 401.5,
     "open": 374.0,
     "high": 401.5,
     "low": 371.0,
@@ -64441,7 +64441,7 @@ const STOCK_DATABASE = [
       380.5,
       375.5,
       365.0,
-      401.5
+      392.5
     ],
     "kd": {
       "k": 57.3,
@@ -64769,8 +64769,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 52.1,
-    "prevClose": 50.6,
+    "price": 51.9,
+    "prevClose": 52.1,
     "open": 50.0,
     "high": 52.2,
     "low": 49.8,
@@ -64796,7 +64796,7 @@ const STOCK_DATABASE = [
       56.3,
       54.4,
       50.6,
-      52.1
+      51.9
     ],
     "kd": {
       "k": 43.1,
@@ -65124,8 +65124,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 224.5,
-    "prevClose": 228.0,
+    "price": 224.0,
+    "prevClose": 224.5,
     "open": 228.0,
     "high": 230.0,
     "low": 224.0,
@@ -65151,7 +65151,7 @@ const STOCK_DATABASE = [
       244.0,
       241.5,
       228.0,
-      224.5
+      224.0
     ],
     "kd": {
       "k": 33.1,
@@ -65483,8 +65483,8 @@ const STOCK_DATABASE = [
       "ForeignBuy3D",
       "ForeignBuy"
     ],
-    "price": 29.25,
-    "prevClose": 28.75,
+    "price": 29.15,
+    "prevClose": 29.25,
     "open": 28.75,
     "high": 29.3,
     "low": 28.7,
@@ -65510,7 +65510,7 @@ const STOCK_DATABASE = [
       29.55,
       29.1,
       28.75,
-      29.25
+      29.15
     ],
     "kd": {
       "k": 61.1,
@@ -65838,8 +65838,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 162.0,
-    "prevClose": 158.0,
+    "price": 161.0,
+    "prevClose": 162.0,
     "open": 158.0,
     "high": 162.0,
     "low": 156.5,
@@ -65865,7 +65865,7 @@ const STOCK_DATABASE = [
       171.0,
       165.0,
       158.0,
-      162.0
+      161.0
     ],
     "kd": {
       "k": 59.3,
@@ -66194,7 +66194,7 @@ const STOCK_DATABASE = [
       "0051"
     ],
     "price": 1155.0,
-    "prevClose": 1110.0,
+    "prevClose": 1155.0,
     "open": 1110.0,
     "high": 1160.0,
     "low": 1105.0,
@@ -66548,8 +66548,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 347.0,
-    "prevClose": 336.0,
+    "price": 351.0,
+    "prevClose": 347.0,
     "open": 336.0,
     "high": 352.0,
     "low": 325.0,
@@ -66575,7 +66575,7 @@ const STOCK_DATABASE = [
       382.5,
       366.5,
       336.0,
-      347.0
+      351.0
     ],
     "kd": {
       "k": 55.2,
@@ -66903,8 +66903,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 255.0,
-    "prevClose": 249.0,
+    "price": 279.5,
+    "prevClose": 255.0,
     "open": 245.0,
     "high": 260.0,
     "low": 240.0,
@@ -66930,7 +66930,7 @@ const STOCK_DATABASE = [
       287.0,
       276.5,
       249.0,
-      255.0
+      279.5
     ],
     "kd": {
       "k": 56.7,
@@ -67259,7 +67259,7 @@ const STOCK_DATABASE = [
       "0051"
     ],
     "price": 101.0,
-    "prevClose": 97.2,
+    "prevClose": 101.0,
     "open": 97.2,
     "high": 101.5,
     "low": 96.5,
@@ -67613,8 +67613,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 588.0,
-    "prevClose": 535.0,
+    "price": 591.0,
+    "prevClose": 588.0,
     "open": 536.0,
     "high": 588.0,
     "low": 526.0,
@@ -67640,7 +67640,7 @@ const STOCK_DATABASE = [
       552.0,
       555.0,
       535.0,
-      588.0
+      591.0
     ],
     "kd": {
       "k": 81.2,
@@ -67968,8 +67968,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 328.5,
-    "prevClose": 322.5,
+    "price": 330.0,
+    "prevClose": 328.5,
     "open": 322.0,
     "high": 335.5,
     "low": 315.0,
@@ -67995,7 +67995,7 @@ const STOCK_DATABASE = [
       367.0,
       350.0,
       322.5,
-      328.5
+      330.0
     ],
     "kd": {
       "k": 47.3,
@@ -68323,8 +68323,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 214.5,
-    "prevClose": 209.0,
+    "price": 215.0,
+    "prevClose": 214.5,
     "open": 213.0,
     "high": 216.0,
     "low": 205.5,
@@ -68350,7 +68350,7 @@ const STOCK_DATABASE = [
       233.0,
       224.0,
       209.0,
-      214.5
+      215.0
     ],
     "kd": {
       "k": 45.2,
@@ -68683,8 +68683,8 @@ const STOCK_DATABASE = [
       "ForeignBuy3D",
       "MajorBuy3D"
     ],
-    "price": 41.25,
-    "prevClose": 40.7,
+    "price": 41.0,
+    "prevClose": 41.25,
     "open": 40.7,
     "high": 41.35,
     "low": 40.7,
@@ -68710,7 +68710,7 @@ const STOCK_DATABASE = [
       40.05,
       40.4,
       40.7,
-      41.25
+      41.0
     ],
     "kd": {
       "k": 77.2,
@@ -69038,8 +69038,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 669.0,
-    "prevClose": 658.0,
+    "price": 670.0,
+    "prevClose": 669.0,
     "open": 654.0,
     "high": 680.0,
     "low": 641.0,
@@ -69065,7 +69065,7 @@ const STOCK_DATABASE = [
       726.0,
       697.0,
       658.0,
-      669.0
+      670.0
     ],
     "kd": {
       "k": 52.0,
@@ -69396,8 +69396,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D"
     ],
-    "price": 55.1,
-    "prevClose": 53.6,
+    "price": 55.4,
+    "prevClose": 55.1,
     "open": 53.9,
     "high": 55.3,
     "low": 53.6,
@@ -69423,7 +69423,7 @@ const STOCK_DATABASE = [
       58.3,
       55.4,
       53.6,
-      55.1
+      55.4
     ],
     "kd": {
       "k": 36.5,
@@ -69751,8 +69751,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 18.1,
-    "prevClose": 18.45,
+    "price": 17.9,
+    "prevClose": 18.1,
     "open": 18.4,
     "high": 18.4,
     "low": 18.0,
@@ -69778,7 +69778,7 @@ const STOCK_DATABASE = [
       18.6,
       18.7,
       18.45,
-      18.1
+      17.9
     ],
     "kd": {
       "k": 17.9,
@@ -70106,8 +70106,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 18.65,
-    "prevClose": 18.45,
+    "price": 18.4,
+    "prevClose": 18.65,
     "open": 18.5,
     "high": 18.7,
     "low": 18.45,
@@ -70133,7 +70133,7 @@ const STOCK_DATABASE = [
       18.9,
       18.8,
       18.45,
-      18.65
+      18.4
     ],
     "kd": {
       "k": 25.4,
@@ -70461,8 +70461,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 730.0,
-    "prevClose": 726.0,
+    "price": 755.0,
+    "prevClose": 730.0,
     "open": 713.0,
     "high": 775.0,
     "low": 705.0,
@@ -70488,7 +70488,7 @@ const STOCK_DATABASE = [
       731.0,
       755.0,
       726.0,
-      730.0
+      755.0
     ],
     "kd": {
       "k": 68.6,
@@ -70817,7 +70817,7 @@ const STOCK_DATABASE = [
       "0051"
     ],
     "price": 159.5,
-    "prevClose": 158.5,
+    "prevClose": 159.5,
     "open": 159.5,
     "high": 163.5,
     "low": 157.5,
@@ -72967,8 +72967,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 743.0,
-    "prevClose": 775.0,
+    "price": 734.0,
+    "prevClose": 743.0,
     "open": 745.0,
     "high": 760.0,
     "low": 722.0,
@@ -72997,7 +72997,7 @@ const STOCK_DATABASE = [
       902.0,
       861.0,
       775.0,
-      743.0
+      734.0
     ],
     "kd": {
       "k": 26.4,
@@ -73322,7 +73322,7 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 200.0,
+    "price": 202.5,
     "prevClose": 200.0,
     "open": 198.0,
     "high": 203.5,
@@ -73352,7 +73352,7 @@ const STOCK_DATABASE = [
       221.0,
       214.0,
       200.0,
-      200.0
+      202.5
     ],
     "kd": {
       "k": 59.3,
@@ -73677,8 +73677,8 @@ const STOCK_DATABASE = [
     "categories": [
       "0051"
     ],
-    "price": 38.75,
-    "prevClose": 36.8,
+    "price": 38.55,
+    "prevClose": 38.75,
     "open": 36.45,
     "high": 39.35,
     "low": 35.65,
@@ -73707,7 +73707,7 @@ const STOCK_DATABASE = [
       42.4,
       39.7,
       36.8,
-      38.75
+      38.55
     ],
     "kd": {
       "k": 55.0,
@@ -75827,8 +75827,8 @@ const STOCK_DATABASE = [
       "TurnoverRate",
       "Top100"
     ],
-    "price": 68.1,
-    "prevClose": 72.5,
+    "price": 69.2,
+    "prevClose": 68.1,
     "open": 70.3,
     "high": 71.3,
     "low": 67.0,
@@ -75857,7 +75857,7 @@ const STOCK_DATABASE = [
       75.7,
       75.3,
       72.5,
-      68.1
+      69.2
     ],
     "kd": {
       "k": 56.4,
@@ -76898,8 +76898,8 @@ const STOCK_DATABASE = [
       "SitcaBuy5D",
       "SitcaBuy"
     ],
-    "price": 67.6,
-    "prevClose": 67.0,
+    "price": 66.9,
+    "prevClose": 67.6,
     "open": 67.6,
     "high": 71.7,
     "low": 65.2,
@@ -76928,7 +76928,7 @@ const STOCK_DATABASE = [
       76.7,
       73.6,
       67.0,
-      67.6
+      66.9
     ],
     "kd": {
       "k": 67.1,
@@ -77253,8 +77253,8 @@ const STOCK_DATABASE = [
     "categories": [
       "TurnoverRate"
     ],
-    "price": 73.9,
-    "prevClose": 81.6,
+    "price": 75.6,
+    "prevClose": 73.9,
     "open": 77.9,
     "high": 78.2,
     "low": 73.5,
@@ -77283,7 +77283,7 @@ const STOCK_DATABASE = [
       82.2,
       87.5,
       81.6,
-      73.9
+      75.6
     ],
     "kd": {
       "k": 65.7,
@@ -79408,8 +79408,8 @@ const STOCK_DATABASE = [
       "SitcaBuy3D",
       "SitcaBuy5D"
     ],
-    "price": 48.2,
-    "prevClose": 48.65,
+    "price": 47.45,
+    "prevClose": 48.2,
     "open": 48.5,
     "high": 48.65,
     "low": 47.6,
@@ -79438,7 +79438,7 @@ const STOCK_DATABASE = [
       50.7,
       49.8,
       48.65,
-      48.2
+      47.45
     ],
     "kd": {
       "k": 74.4,
@@ -80120,8 +80120,8 @@ const STOCK_DATABASE = [
     "categories": [
       "TurnoverRate"
     ],
-    "price": 366.0,
-    "prevClose": 384.5,
+    "price": 394.0,
+    "prevClose": 366.0,
     "open": 369.0,
     "high": 382.5,
     "low": 346.5,
@@ -80150,7 +80150,7 @@ const STOCK_DATABASE = [
       369.0,
       405.5,
       384.5,
-      366.0
+      394.0
     ],
     "kd": {
       "k": 73.7,
@@ -81906,7 +81906,7 @@ const STOCK_DATABASE = [
       "ValueTop"
     ],
     "price": 107.5,
-    "prevClose": 103.0,
+    "prevClose": 107.5,
     "open": 101.0,
     "high": 112.0,
     "low": 99.9,
@@ -85129,8 +85129,8 @@ const STOCK_DATABASE = [
       "ForeignBuy",
       "Top100"
     ],
-    "price": 144.5,
-    "prevClose": 145.5,
+    "price": 145.5,
+    "prevClose": 144.5,
     "open": 146.0,
     "high": 149.0,
     "low": 139.5,
@@ -85159,7 +85159,7 @@ const STOCK_DATABASE = [
       172.0,
       160.0,
       145.5,
-      144.5
+      145.5
     ],
     "kd": {
       "k": 50.6,
@@ -86201,7 +86201,7 @@ const STOCK_DATABASE = [
       "TurnoverRate"
     ],
     "price": 123.0,
-    "prevClose": 116.5,
+    "prevClose": 123.0,
     "open": 115.0,
     "high": 125.0,
     "low": 109.5,
@@ -86556,8 +86556,8 @@ const STOCK_DATABASE = [
       "TurnoverRate",
       "ValueTop"
     ],
-    "price": 398.5,
-    "prevClose": 417.5,
+    "price": 406.0,
+    "prevClose": 398.5,
     "open": 382.5,
     "high": 418.0,
     "low": 376.0,
@@ -86586,7 +86586,7 @@ const STOCK_DATABASE = [
       452.5,
       463.5,
       417.5,
-      398.5
+      406.0
     ],
     "kd": {
       "k": 51.4,
@@ -86911,8 +86911,8 @@ const STOCK_DATABASE = [
     "categories": [
       "TurnoverRate"
     ],
-    "price": 58.0,
-    "prevClose": 55.0,
+    "price": 56.9,
+    "prevClose": 58.0,
     "open": 53.0,
     "high": 59.9,
     "low": 52.5,
@@ -86941,7 +86941,7 @@ const STOCK_DATABASE = [
       60.4,
       57.2,
       55.0,
-      58.0
+      56.9
     ],
     "kd": {
       "k": 63.5,
@@ -87268,8 +87268,8 @@ const STOCK_DATABASE = [
       "SitcaBuy5D",
       "SitcaBuy3D"
     ],
-    "price": 121.5,
-    "prevClose": 118.5,
+    "price": 125.5,
+    "prevClose": 121.5,
     "open": 115.5,
     "high": 126.0,
     "low": 113.0,
@@ -87298,7 +87298,7 @@ const STOCK_DATABASE = [
       134.5,
       131.5,
       118.5,
-      121.5
+      125.5
     ],
     "kd": {
       "k": 63.1,
@@ -87986,8 +87986,8 @@ const STOCK_DATABASE = [
       "MajorBuy",
       "ForeignBuy1D"
     ],
-    "price": 60.0,
-    "prevClose": 59.4,
+    "price": 59.9,
+    "prevClose": 60.0,
     "open": 59.5,
     "high": 61.7,
     "low": 58.8,
@@ -88016,7 +88016,7 @@ const STOCK_DATABASE = [
       61.5,
       61.5,
       59.4,
-      60.0
+      59.9
     ],
     "kd": {
       "k": 72.5,
@@ -89060,8 +89060,8 @@ const STOCK_DATABASE = [
       "ForeignBuy",
       "ForeignBuy3D"
     ],
-    "price": 179.0,
-    "prevClose": 171.5,
+    "price": 180.5,
+    "prevClose": 179.0,
     "open": 167.5,
     "high": 183.0,
     "low": 165.0,
@@ -89090,7 +89090,7 @@ const STOCK_DATABASE = [
       203.0,
       190.5,
       171.5,
-      179.0
+      180.5
     ],
     "kd": {
       "k": 50.1,
@@ -91557,8 +91557,8 @@ const STOCK_DATABASE = [
       "MajorBuy3D",
       "MajorBuy"
     ],
-    "price": 48.65,
-    "prevClose": 50.2,
+    "price": 48.5,
+    "prevClose": 48.65,
     "open": 49.1,
     "high": 49.6,
     "low": 46.65,
@@ -91587,7 +91587,7 @@ const STOCK_DATABASE = [
       51.7,
       55.3,
       50.2,
-      48.65
+      48.5
     ],
     "kd": {
       "k": 62.1,
@@ -92992,8 +92992,8 @@ const STOCK_DATABASE = [
       "MajorBuy",
       "MajorBuy3D"
     ],
-    "price": 37.0,
-    "prevClose": 37.3,
+    "price": 36.6,
+    "prevClose": 37.0,
     "open": 35.55,
     "high": 37.3,
     "low": 35.55,
@@ -93022,7 +93022,7 @@ const STOCK_DATABASE = [
       37.15,
       36.35,
       37.3,
-      37.0
+      36.6
     ],
     "kd": {
       "k": 88.4,
@@ -93708,8 +93708,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D"
     ],
-    "price": 68.9,
-    "prevClose": 65.6,
+    "price": 68.8,
+    "prevClose": 68.9,
     "open": 65.8,
     "high": 69.1,
     "low": 65.5,
@@ -93738,7 +93738,7 @@ const STOCK_DATABASE = [
       68.5,
       68.0,
       65.6,
-      68.9
+      68.8
     ],
     "kd": {
       "k": 66.6,
@@ -95858,8 +95858,8 @@ const STOCK_DATABASE = [
     "categories": [
       "TurnoverRate"
     ],
-    "price": 168.5,
-    "prevClose": 168.0,
+    "price": 175.0,
+    "prevClose": 168.5,
     "open": 163.5,
     "high": 171.0,
     "low": 160.5,
@@ -95888,7 +95888,7 @@ const STOCK_DATABASE = [
       180.0,
       179.0,
       168.0,
-      168.5
+      175.0
     ],
     "kd": {
       "k": 67.1,
@@ -96215,8 +96215,8 @@ const STOCK_DATABASE = [
       "ForeignBuy",
       "ForeignBuy1D"
     ],
-    "price": 43.65,
-    "prevClose": 39.7,
+    "price": 43.4,
+    "prevClose": 43.65,
     "open": 39.8,
     "high": 43.65,
     "low": 39.7,
@@ -96245,7 +96245,7 @@ const STOCK_DATABASE = [
       46.25,
       42.3,
       39.7,
-      43.65
+      43.4
     ],
     "kd": {
       "k": 74.8,
@@ -96572,8 +96572,8 @@ const STOCK_DATABASE = [
       "MajorBuy3D",
       "MajorBuy"
     ],
-    "price": 232.5,
-    "prevClose": 224.5,
+    "price": 234.5,
+    "prevClose": 232.5,
     "open": 221.0,
     "high": 233.0,
     "low": 216.5,
@@ -96602,7 +96602,7 @@ const STOCK_DATABASE = [
       228.0,
       237.0,
       224.5,
-      232.5
+      234.5
     ],
     "kd": {
       "k": 79.6,
@@ -98009,8 +98009,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D"
     ],
-    "price": 76.6,
-    "prevClose": 76.8,
+    "price": 76.1,
+    "prevClose": 76.6,
     "open": 74.0,
     "high": 77.1,
     "low": 73.4,
@@ -98039,7 +98039,7 @@ const STOCK_DATABASE = [
       80.2,
       78.8,
       76.8,
-      76.6
+      76.1
     ],
     "kd": {
       "k": 55.9,
@@ -98366,7 +98366,7 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D"
     ],
-    "price": 14.15,
+    "price": 14.1,
     "prevClose": 14.15,
     "open": 14.2,
     "high": 14.3,
@@ -98396,7 +98396,7 @@ const STOCK_DATABASE = [
       14.45,
       14.45,
       14.15,
-      14.15
+      14.1
     ],
     "kd": {
       "k": 12.2,
@@ -98722,8 +98722,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D"
     ],
-    "price": 68.6,
-    "prevClose": 68.7,
+    "price": 68.4,
+    "prevClose": 68.6,
     "open": 68.7,
     "high": 69.1,
     "low": 68.2,
@@ -98752,7 +98752,7 @@ const STOCK_DATABASE = [
       71.2,
       70.7,
       68.7,
-      68.6
+      68.4
     ],
     "kd": {
       "k": 40.9,
@@ -102658,8 +102658,8 @@ const STOCK_DATABASE = [
     "categories": [
       "TurnoverRate"
     ],
-    "price": 111.5,
-    "prevClose": 112.5,
+    "price": 113.0,
+    "prevClose": 111.5,
     "open": 110.5,
     "high": 116.0,
     "low": 107.0,
@@ -102688,7 +102688,7 @@ const STOCK_DATABASE = [
       125.5,
       123.5,
       112.5,
-      111.5
+      113.0
     ],
     "kd": {
       "k": 64.1,
@@ -103013,8 +103013,8 @@ const STOCK_DATABASE = [
     "categories": [
       "TurnoverRate"
     ],
-    "price": 125.5,
-    "prevClose": 123.5,
+    "price": 128.0,
+    "prevClose": 125.5,
     "open": 116.0,
     "high": 128.0,
     "low": 112.5,
@@ -103043,7 +103043,7 @@ const STOCK_DATABASE = [
       122.0,
       134.0,
       123.5,
-      125.5
+      128.0
     ],
     "kd": {
       "k": 66.6,
@@ -103368,8 +103368,8 @@ const STOCK_DATABASE = [
     "categories": [
       "TurnoverRate"
     ],
-    "price": 49.0,
-    "prevClose": 54.2,
+    "price": 52.5,
+    "prevClose": 49.0,
     "open": 52.5,
     "high": 53.0,
     "low": 48.8,
@@ -103398,7 +103398,7 @@ const STOCK_DATABASE = [
       54.8,
       60.2,
       54.2,
-      49.0
+      52.5
     ],
     "kd": {
       "k": 61.8,
@@ -104794,8 +104794,8 @@ const STOCK_DATABASE = [
       "MajorBuy",
       "MajorBuy3D"
     ],
-    "price": 178.0,
-    "prevClose": 178.5,
+    "price": 179.5,
+    "prevClose": 178.0,
     "open": 176.5,
     "high": 182.5,
     "low": 173.5,
@@ -104824,7 +104824,7 @@ const STOCK_DATABASE = [
       183.0,
       186.5,
       178.5,
-      178.0
+      179.5
     ],
     "kd": {
       "k": 51.8,
@@ -105506,8 +105506,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D"
     ],
-    "price": 24.35,
-    "prevClose": 23.7,
+    "price": 24.25,
+    "prevClose": 24.35,
     "open": 23.9,
     "high": 24.5,
     "low": 23.7,
@@ -105536,7 +105536,7 @@ const STOCK_DATABASE = [
       25.4,
       24.6,
       23.7,
-      24.35
+      24.25
     ],
     "kd": {
       "k": 56.2,
@@ -105862,8 +105862,8 @@ const STOCK_DATABASE = [
       "SitcaBuy3D",
       "SitcaBuy"
     ],
-    "price": 91.3,
-    "prevClose": 90.8,
+    "price": 91.6,
+    "prevClose": 91.3,
     "open": 90.8,
     "high": 93.0,
     "low": 90.2,
@@ -105892,7 +105892,7 @@ const STOCK_DATABASE = [
       92.8,
       92.2,
       90.8,
-      91.3
+      91.6
     ],
     "kd": {
       "k": 60.0,
@@ -106579,7 +106579,7 @@ const STOCK_DATABASE = [
       "ForeignBuy"
     ],
     "price": 151.5,
-    "prevClose": 152.0,
+    "prevClose": 151.5,
     "open": 142.0,
     "high": 154.0,
     "low": 137.0,
@@ -106937,8 +106937,8 @@ const STOCK_DATABASE = [
       "MajorBuy1D",
       "SitcaBuy"
     ],
-    "price": 274.0,
-    "prevClose": 249.5,
+    "price": 275.0,
+    "prevClose": 274.0,
     "open": 252.0,
     "high": 274.0,
     "low": 249.5,
@@ -106967,7 +106967,7 @@ const STOCK_DATABASE = [
       265.0,
       255.0,
       249.5,
-      274.0
+      275.0
     ],
     "kd": {
       "k": 85.6,
@@ -107292,8 +107292,8 @@ const STOCK_DATABASE = [
     "categories": [
       "TurnoverRate"
     ],
-    "price": 17.2,
-    "prevClose": 17.0,
+    "price": 17.3,
+    "prevClose": 17.2,
     "open": 16.7,
     "high": 17.5,
     "low": 15.85,
@@ -107322,7 +107322,7 @@ const STOCK_DATABASE = [
       16.15,
       17.75,
       17.0,
-      17.2
+      17.3
     ],
     "kd": {
       "k": 78.0,
@@ -107647,8 +107647,8 @@ const STOCK_DATABASE = [
     "categories": [
       "TurnoverRate"
     ],
-    "price": 232.0,
-    "prevClose": 235.0,
+    "price": 230.0,
+    "prevClose": 232.0,
     "open": 238.0,
     "high": 246.0,
     "low": 222.0,
@@ -107677,7 +107677,7 @@ const STOCK_DATABASE = [
       228.5,
       248.5,
       235.0,
-      232.0
+      230.0
     ],
     "kd": {
       "k": 70.8,
@@ -109068,8 +109068,8 @@ const STOCK_DATABASE = [
     "categories": [
       "TurnoverRate"
     ],
-    "price": 97.5,
-    "prevClose": 98.1,
+    "price": 103.0,
+    "prevClose": 97.5,
     "open": 98.1,
     "high": 104.5,
     "low": 96.8,
@@ -109098,7 +109098,7 @@ const STOCK_DATABASE = [
       104.5,
       105.0,
       98.1,
-      97.5
+      103.0
     ],
     "kd": {
       "k": 67.6,
@@ -110134,8 +110134,8 @@ const STOCK_DATABASE = [
       "Top100",
       "TurnoverRate"
     ],
-    "price": 40.5,
-    "prevClose": 40.4,
+    "price": 40.7,
+    "prevClose": 40.5,
     "open": 39.95,
     "high": 41.9,
     "low": 38.6,
@@ -110164,7 +110164,7 @@ const STOCK_DATABASE = [
       37.0,
       39.0,
       40.4,
-      40.5
+      40.7
     ],
     "kd": {
       "k": 78.7,
@@ -110491,8 +110491,8 @@ const STOCK_DATABASE = [
       "SitcaBuy",
       "SitcaBuy5D"
     ],
-    "price": 28.2,
-    "prevClose": 27.05,
+    "price": 28.1,
+    "prevClose": 28.2,
     "open": 27.05,
     "high": 28.5,
     "low": 26.7,
@@ -110521,7 +110521,7 @@ const STOCK_DATABASE = [
       28.35,
       27.95,
       27.05,
-      28.2
+      28.1
     ],
     "kd": {
       "k": 68.5,
@@ -110848,7 +110848,7 @@ const STOCK_DATABASE = [
       "SitcaBuy"
     ],
     "price": 50.2,
-    "prevClose": 48.9,
+    "prevClose": 50.2,
     "open": 48.9,
     "high": 51.0,
     "low": 47.65,
@@ -111559,8 +111559,8 @@ const STOCK_DATABASE = [
       "MajorBuy3D",
       "MajorBuy"
     ],
-    "price": 11.75,
-    "prevClose": 11.7,
+    "price": 11.7,
+    "prevClose": 11.75,
     "open": 11.75,
     "high": 11.9,
     "low": 11.6,
@@ -111589,7 +111589,7 @@ const STOCK_DATABASE = [
       11.4,
       11.4,
       11.7,
-      11.75
+      11.7
     ],
     "kd": {
       "k": 82.6,
@@ -113344,8 +113344,8 @@ const STOCK_DATABASE = [
       "MajorBuy1D",
       "ForeignBuy"
     ],
-    "price": 49.25,
-    "prevClose": 47.35,
+    "price": 49.35,
+    "prevClose": 49.25,
     "open": 48.1,
     "high": 49.75,
     "low": 47.3,
@@ -113374,7 +113374,7 @@ const STOCK_DATABASE = [
       49.3,
       48.75,
       47.35,
-      49.25
+      49.35
     ],
     "kd": {
       "k": 64.2,
@@ -114058,8 +114058,8 @@ const STOCK_DATABASE = [
     "categories": [
       "TurnoverRate"
     ],
-    "price": 22.4,
-    "prevClose": 20.4,
+    "price": 22.75,
+    "prevClose": 22.4,
     "open": 20.3,
     "high": 22.4,
     "low": 20.1,
@@ -114088,7 +114088,7 @@ const STOCK_DATABASE = [
       17.45,
       19.15,
       20.4,
-      22.4
+      22.75
     ],
     "kd": {
       "k": 85.7,
@@ -114416,8 +114416,8 @@ const STOCK_DATABASE = [
       "ForeignBuy3D",
       "ForeignBuy"
     ],
-    "price": 120.0,
-    "prevClose": 114.5,
+    "price": 121.0,
+    "prevClose": 120.0,
     "open": 114.5,
     "high": 121.0,
     "low": 114.5,
@@ -114446,7 +114446,7 @@ const STOCK_DATABASE = [
       113.0,
       114.0,
       114.5,
-      120.0
+      121.0
     ],
     "kd": {
       "k": 89.7,
@@ -115483,8 +115483,8 @@ const STOCK_DATABASE = [
     "categories": [
       "ValueTop"
     ],
-    "price": 692.0,
-    "prevClose": 702.0,
+    "price": 696.0,
+    "prevClose": 692.0,
     "open": 679.0,
     "high": 705.0,
     "low": 668.0,
@@ -115513,7 +115513,7 @@ const STOCK_DATABASE = [
       822.0,
       779.0,
       702.0,
-      692.0
+      696.0
     ],
     "kd": {
       "k": 31.9,
@@ -116554,8 +116554,8 @@ const STOCK_DATABASE = [
       "SitcaBuy3D",
       "SitcaBuy"
     ],
-    "price": 69.5,
-    "prevClose": 68.1,
+    "price": 69.8,
+    "prevClose": 69.5,
     "open": 66.1,
     "high": 70.3,
     "low": 66.0,
@@ -116584,7 +116584,7 @@ const STOCK_DATABASE = [
       74.5,
       72.4,
       68.1,
-      69.5
+      69.8
     ],
     "kd": {
       "k": 61.0,
@@ -116910,8 +116910,8 @@ const STOCK_DATABASE = [
       "SitcaBuy3D",
       "SitcaBuy"
     ],
-    "price": 61.2,
-    "prevClose": 60.2,
+    "price": 62.2,
+    "prevClose": 61.2,
     "open": 60.2,
     "high": 63.1,
     "low": 58.7,
@@ -116940,7 +116940,7 @@ const STOCK_DATABASE = [
       57.7,
       60.1,
       60.2,
-      61.2
+      62.2
     ],
     "kd": {
       "k": 81.8,
@@ -118340,8 +118340,8 @@ const STOCK_DATABASE = [
       "ForeignBuy1D",
       "ForeignBuy"
     ],
-    "price": 11.95,
-    "prevClose": 11.9,
+    "price": 12.0,
+    "prevClose": 11.95,
     "open": 12.0,
     "high": 12.0,
     "low": 11.9,
@@ -118370,7 +118370,7 @@ const STOCK_DATABASE = [
       12.1,
       12.0,
       11.9,
-      11.95
+      12.0
     ],
     "kd": {
       "k": 17.0,
@@ -118696,8 +118696,8 @@ const STOCK_DATABASE = [
       "ForeignBuy1D",
       "ForeignBuy"
     ],
-    "price": 24.75,
-    "prevClose": 24.05,
+    "price": 24.7,
+    "prevClose": 24.75,
     "open": 24.2,
     "high": 24.9,
     "low": 24.0,
@@ -118726,7 +118726,7 @@ const STOCK_DATABASE = [
       25.5,
       25.0,
       24.05,
-      24.75
+      24.7
     ],
     "kd": {
       "k": 53.9,
@@ -119055,8 +119055,8 @@ const STOCK_DATABASE = [
       "ForeignBuy",
       "MajorBuy"
     ],
-    "price": 11.3,
-    "prevClose": 11.0,
+    "price": 11.35,
+    "prevClose": 11.3,
     "open": 10.85,
     "high": 11.35,
     "low": 10.85,
@@ -119085,7 +119085,7 @@ const STOCK_DATABASE = [
       11.85,
       11.6,
       11.0,
-      11.3
+      11.35
     ],
     "kd": {
       "k": 48.2,
@@ -121198,8 +121198,8 @@ const STOCK_DATABASE = [
       "ForeignBuy",
       "MajorBuy"
     ],
-    "price": 17.55,
-    "prevClose": 16.7,
+    "price": 17.5,
+    "prevClose": 17.55,
     "open": 16.6,
     "high": 17.7,
     "low": 16.4,
@@ -121228,7 +121228,7 @@ const STOCK_DATABASE = [
       18.35,
       17.5,
       16.7,
-      17.55
+      17.5
     ],
     "kd": {
       "k": 57.8,
@@ -121557,8 +121557,8 @@ const STOCK_DATABASE = [
       "ForeignBuy",
       "MajorBuy"
     ],
-    "price": 22.35,
-    "prevClose": 21.45,
+    "price": 22.25,
+    "prevClose": 22.35,
     "open": 21.55,
     "high": 22.45,
     "low": 21.5,
@@ -121587,7 +121587,7 @@ const STOCK_DATABASE = [
       21.55,
       21.65,
       21.45,
-      22.35
+      22.25
     ],
     "kd": {
       "k": 82.8,
@@ -121914,8 +121914,8 @@ const STOCK_DATABASE = [
       "TurnoverRate",
       "MajorBuy"
     ],
-    "price": 64.1,
-    "prevClose": 58.3,
+    "price": 67.0,
+    "prevClose": 64.1,
     "open": 58.2,
     "high": 64.1,
     "low": 57.0,
@@ -121944,7 +121944,7 @@ const STOCK_DATABASE = [
       66.8,
       61.0,
       58.3,
-      64.1
+      67.0
     ],
     "kd": {
       "k": 69.3,
@@ -122270,8 +122270,8 @@ const STOCK_DATABASE = [
       "MajorBuy1D",
       "MajorBuy"
     ],
-    "price": 34.45,
-    "prevClose": 32.45,
+    "price": 34.15,
+    "prevClose": 34.45,
     "open": 32.7,
     "high": 34.5,
     "low": 32.5,
@@ -122300,7 +122300,7 @@ const STOCK_DATABASE = [
       34.85,
       33.3,
       32.45,
-      34.45
+      34.15
     ],
     "kd": {
       "k": 37.6,
@@ -122627,8 +122627,8 @@ const STOCK_DATABASE = [
       "MajorBuy3D",
       "MajorBuy"
     ],
-    "price": 99.1,
-    "prevClose": 97.7,
+    "price": 98.5,
+    "prevClose": 99.1,
     "open": 97.7,
     "high": 100.5,
     "low": 97.0,
@@ -122657,7 +122657,7 @@ const STOCK_DATABASE = [
       96.1,
       98.1,
       97.7,
-      99.1
+      98.5
     ],
     "kd": {
       "k": 88.3,
@@ -125834,8 +125834,8 @@ const STOCK_DATABASE = [
       "MajorBuy3D",
       "MajorBuy"
     ],
-    "price": 77.1,
-    "prevClose": 77.9,
+    "price": 76.6,
+    "prevClose": 77.1,
     "open": 76.8,
     "high": 78.9,
     "low": 76.5,
@@ -125864,7 +125864,7 @@ const STOCK_DATABASE = [
       79.6,
       86.5,
       77.9,
-      77.1
+      76.6
     ],
     "kd": {
       "k": 59.5,
@@ -126190,7 +126190,7 @@ const STOCK_DATABASE = [
       "MajorBuy3D",
       "MajorBuy"
     ],
-    "price": 42.05,
+    "price": 41.7,
     "prevClose": 42.05,
     "open": 42.05,
     "high": 42.95,
@@ -126220,7 +126220,7 @@ const STOCK_DATABASE = [
       42.1,
       42.2,
       42.05,
-      42.05
+      41.7
     ],
     "kd": {
       "k": 61.9,
@@ -126901,8 +126901,8 @@ const STOCK_DATABASE = [
     "categories": [
       "TurnoverRate"
     ],
-    "price": 63.6,
-    "prevClose": 61.9,
+    "price": 64.3,
+    "prevClose": 63.6,
     "open": 64.0,
     "high": 65.2,
     "low": 62.1,
@@ -126931,7 +126931,7 @@ const STOCK_DATABASE = [
       71.8,
       68.2,
       61.9,
-      63.6
+      64.3
     ],
     "kd": {
       "k": 37.1,
@@ -127256,8 +127256,8 @@ const STOCK_DATABASE = [
     "categories": [
       "TurnoverRate"
     ],
-    "price": 59.7,
-    "prevClose": 56.2,
+    "price": 57.4,
+    "prevClose": 59.7,
     "open": 56.0,
     "high": 61.8,
     "low": 55.4,
@@ -127286,7 +127286,7 @@ const STOCK_DATABASE = [
       63.0,
       61.7,
       56.2,
-      59.7
+      57.4
     ],
     "kd": {
       "k": 71.6,
@@ -127611,8 +127611,8 @@ const STOCK_DATABASE = [
     "categories": [
       "TurnoverRate"
     ],
-    "price": 260.0,
-    "prevClose": 247.0,
+    "price": 272.0,
+    "prevClose": 260.0,
     "open": 240.0,
     "high": 268.5,
     "low": 235.5,
@@ -127641,7 +127641,7 @@ const STOCK_DATABASE = [
       285.0,
       268.5,
       247.0,
-      260.0
+      272.0
     ],
     "kd": {
       "k": 57.2,
