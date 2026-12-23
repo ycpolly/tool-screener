@@ -87531,7 +87531,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "8272.TWO",
-    "isDisposed": false
+    "isDisposed": true
   },
   {
     "code": "5536",
@@ -88959,7 +88959,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "8932.TWO",
-    "isDisposed": false
+    "isDisposed": true
   },
   {
     "code": "6290",
@@ -91103,7 +91103,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "7717.TWO",
-    "isDisposed": false
+    "isDisposed": true
   },
   {
     "code": "2606",
@@ -115431,7 +115431,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "7819.TWO",
-    "isDisposed": false
+    "isDisposed": true
   },
   {
     "code": "7801",
@@ -121855,7 +121855,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "6241.TWO",
-    "isDisposed": false
+    "isDisposed": true
   },
   {
     "code": "7547",
@@ -130415,7 +130415,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "4198.TWO",
-    "isDisposed": false
+    "isDisposed": true
   },
   {
     "code": "2349",
