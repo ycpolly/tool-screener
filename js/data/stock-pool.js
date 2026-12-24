@@ -74635,7 +74635,7 @@ const STOCK_DATABASE = [
     "prevClose": 70.0,
     "open": 71.3,
     "high": 71.8,
-    "low": 65.7,
+    "low": 65.5,
     "volume": 17972,
     "ma5": 71.56,
     "ma10": 71.8,
@@ -86772,7 +86772,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "8272.TWO",
-    "isDisposed": false
+    "isDisposed": true
   },
   {
     "code": "5536",
@@ -88200,7 +88200,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "8932.TWO",
-    "isDisposed": false
+    "isDisposed": true
   },
   {
     "code": "6290",
@@ -110723,7 +110723,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "7819.TWO",
-    "isDisposed": false
+    "isDisposed": true
   },
   {
     "code": "2485",
@@ -111455,7 +111455,7 @@ const STOCK_DATABASE = [
     "price": 157.0,
     "prevClose": 143.0,
     "open": 147.5,
-    "high": 157.0,
+    "high": 156.5,
     "low": 145.0,
     "volume": 7801,
     "ma5": 134.0,
@@ -111466,9 +111466,9 @@ const STOCK_DATABASE = [
     "vMa10": 7076,
     "maxVol10d": 18110,
     "hasVolumeBurst": true,
-    "high5d": 157.0,
-    "high10d": 157.0,
-    "high20d": 157.0,
+    "high5d": 156.5,
+    "high10d": 156.5,
+    "high20d": 156.5,
     "low5d": 120.0,
     "low10d": 108.0,
     "low20d": 108.0,
@@ -114663,7 +114663,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "6241.TWO",
-    "isDisposed": false
+    "isDisposed": true
   },
   {
     "code": "7547",
@@ -116102,7 +116102,7 @@ const STOCK_DATABASE = [
     "price": 90.4,
     "prevClose": 82.2,
     "open": 90.4,
-    "high": 99.3,
+    "high": 99.4,
     "low": 90.4,
     "volume": 10653,
     "ma5": 79.0,
@@ -116113,9 +116113,9 @@ const STOCK_DATABASE = [
     "vMa10": 2237,
     "maxVol10d": 6802,
     "hasVolumeBurst": true,
-    "high5d": 99.3,
-    "high10d": 99.3,
-    "high20d": 99.3,
+    "high5d": 99.4,
+    "high10d": 99.4,
+    "high20d": 99.4,
     "low5d": 69.5,
     "low10d": 61.0,
     "low20d": 61.0,
@@ -127169,7 +127169,7 @@ const STOCK_DATABASE = [
     "prevClose": 38.35,
     "open": 41.95,
     "high": 42.15,
-    "low": 41.65,
+    "low": 41.95,
     "volume": 1603,
     "ma5": 39.23,
     "ma10": 36.63,
@@ -128226,7 +128226,7 @@ const STOCK_DATABASE = [
       }
     ],
     "symbol": "3564.TWO",
-    "isDisposed": false
+    "isDisposed": true
   },
   {
     "code": "6620",
@@ -132867,7 +132867,7 @@ const STOCK_DATABASE = [
     "price": 19.5,
     "prevClose": 20.2,
     "open": 19.25,
-    "high": 20.3,
+    "high": 20.35,
     "low": 19.25,
     "volume": 322,
     "ma5": 19.73,
