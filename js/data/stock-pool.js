@@ -6636,13 +6636,13 @@ const HOLDINGS_0051 = {
       "weight": "0.54%"
     },
     {
-      "code": "5269",
-      "name": "祥碩",
+      "code": "2105",
+      "name": "正新",
       "weight": "0.53%"
     },
     {
-      "code": "2105",
-      "name": "正新",
+      "code": "5269",
+      "name": "祥碩",
       "weight": "0.53%"
     },
     {
@@ -6661,13 +6661,13 @@ const HOLDINGS_0051 = {
       "weight": "0.50%"
     },
     {
-      "code": "3005",
-      "name": "神基",
+      "code": "2633",
+      "name": "台灣高鐵",
       "weight": "0.50%"
     },
     {
-      "code": "2633",
-      "name": "台灣高鐵",
+      "code": "3005",
+      "name": "神基",
       "weight": "0.50%"
     },
     {
@@ -6681,11 +6681,6 @@ const HOLDINGS_0051 = {
       "weight": "0.47%"
     },
     {
-      "code": "2855",
-      "name": "統一證",
-      "weight": "0.45%"
-    },
-    {
       "code": "3006",
       "name": "晶豪科",
       "weight": "0.45%"
@@ -6693,6 +6688,11 @@ const HOLDINGS_0051 = {
     {
       "code": "3026",
       "name": "禾伸堂",
+      "weight": "0.45%"
+    },
+    {
+      "code": "2855",
+      "name": "統一證",
       "weight": "0.45%"
     },
     {
