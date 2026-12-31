@@ -6538,13 +6538,13 @@ const HOLDINGS_0051 = {
       "weight": "0.94%"
     },
     {
-      "code": "2353",
-      "name": "宏碁",
+      "code": "1605",
+      "name": "華新",
       "weight": "0.89%"
     },
     {
-      "code": "1605",
-      "name": "華新",
+      "code": "2353",
+      "name": "宏碁",
       "weight": "0.89%"
     },
     {
@@ -6618,13 +6618,13 @@ const HOLDINGS_0051 = {
       "weight": "0.66%"
     },
     {
-      "code": "2812",
-      "name": "台中銀",
+      "code": "2492",
+      "name": "華新科",
       "weight": "0.65%"
     },
     {
-      "code": "2492",
-      "name": "華新科",
+      "code": "2812",
+      "name": "台中銀",
       "weight": "0.65%"
     },
     {
@@ -6698,13 +6698,13 @@ const HOLDINGS_0051 = {
       "weight": "0.49%"
     },
     {
-      "code": "1503",
-      "name": "士電",
+      "code": "2354",
+      "name": "鴻準",
       "weight": "0.49%"
     },
     {
-      "code": "2354",
-      "name": "鴻準",
+      "code": "1503",
+      "name": "士電",
       "weight": "0.49%"
     },
     {
@@ -6748,13 +6748,13 @@ const HOLDINGS_0051 = {
       "weight": "0.43%"
     },
     {
-      "code": "1717",
-      "name": "長興",
+      "code": "6691",
+      "name": "洋基工程",
       "weight": "0.41%"
     },
     {
-      "code": "6691",
-      "name": "洋基工程",
+      "code": "1717",
+      "name": "長興",
       "weight": "0.41%"
     },
     {
@@ -67345,7 +67345,7 @@ const STOCK_DATABASE = [
     "price": 564.0,
     "prevClose": 567.0,
     "open": 556.0,
-    "high": 595.0,
+    "high": 596.0,
     "low": 556.0,
     "volume": 1867,
     "ma5": 568.8,
@@ -67356,7 +67356,7 @@ const STOCK_DATABASE = [
     "vMa10": 714,
     "maxVol10d": 1175,
     "hasVolumeBurst": true,
-    "high5d": 595.0,
+    "high5d": 596.0,
     "high10d": 601.0,
     "high20d": 605.0,
     "sparkline": [
@@ -126320,7 +126320,7 @@ const STOCK_DATABASE = [
     "price": 29.55,
     "prevClose": 28.3,
     "open": 29.45,
-    "high": 30.3,
+    "high": 30.2,
     "low": 29.25,
     "volume": 2195,
     "ma5": 27.74,
@@ -126331,9 +126331,9 @@ const STOCK_DATABASE = [
     "vMa10": 1305,
     "maxVol10d": 2321,
     "hasVolumeBurst": true,
-    "high5d": 30.3,
-    "high10d": 30.3,
-    "high20d": 30.3,
+    "high5d": 30.2,
+    "high10d": 30.2,
+    "high20d": 30.2,
     "low5d": 26.45,
     "low10d": 25.7,
     "low20d": 23.2,
